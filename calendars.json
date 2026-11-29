@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291248,
- "generated": "2026-11-29T12:48:57Z",
+ "version": 202611291312,
+ "generated": "2026-11-29T13:12:31Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -7613,6 +7613,12 @@
    },
    "flag": "🇮🇹",
    "broadcasters": {
+    "FR": [
+     "DAZN"
+    ],
+    "GB": [
+     "DAZN"
+    ],
     "IT": [
      "DAZN"
     ]
