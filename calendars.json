@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291606,
- "generated": "2026-11-29T16:06:58Z",
+ "version": 202611291608,
+ "generated": "2026-11-29T16:08:41Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -13423,6 +13423,11 @@
      "time": "16:00"
     }
    ],
+   "broadcasters": {
+    "IT": [
+     "Sky"
+    ]
+   },
    "sport": {
     "id": "football",
     "title": {
@@ -15222,6 +15227,11 @@
      "time": "15:30"
     }
    ],
+   "broadcasters": {
+    "IT": [
+     "Sky"
+    ]
+   },
    "sport": {
     "id": "football",
     "title": {
