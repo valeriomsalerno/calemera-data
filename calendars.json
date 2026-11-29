@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291608,
- "generated": "2026-11-29T16:08:41Z",
+ "version": 202611291711,
+ "generated": "2026-11-29T17:11:39Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -6940,7 +6940,81 @@
       "Cagliari",
       "Milan"
      ],
-     "time": "20:45"
+     "time": "20:45",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
+      "DE": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN",
+       "TNT Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "MT": [
+       "TSN Malta"
+      ],
+      "NL": [
+       "Ziggo Sport"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -6952,7 +7026,88 @@
       "Como",
       "Juventus"
      ],
-     "time": "20:45"
+     "time": "20:45",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BE": [
+       "DAZN",
+       "Proximus"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN",
+       "TNT Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "HU": [
+       "Match 4"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "MT": [
+       "TSN Malta"
+      ],
+      "NL": [
+       "Ziggo Sport"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "SI": [
+       "Arena Sport"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-11-28",
@@ -6994,7 +7149,80 @@
       "Lecce",
       "Atalanta"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "HU": [
+       "Match 4"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "MT": [
+       "TSN Malta"
+      ],
+      "NL": [
+       "Ziggo Sport"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -7078,7 +7306,55 @@
       "Bologna",
       "Roma"
      ],
-     "time": "20:45"
+     "time": "20:45",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-07",
@@ -7092,9 +7368,31 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
       "IT": [
        "DAZN",
        "Sky"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -7107,7 +7405,49 @@
      "teams": [
       "Frosinone",
       "Inter"
-     ]
+     ],
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -7119,7 +7459,34 @@
       "Genoa",
       "Torino"
      ],
-     "time": "12:30"
+     "time": "12:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -7133,9 +7500,34 @@
      ],
      "time": "18:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
       "IT": [
        "DAZN",
        "Sky"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -7149,7 +7541,35 @@
       "Milan",
       "Parma"
      ],
-     "time": "20:45"
+     "time": "20:45",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN",
+       "TNT Sports"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -7161,7 +7581,52 @@
       "Monza",
       "Como"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -7175,9 +7640,53 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN",
+       "TNT Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
       "IT": [
        "DAZN",
        "Sky"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
       ]
      }
     },
@@ -8746,8 +9255,26 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8763,8 +9290,26 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8780,8 +9325,26 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8797,8 +9360,26 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8814,8 +9395,26 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8831,8 +9430,26 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8848,8 +9465,26 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8865,8 +9500,26 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8882,8 +9535,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8899,8 +9570,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8916,8 +9605,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8933,8 +9640,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8950,8 +9675,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8967,8 +9710,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -8984,8 +9745,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9001,8 +9780,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9018,8 +9815,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9035,8 +9850,26 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9052,8 +9885,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9069,8 +9911,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9086,8 +9937,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9103,8 +9963,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9120,8 +9989,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9137,8 +10015,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9154,8 +10041,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9171,8 +10067,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9188,8 +10093,17 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9205,8 +10119,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9222,8 +10145,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9239,8 +10171,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9256,8 +10197,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9273,8 +10223,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9290,8 +10249,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9307,8 +10275,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9324,8 +10301,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -9341,8 +10327,17 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
       "IT": [
        "Sky"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10847,8 +11842,32 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10864,8 +11883,32 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10881,8 +11924,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10898,8 +11962,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10915,8 +12000,32 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10932,8 +12041,32 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Prime Video"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10949,8 +12082,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10966,8 +12120,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -10983,8 +12158,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11000,8 +12196,35 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "PT": [
+       "Live Mode"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11017,8 +12240,32 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11034,8 +12281,32 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11051,8 +12322,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Amazon Prime"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11068,8 +12360,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11085,8 +12398,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11102,8 +12436,32 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11119,8 +12477,29 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11136,8 +12515,32 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HU": [
+       "RTL"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Paramount+"
       ]
      }
     },
@@ -11151,7 +12554,21 @@
       "Bodø/Glimt",
       "Atlético Madrid"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -11163,7 +12580,21 @@
       "Galatasaray",
       "Feyenoord"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -11175,7 +12606,21 @@
       "AEK Atene",
       "Roma"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -11187,7 +12632,21 @@
       "Aston Villa",
       "Borussia Dortmund"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -11199,7 +12658,21 @@
       "Inter",
       "Liverpool"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -11211,7 +12684,21 @@
       "Porto",
       "Slavia Praga"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -11223,7 +12710,21 @@
       "Lille",
       "Slovan Bratislava"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -11235,7 +12736,21 @@
       "Real Madrid",
       "LASK"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -11247,7 +12762,21 @@
       "Stoccarda",
       "Club Brugge"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -11992,7 +13521,85 @@
       "Coventry",
       "Ipswich"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "BE": [
+       "Play Sports",
+       "Proximus"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "See",
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC",
+       "USA Network"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -12004,7 +13611,74 @@
       "Chelsea",
       "Crystal Palace"
      ],
-     "time": "20:30"
+     "time": "20:30",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "TV3",
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -12016,7 +13690,70 @@
       "Hull City",
       "Nottingham Forest"
      ],
-     "time": "20:30"
+     "time": "20:30",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -12028,7 +13765,81 @@
       "Liverpool",
       "Sunderland"
      ],
-     "time": "20:30"
+     "time": "20:30",
+     "broadcasters": {
+      "BE": [
+       "Play Sports",
+       "Proximus"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "RTL",
+       "Sky"
+      ],
+      "DK": [
+       "Prime Video",
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Prime Video",
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC",
+       "USA Network"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -12040,7 +13851,68 @@
       "Manchester City",
       "Leeds"
      ],
-     "time": "20:30"
+     "time": "20:30",
+     "broadcasters": {
+      "BE": [
+       "Play Sports"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay",
+       "TV3"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -12052,7 +13924,67 @@
       "Bournemouth",
       "Brighton"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -12064,7 +13996,64 @@
       "Aston Villa",
       "Everton"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -12076,7 +14065,78 @@
       "Brentford",
       "Arsenal"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "BE": [
+       "Play Sports"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "TV3",
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN",
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -12088,7 +14148,78 @@
       "Newcastle",
       "Manchester United"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "BE": [
+       "Play Sports",
+       "Proximus"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "See",
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -12100,7 +14231,82 @@
       "Tottenham",
       "Fulham"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "BE": [
+       "Play Sports",
+       "Proximus"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "See",
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC",
+       "USA Network"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -12112,7 +14318,65 @@
       "Chelsea",
       "Liverpool"
      ],
-     "time": "13:30"
+     "time": "13:30",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Prime Video"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN",
+       "Movistar"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Prime Video"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -12124,7 +14388,56 @@
       "Bournemouth",
       "Hull City"
      ],
-     "time": "16:00"
+     "time": "16:00",
+     "broadcasters": {
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC",
+       "USA Network"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -12136,7 +14449,52 @@
       "Aston Villa",
       "Crystal Palace"
      ],
-     "time": "16:00"
+     "time": "16:00",
+     "broadcasters": {
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -12148,7 +14506,52 @@
       "Leeds",
       "Ipswich"
      ],
-     "time": "16:00"
+     "time": "16:00",
+     "broadcasters": {
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -12160,7 +14563,56 @@
       "Manchester United",
       "Coventry"
      ],
-     "time": "16:00"
+     "time": "16:00",
+     "broadcasters": {
+      "BG": [
+       "Diema Sport"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DK": [
+       "Viaplay",
+       "TV3"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -12172,7 +14624,65 @@
       "Nottingham Forest",
       "Brighton"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay",
+       "TV3"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -12184,7 +14694,65 @@
       "Brentford",
       "Manchester City"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CZ": [
+       "Canal+",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "TV3",
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -12196,7 +14764,45 @@
       "Everton",
       "Fulham"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "CZ": [
+       "Canal+"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -12208,7 +14814,46 @@
       "Newcastle",
       "Sunderland"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "CZ": [
+       "Canal+"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay",
+       "TV3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -12220,7 +14865,46 @@
       "Tottenham",
       "Arsenal"
      ],
-     "time": "17:30"
+     "time": "17:30",
+     "broadcasters": {
+      "CZ": [
+       "Canal+"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "See",
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -13423,11 +16107,6 @@
      "time": "16:00"
     }
    ],
-   "broadcasters": {
-    "IT": [
-     "Sky"
-    ]
-   },
    "sport": {
     "id": "football",
     "title": {
@@ -13673,7 +16352,76 @@
       "Celta",
       "Villarreal"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HU": [
+       "Spiler 2",
+       "TV 2"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "MT": [
+       "TSN Malta"
+      ],
+      "NL": [
+       "Ziggo Sport"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Prima Sport"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -13685,7 +16433,77 @@
       "Real Sociedad",
       "Siviglia"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HU": [
+       "Spiler 2",
+       "TV 2"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "MT": [
+       "TSN Malta"
+      ],
+      "NL": [
+       "Ziggo Sport"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-11-30",
@@ -13697,7 +16515,74 @@
       "Espanyol",
       "Getafe"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HU": [
+       "Spiler 2",
+       "TV 2"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "MT": [
+       "TSN Malta"
+      ],
+      "NL": [
+       "Ziggo Sport"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -13709,7 +16594,53 @@
       "Real Sociedad",
       "Real Madrid"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Digi Sport"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -13721,7 +16652,50 @@
       "Barcellona",
       "Atlético Madrid"
      ],
-     "time": "21:30"
+     "time": "21:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Digi Sport"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-04",
@@ -13733,7 +16707,55 @@
       "Alavés",
       "Espanyol"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "LaLigaTV",
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PL": [
+       "Canal+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -13745,7 +16767,52 @@
       "Racing Santander",
       "Deportivo La Coruña"
      ],
-     "time": "14:00"
+     "time": "14:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "LaLigaTV",
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -13757,7 +16824,52 @@
       "Rayo Vallecano",
       "Levante"
      ],
-     "time": "16:15"
+     "time": "16:15",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "LaLigaTV",
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -13769,7 +16881,52 @@
       "Villarreal",
       "Real Sociedad"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "LaLigaTV",
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -13781,7 +16938,51 @@
       "Barcellona",
       "Celta"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Disney+"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -13793,7 +16994,37 @@
       "Osasuna",
       "Elche"
      ],
-     "time": "14:00"
+     "time": "14:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -13805,7 +17036,37 @@
       "Athletic Bilbao",
       "Real Madrid"
      ],
-     "time": "16:15"
+     "time": "16:15",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -13817,7 +17078,37 @@
       "Getafe",
       "Valencia"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -13829,7 +17120,37 @@
       "Atlético Madrid",
       "Real Betis"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-07",
@@ -13841,7 +17162,37 @@
       "Siviglia",
       "Málaga"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -13865,7 +17216,28 @@
       "Elche",
       "Siviglia"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -14252,7 +17624,86 @@
       "Borussia Dortmund",
       "Leverkusen"
      ],
-     "time": "19:30"
+     "time": "19:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BE": [
+       "Play Sports",
+       "Proximus"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Viaplay",
+       "TV3"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN",
+       "Movistar",
+       "Orange Futbol"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GB": [
+       "Prime Video",
+       "Sky Sports"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "MT": [
+       "TSN Malta"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SI": [
+       "Sport TV"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-04",
@@ -14264,7 +17715,51 @@
       "Bayern Monaco",
       "Paderborn"
      ],
-     "time": "20:30"
+     "time": "20:30",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "See",
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GB": [
+       "BBC"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -14276,7 +17771,34 @@
       "Union Berlino",
       "Amburgo"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "See",
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -14288,7 +17810,44 @@
       "Leverkusen",
       "Borussia Mönchengladbach"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -14300,7 +17859,27 @@
       "Augusta",
       "Colonia"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -14312,7 +17891,33 @@
       "Lipsia",
       "Magonza"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -14324,7 +17929,41 @@
       "Friburgo",
       "Hoffenheim"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -14336,7 +17975,48 @@
       "Eintracht Frankfurt",
       "Werder Bremen"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "See",
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -14348,7 +18028,30 @@
       "Schalke 04",
       "Borussia Dortmund"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "Prime Video"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -14360,7 +18063,31 @@
       "Elversberg",
       "Stoccarda"
      ],
-     "time": "17:30"
+     "time": "17:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay",
+       "TV3"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "Prime Video"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
@@ -14372,7 +18099,27 @@
       "Amburgo",
       "Schalke 04"
      ],
-     "time": "20:30"
+     "time": "20:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "BBC"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -14384,7 +18131,24 @@
       "Borussia Dortmund",
       "Augusta"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -14396,7 +18160,24 @@
       "Colonia",
       "Lipsia"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -14408,7 +18189,24 @@
       "Paderborn",
       "Elversberg"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -14420,7 +18218,24 @@
       "Stoccarda",
       "Union Berlino"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -14432,7 +18247,27 @@
       "Borussia Mönchengladbach",
       "Eintracht Frankfurt"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "BBC"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -15227,11 +19062,6 @@
      "time": "15:30"
     }
    ],
-   "broadcasters": {
-    "IT": [
-     "Sky"
-    ]
-   },
    "sport": {
     "id": "football",
     "title": {
@@ -15498,8 +19328,72 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BE": [
+       "DAZN",
+       "Proximus"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CY": [
+       "Cablenet Sports"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "EE": [
+       "Go3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 2"
+      ],
+      "GB": [
+       "Prime Video",
+       "Ligue 1+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "beIN Sports"
       ]
      }
     },
@@ -15515,8 +19409,62 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay",
+       "TV3"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 2"
+      ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "beIN Sports"
       ]
      }
     },
@@ -15532,8 +19480,52 @@
      ],
      "time": "17:15",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 2"
+      ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
+      "US": [
+       "beIN Sports"
       ]
      }
     },
@@ -15549,8 +19541,34 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 4"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ]
      }
     },
@@ -15566,8 +19584,41 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 3"
+      ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -15583,8 +19634,44 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 6"
+      ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "beIN Sports"
       ]
      }
     },
@@ -15600,8 +19687,26 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 5"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -15617,8 +19722,26 @@
      ],
      "time": "15:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -15634,8 +19757,29 @@
      ],
      "time": "17:15",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 4"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -15651,8 +19795,30 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV3",
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 2"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -15668,8 +19834,29 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 2"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "beIN Sports"
       ]
      }
     },
@@ -15685,8 +19872,29 @@
      ],
      "time": "17:15",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 2"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "beIN Sports"
       ]
      }
     },
@@ -15702,8 +19910,26 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 4"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -15719,8 +19945,20 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 5"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -15736,8 +19974,26 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 6"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -15753,8 +20009,26 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Ligue 1+ 3"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -16780,7 +21054,33 @@
       "N.E.C.",
       "Twente"
      ],
-     "time": "20:00"
+     "time": "20:00",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "NL": [
+       "ESPN"
+      ],
+      "PL": [
+       "Polsat Sport"
+      ],
+      "SI": [
+       "Sport TV"
+      ],
+      "SK": [
+       "Kanal1"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-04",
@@ -16792,7 +21092,12 @@
       "Telstar",
       "Groningen"
      ],
-     "time": "20:00"
+     "time": "20:00",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -16804,7 +21109,33 @@
       "Willem II",
       "Feyenoord"
      ],
-     "time": "16:30"
+     "time": "16:30",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Sportdigital"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "NL": [
+       "ESPN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SK": [
+       "Kanal1"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -16816,7 +21147,12 @@
       "Sparta Rotterdam",
       "N.E.C."
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -16828,7 +21164,30 @@
       "AZ Alkmaar",
       "PSV Eindhoven"
      ],
-     "time": "20:00"
+     "time": "20:00",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Sportdigital"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "NL": [
+       "ESPN"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SK": [
+       "Kanal1"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -16840,7 +21199,12 @@
       "Fortuna Sittard",
       "PEC Zwolle"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -16852,7 +21216,12 @@
       "Heerenveen",
       "Cambuur"
      ],
-     "time": "12:15"
+     "time": "12:15",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -16864,7 +21233,12 @@
       "Ajax",
       "Utrecht"
      ],
-     "time": "14:30"
+     "time": "14:30",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -16876,7 +21250,12 @@
       "Go Ahead Eagles",
       "Twente"
      ],
-     "time": "14:30"
+     "time": "14:30",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -16888,7 +21267,12 @@
       "ADO Den Haag",
       "Excelsior"
      ],
-     "time": "16:45"
+     "time": "16:45",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -16900,7 +21284,12 @@
       "Utrecht",
       "Fortuna Sittard"
      ],
-     "time": "16:30"
+     "time": "16:30",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -16912,7 +21301,12 @@
       "Heerenveen",
       "Go Ahead Eagles"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -16924,7 +21318,12 @@
       "PEC Zwolle",
       "Excelsior"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -16936,7 +21335,12 @@
       "PSV Eindhoven",
       "Telstar"
      ],
-     "time": "12:15"
+     "time": "12:15",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -16948,7 +21352,12 @@
       "Groningen",
       "Feyenoord"
      ],
-     "time": "14:30"
+     "time": "14:30",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -16960,7 +21369,12 @@
       "Willem II",
       "ADO Den Haag"
      ],
-     "time": "14:30"
+     "time": "14:30",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -16972,7 +21386,12 @@
       "AZ Alkmaar",
       "N.E.C."
      ],
-     "time": "16:45"
+     "time": "16:45",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -16984,7 +21403,12 @@
       "Ajax",
       "Cambuur"
      ],
-     "time": "20:00"
+     "time": "20:00",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-18",
@@ -17641,7 +22065,18 @@
       "Gil Vicente",
       "Estoril"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "FR": [
+       "beIN Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -17653,7 +22088,57 @@
       "Porto",
       "Sporting Lisbona"
      ],
-     "time": "21:30"
+     "time": "21:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Sportdigital"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "Voyo"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "NL": [
+       "Ziggo Sport"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "RO": [
+       "Digi Sport"
+      ],
+      "SE": [
+       "TV4"
+      ],
+      "SK": [
+       "Kanal1"
+      ],
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-11-30",
@@ -17665,7 +22150,45 @@
       "Benfica",
       "Famalicão"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Oneplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "Voyo"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "BTV"
+      ],
+      "RO": [
+       "Digi Sport"
+      ],
+      "SE": [
+       "TV4"
+      ],
+      "SK": [
+       "Kanal1"
+      ],
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-11-30",
@@ -17677,7 +22200,39 @@
       "Casa Pia",
       "Braga"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "CY": [
+       "Cytavision"
+      ],
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Sportdigital"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "SK": [
+       "Kanal1"
+      ],
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-04",
@@ -17689,7 +22244,33 @@
       "Sporting Lisbona",
       "Marítimo"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Sportdigital"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "SE": [
+       "TV4"
+      ],
+      "SK": [
+       "Kanal1"
+      ],
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -17701,7 +22282,24 @@
       "Nacional",
       "Benfica"
      ],
-     "time": "16:30"
+     "time": "16:30",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "SK": [
+       "Kanal1"
+      ],
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -17713,7 +22311,24 @@
       "Santa Clara",
       "Porto"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SK": [
+       "Kanal1"
+      ],
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -17749,7 +22364,12 @@
       "Rio Ave",
       "Casa Pia"
      ],
-     "time": "16:30"
+     "time": "16:30",
+     "broadcasters": {
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -17785,7 +22405,12 @@
       "Alverca",
       "Moreirense"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
@@ -18198,7 +22823,25 @@
       "Al Hilal",
       "Al Diriyah"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay",
+       "Strike"
+      ],
+      "DE": [
+       "Sportdigital"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "US": [
+       "FOX"
+      ]
+     }
     },
     {
      "date": "2026-12-04",
@@ -18234,7 +22877,21 @@
       "Al Ahli",
       "Al Faisaly"
      ],
-     "time": "16:15"
+     "time": "16:15",
+     "broadcasters": {
+      "DE": [
+       "Sportdigital"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "US": [
+       "FOX"
+      ]
+     }
     },
     {
      "date": "2026-12-04",
@@ -18246,7 +22903,22 @@
       "Al Nassr",
       "Al Qadsiah"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay",
+       "Strike"
+      ],
+      "DE": [
+       "Sportdigital"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "US": [
+       "FOX"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -18342,7 +23014,12 @@
       "Al Kholood",
       "Al Hilal"
      ],
-     "time": "15:50"
+     "time": "15:50",
+     "broadcasters": {
+      "US": [
+       "FOX"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
@@ -18354,7 +23031,12 @@
       "Al Ittihad",
       "Al Ahli"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "US": [
+       "FOX"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
