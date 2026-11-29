@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291532,
- "generated": "2026-11-29T15:32:54Z",
+ "version": 202611291555,
+ "generated": "2026-11-29T15:55:38Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -12285,18 +12285,6 @@
     {
      "date": "2026-12-13",
      "title": {
-      "it": "Everton – Brighton",
-      "en": "Everton – Brighton"
-     },
-     "teams": [
-      "Everton",
-      "Brighton"
-     ],
-     "time": "15:00"
-    },
-    {
-     "date": "2026-12-13",
-     "title": {
       "it": "Sunderland – Nottingham Forest",
       "en": "Sunderland – Nottingham Forest"
      },
@@ -13721,12 +13709,12 @@
     {
      "date": "2026-12-02",
      "title": {
-      "it": "Atlético Madrid – Barcellona",
-      "en": "Atlético Madrid – Barcelona"
+      "it": "Barcellona – Atlético Madrid",
+      "en": "Barcelona – Atlético Madrid"
      },
      "teams": [
-      "Atlético Madrid",
-      "Barcellona"
+      "Barcellona",
+      "Atlético Madrid"
      ],
      "time": "21:30"
     },
@@ -13983,6 +13971,31 @@
      "time": "21:00"
     }
    ],
+   "broadcasters": {
+    "DE": [
+     "DAZN"
+    ],
+    "ES": [
+     "Movistar",
+     "DAZN"
+    ],
+    "FR": [
+     "DAZN",
+     "Disney+"
+    ],
+    "GB": [
+     "Disney+",
+     "Premier Sports"
+    ],
+    "IT": [
+     "DAZN"
+    ],
+    "US": [
+     "ESPN+",
+     "ESPN",
+     "ESPN Deportes"
+    ]
+   },
    "sport": {
     "id": "football",
     "title": {
@@ -17070,6 +17083,449 @@
       "PEC Zwolle"
      ],
      "time": "20:00"
+    },
+    {
+     "date": "2027-01-08",
+     "title": {
+      "it": "Twente – Fortuna Sittard",
+      "en": "Twente – Fortuna Sittard"
+     },
+     "teams": [
+      "Twente",
+      "Fortuna Sittard"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-09",
+     "title": {
+      "it": "Sparta Rotterdam – Excelsior",
+      "en": "Sparta Rotterdam – Excelsior"
+     },
+     "teams": [
+      "Sparta Rotterdam",
+      "Excelsior"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-09",
+     "title": {
+      "it": "PEC Zwolle – Utrecht",
+      "en": "PEC Zwolle – Utrecht"
+     },
+     "teams": [
+      "PEC Zwolle",
+      "Utrecht"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-01-09",
+     "title": {
+      "it": "Willem II – Ajax",
+      "en": "Willem II – Ajax"
+     },
+     "teams": [
+      "Willem II",
+      "Ajax"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-09",
+     "title": {
+      "it": "AZ Alkmaar – Heerenveen",
+      "en": "AZ Alkmaar – Heerenveen"
+     },
+     "teams": [
+      "AZ Alkmaar",
+      "Heerenveen"
+     ],
+     "time": "21:00"
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "N.E.C. – Cambuur",
+      "en": "N.E.C. – Cambuur"
+     },
+     "teams": [
+      "N.E.C.",
+      "Cambuur"
+     ],
+     "time": "12:15"
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "ADO Den Haag – Telstar",
+      "en": "ADO Den Haag – Telstar"
+     },
+     "teams": [
+      "ADO Den Haag",
+      "Telstar"
+     ],
+     "time": "14:30"
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Feyenoord – PSV Eindhoven",
+      "en": "Feyenoord – PSV Eindhoven"
+     },
+     "teams": [
+      "Feyenoord",
+      "PSV Eindhoven"
+     ],
+     "time": "14:30"
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Groningen – Go Ahead Eagles",
+      "en": "Groningen – Go Ahead Eagles"
+     },
+     "teams": [
+      "Groningen",
+      "Go Ahead Eagles"
+     ],
+     "time": "16:45"
+    },
+    {
+     "date": "2027-01-15",
+     "title": {
+      "it": "Heerenveen – Sparta Rotterdam",
+      "en": "Heerenveen – Sparta Rotterdam"
+     },
+     "teams": [
+      "Heerenveen",
+      "Sparta Rotterdam"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Telstar – N.E.C.",
+      "en": "Telstar – N.E.C."
+     },
+     "teams": [
+      "Telstar",
+      "N.E.C."
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Excelsior – Feyenoord",
+      "en": "Excelsior – Feyenoord"
+     },
+     "teams": [
+      "Excelsior",
+      "Feyenoord"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "ADO Den Haag – PEC Zwolle",
+      "en": "ADO Den Haag – PEC Zwolle"
+     },
+     "teams": [
+      "ADO Den Haag",
+      "PEC Zwolle"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Fortuna Sittard – PSV Eindhoven",
+      "en": "Fortuna Sittard – PSV Eindhoven"
+     },
+     "teams": [
+      "Fortuna Sittard",
+      "PSV Eindhoven"
+     ],
+     "time": "21:00"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Utrecht – Twente",
+      "en": "Utrecht – Twente"
+     },
+     "teams": [
+      "Utrecht",
+      "Twente"
+     ],
+     "time": "12:15"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Ajax – Groningen",
+      "en": "Ajax – Groningen"
+     },
+     "teams": [
+      "Ajax",
+      "Groningen"
+     ],
+     "time": "14:30"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Go Ahead Eagles – AZ Alkmaar",
+      "en": "Go Ahead Eagles – AZ Alkmaar"
+     },
+     "teams": [
+      "Go Ahead Eagles",
+      "AZ Alkmaar"
+     ],
+     "time": "14:30"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Cambuur – Willem II",
+      "en": "Cambuur – Willem II"
+     },
+     "teams": [
+      "Cambuur",
+      "Willem II"
+     ],
+     "time": "16:45"
+    },
+    {
+     "date": "2027-01-22",
+     "title": {
+      "it": "Excelsior – Fortuna Sittard",
+      "en": "Excelsior – Fortuna Sittard"
+     },
+     "teams": [
+      "Excelsior",
+      "Fortuna Sittard"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Ajax – Telstar",
+      "en": "Ajax – Telstar"
+     },
+     "teams": [
+      "Ajax",
+      "Telstar"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Feyenoord – PEC Zwolle",
+      "en": "Feyenoord – PEC Zwolle"
+     },
+     "teams": [
+      "Feyenoord",
+      "PEC Zwolle"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Twente – Heerenveen",
+      "en": "Twente – Heerenveen"
+     },
+     "teams": [
+      "Twente",
+      "Heerenveen"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "PSV Eindhoven – ADO Den Haag",
+      "en": "PSV Eindhoven – ADO Den Haag"
+     },
+     "teams": [
+      "PSV Eindhoven",
+      "ADO Den Haag"
+     ],
+     "time": "21:00"
+    },
+    {
+     "date": "2027-01-24",
+     "title": {
+      "it": "Go Ahead Eagles – Cambuur",
+      "en": "Go Ahead Eagles – Cambuur"
+     },
+     "teams": [
+      "Go Ahead Eagles",
+      "Cambuur"
+     ],
+     "time": "12:15"
+    },
+    {
+     "date": "2027-01-24",
+     "title": {
+      "it": "N.E.C. – Willem II",
+      "en": "N.E.C. – Willem II"
+     },
+     "teams": [
+      "N.E.C.",
+      "Willem II"
+     ],
+     "time": "14:30"
+    },
+    {
+     "date": "2027-01-24",
+     "title": {
+      "it": "Sparta Rotterdam – Groningen",
+      "en": "Sparta Rotterdam – Groningen"
+     },
+     "teams": [
+      "Sparta Rotterdam",
+      "Groningen"
+     ],
+     "time": "14:30"
+    },
+    {
+     "date": "2027-01-24",
+     "title": {
+      "it": "AZ Alkmaar – Utrecht",
+      "en": "AZ Alkmaar – Utrecht"
+     },
+     "teams": [
+      "AZ Alkmaar",
+      "Utrecht"
+     ],
+     "time": "16:45"
+    },
+    {
+     "date": "2027-01-29",
+     "title": {
+      "it": "Utrecht – Excelsior",
+      "en": "Utrecht – Excelsior"
+     },
+     "teams": [
+      "Utrecht",
+      "Excelsior"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "Sparta Rotterdam – Telstar",
+      "en": "Sparta Rotterdam – Telstar"
+     },
+     "teams": [
+      "Sparta Rotterdam",
+      "Telstar"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "ADO Den Haag – Go Ahead Eagles",
+      "en": "ADO Den Haag – Go Ahead Eagles"
+     },
+     "teams": [
+      "ADO Den Haag",
+      "Go Ahead Eagles"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "Willem II – PSV Eindhoven",
+      "en": "Willem II – PSV Eindhoven"
+     },
+     "teams": [
+      "Willem II",
+      "PSV Eindhoven"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "PEC Zwolle – Fortuna Sittard",
+      "en": "PEC Zwolle – Fortuna Sittard"
+     },
+     "teams": [
+      "PEC Zwolle",
+      "Fortuna Sittard"
+     ],
+     "time": "21:00"
+    },
+    {
+     "date": "2027-01-31",
+     "title": {
+      "it": "Heerenveen – Ajax",
+      "en": "Heerenveen – Ajax"
+     },
+     "teams": [
+      "Heerenveen",
+      "Ajax"
+     ],
+     "time": "12:15"
+    },
+    {
+     "date": "2027-01-31",
+     "title": {
+      "it": "AZ Alkmaar – Feyenoord",
+      "en": "AZ Alkmaar – Feyenoord"
+     },
+     "teams": [
+      "AZ Alkmaar",
+      "Feyenoord"
+     ],
+     "time": "14:30"
+    },
+    {
+     "date": "2027-01-31",
+     "title": {
+      "it": "Twente – Cambuur",
+      "en": "Twente – Cambuur"
+     },
+     "teams": [
+      "Twente",
+      "Cambuur"
+     ],
+     "time": "14:30"
+    },
+    {
+     "date": "2027-01-31",
+     "title": {
+      "it": "Groningen – N.E.C.",
+      "en": "Groningen – N.E.C."
+     },
+     "teams": [
+      "Groningen",
+      "N.E.C."
+     ],
+     "time": "16:45"
+    },
+    {
+     "date": "2027-02-06",
+     "title": {
+      "it": "Twente – Sparta Rotterdam",
+      "en": "Twente – Sparta Rotterdam"
+     },
+     "teams": [
+      "Twente",
+      "Sparta Rotterdam"
+     ]
     }
    ],
    "sport": {
@@ -18173,7 +18629,7 @@
       "Portland Timbers",
       "FC Dallas"
      ],
-     "time": "04:30"
+     "time": "04:45"
     },
     {
      "date": "2026-11-29",
@@ -18210,6 +18666,42 @@
       "New England Revolution"
      ],
      "time": "22:30"
+    },
+    {
+     "date": "2026-12-03",
+     "title": {
+      "it": "San Jose Earthquakes – Houston Dynamo FC",
+      "en": "San Jose Earthquakes – Houston Dynamo FC"
+     },
+     "teams": [
+      "San Jose Earthquakes",
+      "Houston Dynamo FC"
+     ],
+     "time": "04:00"
+    },
+    {
+     "date": "2026-12-03",
+     "title": {
+      "it": "St. Louis CITY SC – LAFC",
+      "en": "St. Louis CITY SC – LAFC"
+     },
+     "teams": [
+      "St. Louis CITY SC",
+      "LAFC"
+     ],
+     "time": "02:30"
+    },
+    {
+     "date": "2026-12-03",
+     "title": {
+      "it": "New England Revolution – Philadelphia Union",
+      "en": "New England Revolution – Philadelphia Union"
+     },
+     "teams": [
+      "New England Revolution",
+      "Philadelphia Union"
+     ],
+     "time": "01:00"
     }
    ],
    "sport": {
@@ -31031,18 +31523,6 @@
        "NBCSCA"
       ]
      }
-    },
-    {
-     "date": "2026-12-20",
-     "title": {
-      "it": "Ottawa Senators – Chicago Blackhawks",
-      "en": "Ottawa Senators – Chicago Blackhawks"
-     },
-     "teams": [
-      "Ottawa Senators",
-      "Chicago Blackhawks"
-     ],
-     "time": "14:00"
     },
     {
      "date": "2026-12-20",
