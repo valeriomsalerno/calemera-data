@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291312,
- "generated": "2026-11-29T13:12:31Z",
+ "version": 202611291532,
+ "generated": "2026-11-29T15:32:54Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -8744,7 +8744,12 @@
       "AZ Alkmaar",
       "Sturm Graz"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8756,7 +8761,12 @@
       "Anderlecht",
       "Hoffenheim"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8768,7 +8778,12 @@
       "Ararat-Armenia",
       "N.E.C."
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8780,7 +8795,12 @@
       "Hapoel Beer-Sheva",
       "Juventus"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8792,7 +8812,12 @@
       "Jagiellonia",
       "Crystal Palace"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8804,7 +8829,12 @@
       "Marsiglia",
       "Celta"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8816,7 +8846,12 @@
       "Omonia",
       "Celtic"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8828,7 +8863,12 @@
       "Rennes",
       "Dinamo Zagabria"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8840,7 +8880,12 @@
       "Benfica",
       "OFI Creta"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8852,7 +8897,12 @@
       "Bournemouth",
       "Viktoria Plzeň"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8864,7 +8914,12 @@
       "Celje",
       "Olympiacos"
      ],
-     "time": "18:45"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8876,7 +8931,12 @@
       "Lech Poznań",
       "Ferencváros"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8888,7 +8948,12 @@
       "Leverkusen",
       "Beşiktaş"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8900,7 +8965,12 @@
       "Levski Sofia",
       "Lillestrøm"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8912,7 +8982,12 @@
       "Lione",
       "Union Saint-Gilloise"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8924,7 +8999,12 @@
       "Milan",
       "Sunderland"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8936,7 +9016,12 @@
       "Real Sociedad",
       "Torreense"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -8948,7 +9033,12 @@
       "Salisburgo",
       "Sparta Praga"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -8960,7 +9050,12 @@
       "Ararat-Armenia",
       "Celje"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -8972,7 +9067,12 @@
       "Beşiktaş",
       "Union Saint-Gilloise"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -8984,7 +9084,12 @@
       "Ferencváros",
       "Juventus"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -8996,7 +9101,12 @@
       "Jagiellonia",
       "Lione"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9008,7 +9118,12 @@
       "Lillestrøm",
       "Bournemouth"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9020,7 +9135,12 @@
       "N.E.C.",
       "Benfica"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9032,7 +9152,12 @@
       "Olympiacos",
       "Hoffenheim"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9044,7 +9169,12 @@
       "Real Sociedad",
       "Viktoria Plzeň"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9056,7 +9186,12 @@
       "Sturm Graz",
       "OFI Creta"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9068,7 +9203,12 @@
       "AZ Alkmaar",
       "Dinamo Zagabria"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9080,7 +9220,12 @@
       "Anderlecht",
       "Sunderland"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9092,7 +9237,12 @@
       "Celtic",
       "Marsiglia"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9104,7 +9254,12 @@
       "Crystal Palace",
       "Sparta Praga"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9116,7 +9271,12 @@
       "Hapoel Beer-Sheva",
       "Celta"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9128,7 +9288,12 @@
       "Lech Poznań",
       "Torreense"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9140,7 +9305,12 @@
       "Leverkusen",
       "Salisburgo"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9152,7 +9322,12 @@
       "Levski Sofia",
       "Milan"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-21",
@@ -9164,7 +9339,12 @@
       "Rennes",
       "Omonia"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9176,7 +9356,12 @@
       "Benfica",
       "AZ Alkmaar"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9188,7 +9373,12 @@
       "Bournemouth",
       "Hapoel Beer-Sheva"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9200,7 +9390,12 @@
       "Celje",
       "N.E.C."
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9212,7 +9407,12 @@
       "Celta",
       "Lillestrøm"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9224,7 +9424,12 @@
       "Dinamo Zagabria",
       "Sturm Graz"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9236,7 +9441,12 @@
       "Hoffenheim",
       "Ferencváros"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9248,7 +9458,12 @@
       "Juventus",
       "Real Sociedad"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9260,7 +9475,12 @@
       "Lione",
       "Leverkusen"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9272,7 +9492,12 @@
       "Marsiglia",
       "Anderlecht"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9284,7 +9509,12 @@
       "Milan",
       "Ararat-Armenia"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9296,7 +9526,12 @@
       "OFI Creta",
       "Lech Poznań"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9308,7 +9543,12 @@
       "Omonia",
       "Beşiktaş"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9320,7 +9560,12 @@
       "Salisburgo",
       "Crystal Palace"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9332,7 +9577,12 @@
       "Sparta Praga",
       "Rennes"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9344,7 +9594,12 @@
       "Sunderland",
       "Levski Sofia"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9356,7 +9611,12 @@
       "Torreense",
       "Olympiacos"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9368,7 +9628,12 @@
       "Union Saint-Gilloise",
       "Celtic"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-28",
@@ -9380,7 +9645,12 @@
       "Viktoria Plzeň",
       "Jagiellonia"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     }
    ],
    "sport": {
@@ -10575,7 +10845,12 @@
       "Viking",
       "Feyenoord"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -10587,7 +10862,12 @@
       "Villarreal",
       "Sabah"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -10599,7 +10879,12 @@
       "AEK Atene",
       "Galatasaray"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -10611,7 +10896,12 @@
       "Roma",
       "Sporting Lisbona"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -10623,7 +10913,12 @@
       "Aston Villa",
       "Paris Saint-Germain"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -10635,7 +10930,12 @@
       "Barcellona",
       "Manchester City"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -10647,7 +10947,12 @@
       "Bayern Monaco",
       "Slavia Praga"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -10659,7 +10964,12 @@
       "Manchester United",
       "Lipsia"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -10671,7 +10981,12 @@
       "Napoli",
       "Club Brugge"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10683,7 +10998,12 @@
       "Real Betis",
       "Como"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10695,7 +11015,12 @@
       "Slovan Bratislava",
       "Shakhtar Donetsk"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10707,7 +11032,12 @@
       "Arsenal",
       "Real Madrid"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10719,7 +11049,12 @@
       "Borussia Dortmund",
       "Inter"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Amazon Prime"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10731,7 +11066,12 @@
       "LASK",
       "Fenerbahçe"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10743,7 +11083,12 @@
       "Liverpool",
       "Porto"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10755,7 +11100,12 @@
       "Lens",
       "Bodø/Glimt"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10767,7 +11117,12 @@
       "PSV Eindhoven",
       "Atlético Madrid"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -10779,7 +11134,12 @@
       "Stoccarda",
       "Lille"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "IT": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2027-01-19",
@@ -20524,7 +20884,12 @@
       "Cincinnati Bengals",
       "New Orleans Saints"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -20536,7 +20901,12 @@
       "Indianapolis Colts",
       "New York Giants"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -20548,7 +20918,12 @@
       "Miami Dolphins",
       "New York Jets"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -20560,7 +20935,12 @@
       "Minnesota Vikings",
       "Atlanta Falcons"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -20572,7 +20952,12 @@
       "Jacksonville Jaguars",
       "Tennessee Titans"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -20584,7 +20969,12 @@
       "Houston Texans",
       "Baltimore Ravens"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -20596,7 +20986,12 @@
       "Los Angeles Chargers",
       "New England Patriots"
      ],
-     "time": "22:05"
+     "time": "22:05",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -20608,7 +21003,12 @@
       "Arizona Cardinals",
       "Washington Commanders"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -20620,7 +21020,12 @@
       "San Francisco 49ers",
       "Seattle Seahawks"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-11-30",
@@ -20632,7 +21037,12 @@
       "Cleveland Browns",
       "Las Vegas Raiders"
      ],
-     "time": "02:20"
+     "time": "02:20",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-01",
@@ -20644,7 +21054,12 @@
       "Tampa Bay Buccaneers",
       "Carolina Panthers"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-04",
@@ -20656,7 +21071,12 @@
       "Los Angeles Rams",
       "Kansas City Chiefs"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20668,7 +21088,12 @@
       "Atlanta Falcons",
       "Detroit Lions"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20680,7 +21105,12 @@
       "Chicago Bears",
       "Jacksonville Jaguars"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20692,7 +21122,12 @@
       "Cleveland Browns",
       "Cincinnati Bengals"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20704,7 +21139,12 @@
       "Tennessee Titans",
       "Washington Commanders"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20716,7 +21156,12 @@
       "New Orleans Saints",
       "Green Bay Packers"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20728,7 +21173,12 @@
       "New York Giants",
       "San Francisco 49ers"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20740,7 +21190,12 @@
       "Tampa Bay Buccaneers",
       "Los Angeles Chargers"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20752,7 +21207,12 @@
       "Denver Broncos",
       "Miami Dolphins"
      ],
-     "time": "22:05"
+     "time": "22:05",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20764,7 +21224,12 @@
       "Arizona Cardinals",
       "Philadelphia Eagles"
      ],
-     "time": "22:05"
+     "time": "22:05",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20776,7 +21241,12 @@
       "Minnesota Vikings",
       "Carolina Panthers"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -20788,7 +21258,12 @@
       "New England Patriots",
       "Buffalo Bills"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-07",
@@ -20800,7 +21275,12 @@
       "Pittsburgh Steelers",
       "Houston Texans"
      ],
-     "time": "02:20"
+     "time": "02:20",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -20812,7 +21292,13 @@
       "Seattle Seahawks",
       "Dallas Cowboys"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "ESPN",
+       "ABC"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
@@ -20824,7 +21310,12 @@
       "New England Patriots",
       "Minnesota Vikings"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20836,7 +21327,12 @@
       "Cleveland Browns",
       "Atlanta Falcons"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20848,7 +21344,12 @@
       "Detroit Lions",
       "Tennessee Titans"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20860,7 +21361,12 @@
       "Miami Dolphins",
       "Chicago Bears"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20872,7 +21378,12 @@
       "New York Jets",
       "Denver Broncos"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20884,7 +21395,12 @@
       "Philadelphia Eagles",
       "Indianapolis Colts"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20896,7 +21412,12 @@
       "Washington Commanders",
       "Houston Texans"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20908,7 +21429,12 @@
       "Carolina Panthers",
       "New Orleans Saints"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20920,7 +21446,12 @@
       "Baltimore Ravens",
       "Tampa Bay Buccaneers"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20932,7 +21463,12 @@
       "Las Vegas Raiders",
       "Los Angeles Chargers"
      ],
-     "time": "22:05"
+     "time": "22:05",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20944,7 +21480,12 @@
       "Cincinnati Bengals",
       "Kansas City Chiefs"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20956,7 +21497,12 @@
       "San Francisco 49ers",
       "Los Angeles Rams"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -20968,7 +21514,12 @@
       "Seattle Seahawks",
       "New York Giants"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-14",
@@ -20980,7 +21531,12 @@
       "Green Bay Packers",
       "Buffalo Bills"
      ],
-     "time": "02:20"
+     "time": "02:20",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -20992,7 +21548,12 @@
       "Jacksonville Jaguars",
       "Pittsburgh Steelers"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-18",
@@ -21004,7 +21565,12 @@
       "Los Angeles Chargers",
       "San Francisco 49ers"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -21016,7 +21582,12 @@
       "Philadelphia Eagles",
       "Seattle Seahawks"
      ],
-     "time": "23:00"
+     "time": "23:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21028,7 +21599,12 @@
       "Buffalo Bills",
       "Chicago Bears"
      ],
-     "time": "02:20"
+     "time": "02:20",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21040,7 +21616,12 @@
       "Green Bay Packers",
       "Miami Dolphins"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21052,7 +21633,12 @@
       "Tennessee Titans",
       "Indianapolis Colts"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21064,7 +21650,12 @@
       "New York Giants",
       "Cleveland Browns"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21076,7 +21667,12 @@
       "Pittsburgh Steelers",
       "Baltimore Ravens"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21088,7 +21684,12 @@
       "Tampa Bay Buccaneers",
       "New Orleans Saints"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21100,7 +21701,12 @@
       "Washington Commanders",
       "Atlanta Falcons"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21112,7 +21718,12 @@
       "Carolina Panthers",
       "Cincinnati Bengals"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21124,7 +21735,12 @@
       "Houston Texans",
       "Jacksonville Jaguars"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21136,7 +21752,12 @@
       "Arizona Cardinals",
       "New York Jets"
      ],
-     "time": "22:05"
+     "time": "22:05",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21148,7 +21769,12 @@
       "Las Vegas Raiders",
       "Denver Broncos"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -21160,7 +21786,12 @@
       "Los Angeles Rams",
       "Dallas Cowboys"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-21",
@@ -21172,7 +21803,12 @@
       "Minnesota Vikings",
       "Detroit Lions"
      ],
-     "time": "02:20"
+     "time": "02:20",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -21184,7 +21820,13 @@
       "Kansas City Chiefs",
       "New England Patriots"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "ESPN",
+       "ABC"
+      ]
+     }
     },
     {
      "date": "2026-12-25",
@@ -21196,7 +21838,12 @@
       "Philadelphia Eagles",
       "Houston Texans"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-25",
@@ -21208,7 +21855,12 @@
       "Chicago Bears",
       "Green Bay Packers"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Netflix"
+      ]
+     }
     },
     {
      "date": "2026-12-25",
@@ -21220,7 +21872,12 @@
       "Denver Broncos",
       "Buffalo Bills"
      ],
-     "time": "22:30"
+     "time": "22:30",
+     "broadcasters": {
+      "US": [
+       "Netflix"
+      ]
+     }
     },
     {
      "date": "2026-12-26",
@@ -21232,7 +21889,12 @@
       "Seattle Seahawks",
       "Los Angeles Rams"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -21244,7 +21906,12 @@
       "Miami Dolphins",
       "Los Angeles Chargers"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -21256,7 +21923,12 @@
       "New Orleans Saints",
       "Arizona Cardinals"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -21268,7 +21940,12 @@
       "New York Jets",
       "New England Patriots"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -21280,7 +21957,12 @@
       "Baltimore Ravens",
       "Cleveland Browns"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -21292,7 +21974,12 @@
       "Las Vegas Raiders",
       "Tennessee Titans"
      ],
-     "time": "22:05"
+     "time": "22:05",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -21304,7 +21991,12 @@
       "Kansas City Chiefs",
       "San Francisco 49ers"
      ],
-     "time": "22:25"
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -21316,7 +22008,12 @@
       "Dallas Cowboys",
       "Jacksonville Jaguars"
      ],
-     "time": "02:20"
+     "time": "02:20",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-29",
@@ -21328,7 +22025,56 @@
       "Detroit Lions",
       "New York Giants"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "ESPN"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Atlanta Falcons – Tampa Bay Buccaneers",
+      "en": "Atlanta Falcons – Tampa Bay Buccaneers"
+     },
+     "teams": [
+      "Atlanta Falcons",
+      "Tampa Bay Buccaneers"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Indianapolis Colts – Cincinnati Bengals",
+      "en": "Indianapolis Colts – Cincinnati Bengals"
+     },
+     "teams": [
+      "Indianapolis Colts",
+      "Cincinnati Bengals"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Minnesota Vikings – Washington Commanders",
+      "en": "Minnesota Vikings – Washington Commanders"
+     },
+     "teams": [
+      "Minnesota Vikings",
+      "Washington Commanders"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Pittsburgh Steelers – Carolina Panthers",
+      "en": "Pittsburgh Steelers – Carolina Panthers"
+     },
+     "teams": [
+      "Pittsburgh Steelers",
+      "Carolina Panthers"
+     ]
     },
     {
      "date": "2027-01-01",
@@ -21340,7 +22086,419 @@
       "Cincinnati Bengals",
       "Baltimore Ravens"
      ],
-     "time": "02:15"
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "New England Patriots – Denver Broncos",
+      "en": "New England Patriots – Denver Broncos"
+     },
+     "teams": [
+      "New England Patriots",
+      "Denver Broncos"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Los Angeles Chargers – Kansas City Chiefs",
+      "en": "Los Angeles Chargers – Kansas City Chiefs"
+     },
+     "teams": [
+      "Los Angeles Chargers",
+      "Kansas City Chiefs"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Tampa Bay Buccaneers – Los Angeles Rams",
+      "en": "Tampa Bay Buccaneers – Los Angeles Rams"
+     },
+     "teams": [
+      "Tampa Bay Buccaneers",
+      "Los Angeles Rams"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Jacksonville Jaguars – Washington Commanders",
+      "en": "Jacksonville Jaguars – Washington Commanders"
+     },
+     "teams": [
+      "Jacksonville Jaguars",
+      "Washington Commanders"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Atlanta Falcons – New Orleans Saints",
+      "en": "Atlanta Falcons – New Orleans Saints"
+     },
+     "teams": [
+      "Atlanta Falcons",
+      "New Orleans Saints"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Cleveland Browns – Indianapolis Colts",
+      "en": "Cleveland Browns – Indianapolis Colts"
+     },
+     "teams": [
+      "Cleveland Browns",
+      "Indianapolis Colts"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Dallas Cowboys – New York Giants",
+      "en": "Dallas Cowboys – New York Giants"
+     },
+     "teams": [
+      "Dallas Cowboys",
+      "New York Giants"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Tennessee Titans – Pittsburgh Steelers",
+      "en": "Tennessee Titans – Pittsburgh Steelers"
+     },
+     "teams": [
+      "Tennessee Titans",
+      "Pittsburgh Steelers"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Miami Dolphins – Buffalo Bills",
+      "en": "Miami Dolphins – Buffalo Bills"
+     },
+     "teams": [
+      "Miami Dolphins",
+      "Buffalo Bills"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "New York Jets – Minnesota Vikings",
+      "en": "New York Jets – Minnesota Vikings"
+     },
+     "teams": [
+      "New York Jets",
+      "Minnesota Vikings"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Carolina Panthers – Seattle Seahawks",
+      "en": "Carolina Panthers – Seattle Seahawks"
+     },
+     "teams": [
+      "Carolina Panthers",
+      "Seattle Seahawks"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Arizona Cardinals – Las Vegas Raiders",
+      "en": "Arizona Cardinals – Las Vegas Raiders"
+     },
+     "teams": [
+      "Arizona Cardinals",
+      "Las Vegas Raiders"
+     ],
+     "time": "22:05",
+     "broadcasters": {
+      "US": [
+       "CBS"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Chicago Bears – Detroit Lions",
+      "en": "Chicago Bears – Detroit Lions"
+     },
+     "teams": [
+      "Chicago Bears",
+      "Detroit Lions"
+     ],
+     "time": "22:25",
+     "broadcasters": {
+      "US": [
+       "Fox"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-04",
+     "title": {
+      "it": "San Francisco 49ers – Philadelphia Eagles",
+      "en": "San Francisco 49ers – Philadelphia Eagles"
+     },
+     "teams": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+     ],
+     "time": "02:20",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-05",
+     "title": {
+      "it": "Green Bay Packers – Houston Texans",
+      "en": "Green Bay Packers – Houston Texans"
+     },
+     "teams": [
+      "Green Bay Packers",
+      "Houston Texans"
+     ],
+     "time": "02:15",
+     "broadcasters": {
+      "US": [
+       "ESPN"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Buffalo Bills – New York Jets",
+      "en": "Buffalo Bills – New York Jets"
+     },
+     "teams": [
+      "Buffalo Bills",
+      "New York Jets"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Cincinnati Bengals – Cleveland Browns",
+      "en": "Cincinnati Bengals – Cleveland Browns"
+     },
+     "teams": [
+      "Cincinnati Bengals",
+      "Cleveland Browns"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Denver Broncos – Los Angeles Chargers",
+      "en": "Denver Broncos – Los Angeles Chargers"
+     },
+     "teams": [
+      "Denver Broncos",
+      "Los Angeles Chargers"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Green Bay Packers – Detroit Lions",
+      "en": "Green Bay Packers – Detroit Lions"
+     },
+     "teams": [
+      "Green Bay Packers",
+      "Detroit Lions"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Indianapolis Colts – Jacksonville Jaguars",
+      "en": "Indianapolis Colts – Jacksonville Jaguars"
+     },
+     "teams": [
+      "Indianapolis Colts",
+      "Jacksonville Jaguars"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Kansas City Chiefs – Las Vegas Raiders",
+      "en": "Kansas City Chiefs – Las Vegas Raiders"
+     },
+     "teams": [
+      "Kansas City Chiefs",
+      "Las Vegas Raiders"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Los Angeles Rams – Seattle Seahawks",
+      "en": "Los Angeles Rams – Seattle Seahawks"
+     },
+     "teams": [
+      "Los Angeles Rams",
+      "Seattle Seahawks"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Minnesota Vikings – Chicago Bears",
+      "en": "Minnesota Vikings – Chicago Bears"
+     },
+     "teams": [
+      "Minnesota Vikings",
+      "Chicago Bears"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "New England Patriots – Miami Dolphins",
+      "en": "New England Patriots – Miami Dolphins"
+     },
+     "teams": [
+      "New England Patriots",
+      "Miami Dolphins"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "New Orleans Saints – Tampa Bay Buccaneers",
+      "en": "New Orleans Saints – Tampa Bay Buccaneers"
+     },
+     "teams": [
+      "New Orleans Saints",
+      "Tampa Bay Buccaneers"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "New York Giants – Philadelphia Eagles",
+      "en": "New York Giants – Philadelphia Eagles"
+     },
+     "teams": [
+      "New York Giants",
+      "Philadelphia Eagles"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Arizona Cardinals – San Francisco 49ers",
+      "en": "Arizona Cardinals – San Francisco 49ers"
+     },
+     "teams": [
+      "Arizona Cardinals",
+      "San Francisco 49ers"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Washington Commanders – Dallas Cowboys",
+      "en": "Washington Commanders – Dallas Cowboys"
+     },
+     "teams": [
+      "Washington Commanders",
+      "Dallas Cowboys"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Carolina Panthers – Atlanta Falcons",
+      "en": "Carolina Panthers – Atlanta Falcons"
+     },
+     "teams": [
+      "Carolina Panthers",
+      "Atlanta Falcons"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Baltimore Ravens – Pittsburgh Steelers",
+      "en": "Baltimore Ravens – Pittsburgh Steelers"
+     },
+     "teams": [
+      "Baltimore Ravens",
+      "Pittsburgh Steelers"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Houston Texans – Tennessee Titans",
+      "en": "Houston Texans – Tennessee Titans"
+     },
+     "teams": [
+      "Houston Texans",
+      "Tennessee Titans"
+     ]
     }
    ],
    "sport": {
@@ -22099,7 +23257,12 @@
       "Charlotte Hornets",
       "Brooklyn Nets"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -22111,7 +23274,12 @@
       "Chicago Bulls",
       "Indiana Pacers"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -22123,7 +23291,14 @@
       "Milwaukee Bucks",
       "Oklahoma City Thunder"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -22135,7 +23310,12 @@
       "Houston Rockets",
       "Philadelphia 76ers"
      ],
-     "time": "02:30"
+     "time": "02:30",
+     "broadcasters": {
+      "US": [
+       "NBA TV"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -22147,7 +23327,12 @@
       "Cleveland Cavaliers",
       "Miami Heat"
      ],
-     "time": "21:30"
+     "time": "21:30",
+     "broadcasters": {
+      "US": [
+       "DAZN CLE"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -22159,7 +23344,14 @@
       "Memphis Grizzlies",
       "Los Angeles Lakers"
      ],
-     "time": "22:00"
+     "time": "22:00",
+     "broadcasters": {
+      "US": [
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +",
+       "DAZN MEM"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -22171,7 +23363,13 @@
       "San Antonio Spurs",
       "Boston Celtics"
      ],
-     "time": "22:00"
+     "time": "22:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "DAZN SAS"
+      ]
+     }
     },
     {
      "date": "2026-11-29",
@@ -22183,7 +23381,15 @@
       "Utah Jazz",
       "Phoenix Suns"
      ],
-     "time": "23:00"
+     "time": "23:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "KJZZ-TV",
+       "Jazz+",
+       "Arizona's Family 3TV"
+      ]
+     }
     },
     {
      "date": "2026-11-30",
@@ -22231,7 +23437,14 @@
       "Portland Trail Blazers",
       "New Orleans Pelicans"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "BlazerVision",
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-11-30",
@@ -22243,7 +23456,12 @@
       "Golden State Warriors",
       "LA Clippers"
      ],
-     "time": "02:30"
+     "time": "02:30",
+     "broadcasters": {
+      "US": [
+       "ClipperVision"
+      ]
+     }
     },
     {
      "date": "2026-11-30",
@@ -22255,7 +23473,12 @@
       "Sacramento Kings",
       "Minnesota Timberwolves"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "DAZN MIN"
+      ]
+     }
     },
     {
      "date": "2026-12-01",
@@ -22267,7 +23490,12 @@
       "Charlotte Hornets",
       "Washington Wizards"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-01",
@@ -22291,7 +23519,14 @@
       "Brooklyn Nets",
       "Oklahoma City Thunder"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "DAZN (YES)",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-01",
@@ -22303,7 +23538,12 @@
       "Houston Rockets",
       "Los Angeles Lakers"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "NBCSN"
+      ]
+     }
     },
     {
      "date": "2026-12-01",
@@ -22315,7 +23555,13 @@
       "Dallas Mavericks",
       "Boston Celtics"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
     },
     {
      "date": "2026-12-01",
@@ -22327,7 +23573,14 @@
       "Milwaukee Bucks",
       "San Antonio Spurs"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App",
+       "DAZN SAS"
+      ]
+     }
     },
     {
      "date": "2026-12-01",
@@ -22339,7 +23592,13 @@
       "Sacramento Kings",
       "New Orleans Pelicans"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -22351,7 +23610,13 @@
       "Cleveland Cavaliers",
       "Indiana Pacers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN CLE",
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -22363,7 +23628,12 @@
       "Philadelphia 76ers",
       "Memphis Grizzlies"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN MEM"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -22387,7 +23657,12 @@
       "Chicago Bulls",
       "New York Knicks"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -22411,7 +23686,14 @@
       "Phoenix Suns",
       "LA Clippers"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "Arizona's Family 3TV",
+       "ClipperVision"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -22423,7 +23705,13 @@
       "Golden State Warriors",
       "Utah Jazz"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-02",
@@ -22435,7 +23723,15 @@
       "Portland Trail Blazers",
       "Minnesota Timberwolves"
      ],
-     "time": "05:00"
+     "time": "05:00",
+     "broadcasters": {
+      "US": [
+       "NBC",
+       "KUNP 16",
+       "BlazerVision",
+       "DAZN MIN"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -22447,7 +23743,12 @@
       "Detroit Pistons",
       "Memphis Grizzlies"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN MEM"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -22459,7 +23760,12 @@
       "Philadelphia 76ers",
       "Denver Nuggets"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -22483,7 +23789,13 @@
       "Dallas Mavericks",
       "Orlando Magic"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -22495,7 +23807,13 @@
       "Milwaukee Bucks",
       "New York Knicks"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -22507,7 +23825,15 @@
       "New Orleans Pelicans",
       "Los Angeles Lakers"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +",
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -22519,7 +23845,14 @@
       "Oklahoma City Thunder",
       "Brooklyn Nets"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "DAZN (YES)",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -22531,7 +23864,13 @@
       "Phoenix Suns",
       "Sacramento Kings"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Arizona's Family 3TV",
+       "Suns Live"
+      ]
+     }
     },
     {
      "date": "2026-12-03",
@@ -22543,10 +23882,17 @@
       "LA Clippers",
       "Minnesota Timberwolves"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "ClipperVision",
+       "DAZN MIN"
+      ]
+     }
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-03",
      "title": {
       "it": "Atlanta Hawks – Indiana Pacers",
       "en": "Atlanta Hawks – Indiana Pacers"
@@ -22555,7 +23901,7 @@
       "Atlanta Hawks",
       "Indiana Pacers"
      ],
-     "time": "01:00"
+     "time": "02:00"
     },
     {
      "date": "2026-12-04",
@@ -22567,7 +23913,12 @@
       "Miami Heat",
       "Washington Wizards"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-04",
@@ -22579,10 +23930,16 @@
       "Chicago Bulls",
       "Cleveland Cavaliers"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "DAZN CLE"
+      ]
+     }
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-03",
      "title": {
       "it": "San Antonio Spurs – Toronto Raptors",
       "en": "San Antonio Spurs – Toronto Raptors"
@@ -22603,7 +23960,15 @@
       "Portland Trail Blazers",
       "Utah Jazz"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "KUNP 16",
+       "BlazerVision",
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -22615,7 +23980,14 @@
       "Memphis Grizzlies",
       "Milwaukee Bucks"
      ],
-     "time": "23:00"
+     "time": "23:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -22627,7 +23999,12 @@
       "Washington Wizards",
       "Charlotte Hornets"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -22663,7 +24040,12 @@
       "Miami Heat",
       "New York Knicks"
      ],
-     "time": "02:30"
+     "time": "02:30",
+     "broadcasters": {
+      "US": [
+       "ABC"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -22675,7 +24057,14 @@
       "Phoenix Suns",
       "Minnesota Timberwolves"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "Arizona's Family 3TV",
+       "DAZN MIN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -22687,7 +24076,13 @@
       "Utah Jazz",
       "Denver Nuggets"
      ],
-     "time": "03:30"
+     "time": "03:30",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -22699,7 +24094,13 @@
       "Portland Trail Blazers",
       "Atlanta Hawks"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "KUNP 16",
+       "BlazerVision"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -22711,7 +24112,12 @@
       "Brooklyn Nets",
       "Boston Celtics"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -22723,7 +24129,13 @@
       "Oklahoma City Thunder",
       "Toronto Raptors"
      ],
-     "time": "21:30"
+     "time": "21:30",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -22735,7 +24147,12 @@
       "Indiana Pacers",
       "Detroit Pistons"
      ],
-     "time": "23:00"
+     "time": "23:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-14",
@@ -22759,7 +24176,13 @@
       "San Antonio Spurs",
       "LA Clippers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN SAS",
+       "ClipperVision"
+      ]
+     }
     },
     {
      "date": "2026-12-14",
@@ -22771,7 +24194,13 @@
       "Sacramento Kings",
       "New Orleans Pelicans"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -22795,7 +24224,12 @@
       "Detroit Pistons",
       "Brooklyn Nets"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -22807,7 +24241,12 @@
       "Orlando Magic",
       "Philadelphia 76ers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "NBCSN"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -22819,7 +24258,12 @@
       "Boston Celtics",
       "Washington Wizards"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -22843,7 +24287,15 @@
       "Dallas Mavericks",
       "Milwaukee Bucks"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KFAA-TV",
+       "MavsTV",
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -22855,7 +24307,12 @@
       "Memphis Grizzlies",
       "Golden State Warriors"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "DAZN MEM"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -22879,7 +24336,13 @@
       "Phoenix Suns",
       "Atlanta Hawks"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "Arizona's Family 3TV"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -22891,7 +24354,14 @@
       "Utah Jazz",
       "Minnesota Timberwolves"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+",
+       "DAZN MIN"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -22903,7 +24373,16 @@
       "Los Angeles Lakers",
       "New Orleans Pelicans"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +",
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-16",
@@ -22915,7 +24394,12 @@
       "Cleveland Cavaliers",
       "San Antonio Spurs"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-16",
@@ -22927,7 +24411,12 @@
       "Portland Trail Blazers",
       "Denver Nuggets"
      ],
-     "time": "05:00"
+     "time": "05:00",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -22939,7 +24428,13 @@
       "Boston Celtics",
       "Washington Wizards"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "ESPN",
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -22951,7 +24446,12 @@
       "Charlotte Hornets",
       "LA Clippers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "ClipperVision"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -22963,7 +24463,13 @@
       "Detroit Pistons",
       "Phoenix Suns"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "Arizona's Family 3TV"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -22975,7 +24481,12 @@
       "Indiana Pacers",
       "Golden State Warriors"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -22987,7 +24498,12 @@
       "Orlando Magic",
       "Cleveland Cavaliers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN CLE"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -22999,7 +24515,14 @@
       "Brooklyn Nets",
       "Dallas Mavericks"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)",
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -23011,7 +24534,12 @@
       "Toronto Raptors",
       "San Antonio Spurs"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "DAZN SAS"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -23023,7 +24551,13 @@
       "Chicago Bulls",
       "Utah Jazz"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -23047,7 +24581,13 @@
       "New Orleans Pelicans",
       "New York Knicks"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -23059,7 +24599,13 @@
       "Oklahoma City Thunder",
       "Sacramento Kings"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -23071,7 +24617,13 @@
       "Houston Rockets",
       "Milwaukee Bucks"
      ],
-     "time": "02:30"
+     "time": "02:30",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-17",
@@ -23083,7 +24635,15 @@
       "Minnesota Timberwolves",
       "Los Angeles Lakers"
      ],
-     "time": "03:30"
+     "time": "03:30",
+     "broadcasters": {
+      "US": [
+       "ESPN",
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +",
+       "DAZN MIN"
+      ]
+     }
     },
     {
      "date": "2026-12-18",
@@ -23095,7 +24655,12 @@
       "Indiana Pacers",
       "Portland Trail Blazers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "BlazerVision"
+      ]
+     }
     },
     {
      "date": "2026-12-18",
@@ -23107,7 +24672,14 @@
       "Philadelphia 76ers",
       "Dallas Mavericks"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
     },
     {
      "date": "2026-12-18",
@@ -23131,7 +24703,13 @@
       "Charlotte Hornets",
       "Oklahoma City Thunder"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23143,7 +24721,12 @@
       "Miami Heat",
       "LA Clippers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23155,7 +24738,12 @@
       "Washington Wizards",
       "New York Knicks"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23167,7 +24755,13 @@
       "Boston Celtics",
       "Utah Jazz"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23179,7 +24773,12 @@
       "Brooklyn Nets",
       "Orlando Magic"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23215,7 +24814,12 @@
       "Memphis Grizzlies",
       "Houston Rockets"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "DAZN MEM"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23227,7 +24831,15 @@
       "Milwaukee Bucks",
       "Phoenix Suns"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "MyMi",
+       "Bucks App",
+       "Arizona's Family 3TV"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23239,7 +24851,13 @@
       "Minnesota Timberwolves",
       "Los Angeles Lakers"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23251,7 +24869,13 @@
       "New Orleans Pelicans",
       "Sacramento Kings"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -23263,7 +24887,12 @@
       "San Antonio Spurs",
       "Chicago Bulls"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "DAZN SAS"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -23275,7 +24904,13 @@
       "Charlotte Hornets",
       "Portland Trail Blazers"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "KUNP 16",
+       "BlazerVision"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -23299,7 +24934,13 @@
       "Dallas Mavericks",
       "Chicago Bulls"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -23311,7 +24952,14 @@
       "Denver Nuggets",
       "Los Angeles Lakers"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -23323,7 +24971,13 @@
       "Brooklyn Nets",
       "Washington Wizards"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)",
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -23347,7 +25001,14 @@
       "Memphis Grizzlies",
       "Phoenix Suns"
      ],
-     "time": "22:00"
+     "time": "22:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "DAZN MEM",
+       "Arizona's Family 3TV"
+      ]
+     }
     },
     {
      "date": "2026-12-21",
@@ -23359,7 +25020,14 @@
       "Cleveland Cavaliers",
       "Utah Jazz"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "DAZN CLE",
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-21",
@@ -23383,7 +25051,13 @@
       "Atlanta Hawks",
       "Oklahoma City Thunder"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-21",
@@ -23395,7 +25069,14 @@
       "New Orleans Pelicans",
       "San Antonio Spurs"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com",
+       "DAZN SAS"
+      ]
+     }
     },
     {
      "date": "2026-12-21",
@@ -23419,7 +25100,13 @@
       "Milwaukee Bucks",
       "Golden State Warriors"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-21",
@@ -23431,7 +25118,13 @@
       "LA Clippers",
       "Indiana Pacers"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "ClipperVision",
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -23455,7 +25148,12 @@
       "Cleveland Cavaliers",
       "New York Knicks"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "NBCSN"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -23479,7 +25177,14 @@
       "Brooklyn Nets",
       "Portland Trail Blazers"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "KUNP 16",
+       "BlazerVision",
+       "DAZN (YES)"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -23503,7 +25208,15 @@
       "Minnesota Timberwolves",
       "Phoenix Suns"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "Arizona's Family CBS5",
+       "KPHE",
+       "KPHO"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -23515,7 +25228,14 @@
       "New Orleans Pelicans",
       "Memphis Grizzlies"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com",
+       "DAZN MEM"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -23527,7 +25247,14 @@
       "San Antonio Spurs",
       "Milwaukee Bucks"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "DAZN SAS",
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -23539,7 +25266,15 @@
       "Los Angeles Lakers",
       "Indiana Pacers"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +",
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -23551,7 +25286,12 @@
       "LA Clippers",
       "Denver Nuggets"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "ClipperVision"
+      ]
+     }
     },
     {
      "date": "2026-12-23",
@@ -23563,7 +25303,12 @@
       "Washington Wizards",
       "Toronto Raptors"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-23",
@@ -23575,7 +25320,14 @@
       "Oklahoma City Thunder",
       "Detroit Pistons"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "NBC",
+       "KSBI",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-23",
@@ -23587,7 +25339,14 @@
       "Golden State Warriors",
       "Dallas Mavericks"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "NBC",
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23623,7 +25382,12 @@
       "Washington Wizards",
       "Cleveland Cavaliers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23635,7 +25399,12 @@
       "Boston Celtics",
       "Portland Trail Blazers"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "BlazerVision"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23647,7 +25416,12 @@
       "Brooklyn Nets",
       "San Antonio Spurs"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23671,7 +25445,13 @@
       "New York Knicks",
       "Utah Jazz"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23683,7 +25463,12 @@
       "Philadelphia 76ers",
       "Houston Rockets"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23707,7 +25492,14 @@
       "Milwaukee Bucks",
       "Minnesota Timberwolves"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App",
+       "DAZN MIN"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23719,7 +25511,15 @@
       "New Orleans Pelicans",
       "Oklahoma City Thunder"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "GCSEN",
+       "Pelicans.com",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23731,7 +25531,16 @@
       "Phoenix Suns",
       "Indiana Pacers"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "DAZN IND",
+       "Arizona's Family CBS5",
+       "KPHE",
+       "KPHO"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23743,7 +25552,14 @@
       "Los Angeles Lakers",
       "Denver Nuggets"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "Prime Video",
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23755,7 +25571,13 @@
       "Sacramento Kings",
       "Dallas Mavericks"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
     },
     {
      "date": "2026-12-24",
@@ -23767,7 +25589,12 @@
       "LA Clippers",
       "Golden State Warriors"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "ClipperVision"
+      ]
+     }
     },
     {
      "date": "2026-12-25",
@@ -23779,7 +25606,13 @@
       "New York Knicks",
       "San Antonio Spurs"
      ],
-     "time": "18:00"
+     "time": "18:00",
+     "broadcasters": {
+      "US": [
+       "ABC",
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-25",
@@ -23791,7 +25624,13 @@
       "Boston Celtics",
       "Miami Heat"
      ],
-     "time": "20:30"
+     "time": "20:30",
+     "broadcasters": {
+      "US": [
+       "ABC",
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-25",
@@ -23803,7 +25642,13 @@
       "Los Angeles Lakers",
       "Philadelphia 76ers"
      ],
-     "time": "23:00"
+     "time": "23:00",
+     "broadcasters": {
+      "US": [
+       "ABC",
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-26",
@@ -23815,7 +25660,13 @@
       "Minnesota Timberwolves",
       "Oklahoma City Thunder"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "ABC",
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-26",
@@ -23827,7 +25678,13 @@
       "Golden State Warriors",
       "Denver Nuggets"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "ABC",
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-26",
@@ -23839,7 +25696,15 @@
       "Washington Wizards",
       "Portland Trail Blazers"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "KUNP 16",
+       "BlazerVision",
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-26",
@@ -23863,7 +25728,14 @@
       "Utah Jazz",
       "Indiana Pacers"
      ],
-     "time": "23:00"
+     "time": "23:00",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+",
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -23875,7 +25747,14 @@
       "Brooklyn Nets",
       "New Orleans Pelicans"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)",
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -23911,7 +25790,16 @@
       "Dallas Mavericks",
       "Phoenix Suns"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "KFAA-TV",
+       "MavsTV",
+       "Arizona's Family 3TV",
+       "Suns Live"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -23923,7 +25811,13 @@
       "LA Clippers",
       "Memphis Grizzlies"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "ClipperVision",
+       "DAZN MEM"
+      ]
+     }
     },
     {
      "date": "2026-12-27",
@@ -23935,7 +25829,13 @@
       "Houston Rockets",
       "Oklahoma City Thunder"
      ],
-     "time": "21:30"
+     "time": "21:30",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -23947,7 +25847,13 @@
       "Cleveland Cavaliers",
       "Washington Wizards"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "DAZN CLE",
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -23971,7 +25877,12 @@
       "New York Knicks",
       "Brooklyn Nets"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -23983,7 +25894,13 @@
       "Orlando Magic",
       "Milwaukee Bucks"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -23995,7 +25912,13 @@
       "Sacramento Kings",
       "Utah Jazz"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -24007,7 +25930,12 @@
       "Detroit Pistons",
       "Portland Trail Blazers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "BlazerVision"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -24019,7 +25947,12 @@
       "San Antonio Spurs",
       "Atlanta Hawks"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN SAS"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -24031,7 +25964,12 @@
       "Denver Nuggets",
       "Indiana Pacers"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -24043,7 +25981,12 @@
       "Golden State Warriors",
       "Minnesota Timberwolves"
      ],
-     "time": "02:30"
+     "time": "02:30",
+     "broadcasters": {
+      "US": [
+       "DAZN MIN"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -24055,7 +25998,12 @@
       "LA Clippers",
       "Philadelphia 76ers"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "ClipperVision"
+      ]
+     }
     },
     {
      "date": "2026-12-28",
@@ -24067,7 +26015,14 @@
       "Los Angeles Lakers",
       "Memphis Grizzlies"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +",
+       "DAZN MEM"
+      ]
+     }
     },
     {
      "date": "2026-12-29",
@@ -24079,7 +26034,13 @@
       "Toronto Raptors",
       "New Orleans Pelicans"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-29",
@@ -24091,7 +26052,12 @@
       "Boston Celtics",
       "Cleveland Cavaliers"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-29",
@@ -24103,7 +26069,15 @@
       "Phoenix Suns",
       "Golden State Warriors"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Arizona's Family CBS5",
+       "Suns Live",
+       "KPHE",
+       "KPHO"
+      ]
+     }
     },
     {
      "date": "2026-12-29",
@@ -24115,7 +26089,13 @@
       "Denver Nuggets",
       "Minnesota Timberwolves"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "NBC",
+       "DAZN MIN"
+      ]
+     }
     },
     {
      "date": "2026-12-30",
@@ -24151,7 +26131,13 @@
       "Indiana Pacers",
       "LA Clippers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "ClipperVision",
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-30",
@@ -24163,7 +26149,12 @@
       "Dallas Mavericks",
       "Miami Heat"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "NBC"
+      ]
+     }
     },
     {
      "date": "2026-12-30",
@@ -24175,7 +26166,13 @@
       "Memphis Grizzlies",
       "San Antonio Spurs"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "DAZN MEM",
+       "DAZN SAS"
+      ]
+     }
     },
     {
      "date": "2026-12-30",
@@ -24187,7 +26184,15 @@
       "Oklahoma City Thunder",
       "Milwaukee Bucks"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App",
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-30",
@@ -24199,7 +26204,14 @@
       "Portland Trail Blazers",
       "Brooklyn Nets"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "KUNP 16",
+       "DAZN (YES)",
+       "BlazerVision"
+      ]
+     }
     },
     {
      "date": "2026-12-30",
@@ -24223,7 +26235,14 @@
       "Los Angeles Lakers",
       "Houston Rockets"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "NBC",
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24235,7 +26254,13 @@
       "Detroit Pistons",
       "New Orleans Pelicans"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24247,7 +26272,13 @@
       "Toronto Raptors",
       "Washington Wizards"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "MNMT"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24271,7 +26302,13 @@
       "Phoenix Suns",
       "Philadelphia 76ers"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "Arizona's Family 3TV"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24283,7 +26320,13 @@
       "Utah Jazz",
       "New York Knicks"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24295,7 +26338,12 @@
       "Golden State Warriors",
       "Houston Rockets"
      ],
-     "time": "04:00"
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24307,7 +26355,13 @@
       "Charlotte Hornets",
       "San Antonio Spurs"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "DAZN SAS"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24319,7 +26373,13 @@
       "Atlanta Hawks",
       "Milwaukee Bucks"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24331,7 +26391,13 @@
       "Cleveland Cavaliers",
       "LA Clippers"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "US": [
+       "DAZN CLE",
+       "ClipperVision"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24343,7 +26409,12 @@
       "Indiana Pacers",
       "Orlando Magic"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND"
+      ]
+     }
     },
     {
      "date": "2026-12-31",
@@ -24355,7 +26426,12 @@
       "Minnesota Timberwolves",
       "Denver Nuggets"
      ],
-     "time": "22:00"
+     "time": "22:00",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2027-01-01",
@@ -24367,7 +26443,12 @@
       "Sacramento Kings",
       "Brooklyn Nets"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)"
+      ]
+     }
     },
     {
      "date": "2027-01-01",
@@ -24379,7 +26460,15 @@
       "New Orleans Pelicans",
       "Los Angeles Lakers"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +",
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
     },
     {
      "date": "2027-01-01",
@@ -24391,7 +26480,13 @@
       "Oklahoma City Thunder",
       "Miami Heat"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App"
+      ]
+     }
     },
     {
      "date": "2027-01-01",
@@ -24403,7 +26498,730 @@
       "Phoenix Suns",
       "New York Knicks"
      ],
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "Arizona's Family 3TV",
+       "Suns Live"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Atlanta Hawks – Philadelphia 76ers",
+      "en": "Atlanta Hawks – Philadelphia 76ers"
+     },
+     "teams": [
+      "Atlanta Hawks",
+      "Philadelphia 76ers"
+     ],
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Dallas Mavericks – San Antonio Spurs",
+      "en": "Dallas Mavericks – San Antonio Spurs"
+     },
+     "teams": [
+      "Dallas Mavericks",
+      "San Antonio Spurs"
+     ],
+     "time": "03:30",
+     "broadcasters": {
+      "US": [
+       "Prime Video",
+       "DAZN SAS"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "Detroit Pistons – Boston Celtics",
+      "en": "Detroit Pistons – Boston Celtics"
+     },
+     "teams": [
+      "Detroit Pistons",
+      "Boston Celtics"
+     ],
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "Portland Trail Blazers – Memphis Grizzlies",
+      "en": "Portland Trail Blazers – Memphis Grizzlies"
+     },
+     "teams": [
+      "Portland Trail Blazers",
+      "Memphis Grizzlies"
+     ],
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "Houston Rockets – Phoenix Suns",
+      "en": "Houston Rockets – Phoenix Suns"
+     },
+     "teams": [
+      "Houston Rockets",
+      "Phoenix Suns"
+     ],
+     "time": "21:30",
+     "broadcasters": {
+      "US": [
+       "Arizona's Family 3TV",
+       "Suns Live"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "Utah Jazz – Milwaukee Bucks",
+      "en": "Utah Jazz – Milwaukee Bucks"
+     },
+     "teams": [
+      "Utah Jazz",
+      "Milwaukee Bucks"
+     ],
+     "time": "23:00"
+    },
+    {
+     "date": "2026-12-07",
+     "title": {
+      "it": "Cleveland Cavaliers – Orlando Magic",
+      "en": "Cleveland Cavaliers – Orlando Magic"
+     },
+     "teams": [
+      "Cleveland Cavaliers",
+      "Orlando Magic"
+     ],
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "DAZN CLE"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-07",
+     "title": {
+      "it": "New York Knicks – Washington Wizards",
+      "en": "New York Knicks – Washington Wizards"
+     },
+     "teams": [
+      "New York Knicks",
+      "Washington Wizards"
+     ],
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-07",
+     "title": {
+      "it": "Minnesota Timberwolves – LA Clippers",
+      "en": "Minnesota Timberwolves – LA Clippers"
+     },
+     "teams": [
+      "Minnesota Timberwolves",
+      "LA Clippers"
+     ],
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN MIN"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-07",
+     "title": {
+      "it": "Oklahoma City Thunder – Los Angeles Lakers",
+      "en": "Oklahoma City Thunder – Los Angeles Lakers"
+     },
+     "teams": [
+      "Oklahoma City Thunder",
+      "Los Angeles Lakers"
+     ],
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App",
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-07",
+     "title": {
+      "it": "Denver Nuggets – Sacramento Kings",
+      "en": "Denver Nuggets – Sacramento Kings"
+     },
+     "teams": [
+      "Denver Nuggets",
+      "Sacramento Kings"
+     ],
      "time": "03:00"
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "Indiana Pacers – Miami Heat",
+      "en": "Indiana Pacers – Miami Heat"
+     },
+     "teams": [
+      "Indiana Pacers",
+      "Miami Heat"
+     ],
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "Peacock",
+       "NBCSN"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "Toronto Raptors – Charlotte Hornets",
+      "en": "Toronto Raptors – Charlotte Hornets"
+     },
+     "teams": [
+      "Toronto Raptors",
+      "Charlotte Hornets"
+     ],
+     "time": "01:30"
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "Chicago Bulls – Brooklyn Nets",
+      "en": "Chicago Bulls – Brooklyn Nets"
+     },
+     "teams": [
+      "Chicago Bulls",
+      "Brooklyn Nets"
+     ],
+     "time": "02:00"
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "New Orleans Pelicans – Golden State Warriors",
+      "en": "New Orleans Pelicans – Golden State Warriors"
+     },
+     "teams": [
+      "New Orleans Pelicans",
+      "Golden State Warriors"
+     ],
+     "time": "02:00"
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Charlotte Hornets – New York Knicks",
+      "en": "Charlotte Hornets – New York Knicks"
+     },
+     "teams": [
+      "Charlotte Hornets",
+      "New York Knicks"
+     ],
+     "time": "01:00"
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Orlando Magic – Chicago Bulls",
+      "en": "Orlando Magic – Chicago Bulls"
+     },
+     "teams": [
+      "Orlando Magic",
+      "Chicago Bulls"
+     ],
+     "time": "01:00"
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Washington Wizards – Indiana Pacers",
+      "en": "Washington Wizards – Indiana Pacers"
+     },
+     "teams": [
+      "Washington Wizards",
+      "Indiana Pacers"
+     ],
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "MNMT"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Brooklyn Nets – New Orleans Pelicans",
+      "en": "Brooklyn Nets – New Orleans Pelicans"
+     },
+     "teams": [
+      "Brooklyn Nets",
+      "New Orleans Pelicans"
+     ],
+     "time": "01:30"
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Miami Heat – Cleveland Cavaliers",
+      "en": "Miami Heat – Cleveland Cavaliers"
+     },
+     "teams": [
+      "Miami Heat",
+      "Cleveland Cavaliers"
+     ],
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "DAZN CLE"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Milwaukee Bucks – Toronto Raptors",
+      "en": "Milwaukee Bucks – Toronto Raptors"
+     },
+     "teams": [
+      "Milwaukee Bucks",
+      "Toronto Raptors"
+     ],
+     "time": "02:00"
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Phoenix Suns – Oklahoma City Thunder",
+      "en": "Phoenix Suns – Oklahoma City Thunder"
+     },
+     "teams": [
+      "Phoenix Suns",
+      "Oklahoma City Thunder"
+     ],
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Arizona's Family 3TV",
+       "Suns Live",
+       "KSBI",
+       "Thunder App"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Golden State Warriors – Denver Nuggets",
+      "en": "Golden State Warriors – Denver Nuggets"
+     },
+     "teams": [
+      "Golden State Warriors",
+      "Denver Nuggets"
+     ],
+     "time": "04:00"
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Los Angeles Lakers – Utah Jazz",
+      "en": "Los Angeles Lakers – Utah Jazz"
+     },
+     "teams": [
+      "Los Angeles Lakers",
+      "Utah Jazz"
+     ],
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Sacramento Kings – Minnesota Timberwolves",
+      "en": "Sacramento Kings – Minnesota Timberwolves"
+     },
+     "teams": [
+      "Sacramento Kings",
+      "Minnesota Timberwolves"
+     ],
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "DAZN MIN"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "LA Clippers – Houston Rockets",
+      "en": "LA Clippers – Houston Rockets"
+     },
+     "teams": [
+      "LA Clippers",
+      "Houston Rockets"
+     ],
+     "time": "04:30"
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Washington Wizards – San Antonio Spurs",
+      "en": "Washington Wizards – San Antonio Spurs"
+     },
+     "teams": [
+      "Washington Wizards",
+      "San Antonio Spurs"
+     ],
+     "time": "23:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "DAZN SAS",
+       "MNMT"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Detroit Pistons – Orlando Magic",
+      "en": "Detroit Pistons – Orlando Magic"
+     },
+     "teams": [
+      "Detroit Pistons",
+      "Orlando Magic"
+     ],
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "NBA TV"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Toronto Raptors – LA Clippers",
+      "en": "Toronto Raptors – LA Clippers"
+     },
+     "teams": [
+      "Toronto Raptors",
+      "LA Clippers"
+     ],
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "ClipperVision"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Milwaukee Bucks – Philadelphia 76ers",
+      "en": "Milwaukee Bucks – Philadelphia 76ers"
+     },
+     "teams": [
+      "Milwaukee Bucks",
+      "Philadelphia 76ers"
+     ],
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Houston Rockets – Dallas Mavericks",
+      "en": "Houston Rockets – Dallas Mavericks"
+     },
+     "teams": [
+      "Houston Rockets",
+      "Dallas Mavericks"
+     ],
+     "time": "02:30",
+     "broadcasters": {
+      "US": [
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Utah Jazz – Boston Celtics",
+      "en": "Utah Jazz – Boston Celtics"
+     },
+     "teams": [
+      "Utah Jazz",
+      "Boston Celtics"
+     ],
+     "time": "03:30",
+     "broadcasters": {
+      "US": [
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Charlotte Hornets – Cleveland Cavaliers",
+      "en": "Charlotte Hornets – Cleveland Cavaliers"
+     },
+     "teams": [
+      "Charlotte Hornets",
+      "Cleveland Cavaliers"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "DAZN CHA"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Denver Nuggets – New York Knicks",
+      "en": "Denver Nuggets – New York Knicks"
+     },
+     "teams": [
+      "Denver Nuggets",
+      "New York Knicks"
+     ],
+     "time": "23:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Indiana Pacers – Minnesota Timberwolves",
+      "en": "Indiana Pacers – Minnesota Timberwolves"
+     },
+     "teams": [
+      "Indiana Pacers",
+      "Minnesota Timberwolves"
+     ],
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND",
+       "DAZN MIN"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "New Orleans Pelicans – Miami Heat",
+      "en": "New Orleans Pelicans – Miami Heat"
+     },
+     "teams": [
+      "New Orleans Pelicans",
+      "Miami Heat"
+     ],
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN",
+       "Pelicans.com"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Atlanta Hawks – Dallas Mavericks",
+      "en": "Atlanta Hawks – Dallas Mavericks"
+     },
+     "teams": [
+      "Atlanta Hawks",
+      "Dallas Mavericks"
+     ],
+     "time": "01:30",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "KFAA-TV",
+       "MavsTV"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Chicago Bulls – Los Angeles Lakers",
+      "en": "Chicago Bulls – Los Angeles Lakers"
+     },
+     "teams": [
+      "Chicago Bulls",
+      "Los Angeles Lakers"
+     ],
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "Spectrum Sports Net",
+       "Spectrum Sports Net +"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Oklahoma City Thunder – Utah Jazz",
+      "en": "Oklahoma City Thunder – Utah Jazz"
+     },
+     "teams": [
+      "Oklahoma City Thunder",
+      "Utah Jazz"
+     ],
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "KSBI",
+       "Thunder App",
+       "KJZZ-TV",
+       "Jazz+"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Golden State Warriors – Brooklyn Nets",
+      "en": "Golden State Warriors – Brooklyn Nets"
+     },
+     "teams": [
+      "Golden State Warriors",
+      "Brooklyn Nets"
+     ],
+     "time": "02:30",
+     "broadcasters": {
+      "US": [
+       "DAZN (YES)"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Phoenix Suns – Sacramento Kings",
+      "en": "Phoenix Suns – Sacramento Kings"
+     },
+     "teams": [
+      "Phoenix Suns",
+      "Sacramento Kings"
+     ],
+     "time": "03:00",
+     "broadcasters": {
+      "US": [
+       "Suns Live",
+       "Arizona's Family 3TV"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Portland Trail Blazers – Boston Celtics",
+      "en": "Portland Trail Blazers – Boston Celtics"
+     },
+     "teams": [
+      "Portland Trail Blazers",
+      "Boston Celtics"
+     ],
+     "time": "04:00",
+     "broadcasters": {
+      "US": [
+       "NBA TV",
+       "KUNP 16",
+       "BlazerVision"
+      ]
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Denver Nuggets – Detroit Pistons",
+      "en": "Denver Nuggets – Detroit Pistons"
+     },
+     "teams": [
+      "Denver Nuggets",
+      "Detroit Pistons"
+     ],
+     "time": "23:00"
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Milwaukee Bucks – Charlotte Hornets",
+      "en": "Milwaukee Bucks – Charlotte Hornets"
+     },
+     "teams": [
+      "Milwaukee Bucks",
+      "Charlotte Hornets"
+     ],
+     "time": "23:30",
+     "broadcasters": {
+      "US": [
+       "MyMi",
+       "Bucks App",
+       "DAZN CHA"
+      ]
+     }
     }
    ],
    "sport": {
