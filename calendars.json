@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291711,
- "generated": "2026-11-29T17:11:39Z",
+ "version": 202611291754,
+ "generated": "2026-11-29T17:54:00Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -193,6 +193,97 @@
       "it": "Santo Stefano",
       "en": "St. Stephen's Day"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2028-06-15",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-10-26",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Holiday"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "St. Stephen's Day"
+     }
     }
    ]
   },
@@ -339,6 +430,69 @@
     },
     {
      "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit/Pentecost Monday"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-11-11",
+     "title": {
+      "it": "Festa dell'Armistizio",
+      "en": "Armistice Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
      "title": {
       "it": "Natale",
       "en": "Christmas Day"
@@ -549,6 +703,55 @@
       "it": "Day off for 2nd Day of Christmas",
       "en": "Day off for 2nd Day of Christmas"
      }
+    },
+    {
+     "date": "2028-03-03",
+     "title": {
+      "it": "Festa della Liberazione",
+      "en": "Liberation Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo ortodosso",
+      "en": "Orthodox Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua ortodossa",
+      "en": "Orthodox Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua ortodossa",
+      "en": "Orthodox Easter Monday"
+     }
+    },
+    {
+     "date": "2028-09-22",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
     }
    ]
   },
@@ -744,6 +947,104 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Saint Stephen's Day"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-06-15",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2028-05-30",
+     "title": {
+      "it": "Festa dello Stato",
+      "en": "Statehood Day"
+     }
+    },
+    {
+     "date": "2028-06-22",
+     "title": {
+      "it": "Anti-Fascist Resistance Day",
+      "en": "Anti-Fascist Resistance Day"
+     }
+    },
+    {
+     "date": "2028-08-05",
+     "title": {
+      "it": "Festa della Vittoria",
+      "en": "Victory Day"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-11-18",
+     "title": {
+      "it": "Remembrance Day",
+      "en": "Remembrance Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "Saint Stephen's Day"
@@ -975,6 +1276,118 @@
       "it": "Santo Stefano",
       "en": "Boxing Day"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-02-28",
+     "title": {
+      "it": "Lunedì puro",
+      "en": "Clean Monday / Green Monday"
+     }
+    },
+    {
+     "date": "2028-03-25",
+     "title": {
+      "it": "Annunciation – Anniversary of the Revolution of 1821",
+      "en": "Annunciation – Anniversary of the Revolution of 1821"
+     }
+    },
+    {
+     "date": "2028-04-01",
+     "title": {
+      "it": "EOKA Commemoration Day",
+      "en": "EOKA Commemoration Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo ortodosso",
+      "en": "Orthodox Good Friday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua ortodossa",
+      "en": "Orthodox Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua ortodossa",
+      "en": "Orthodox Easter Monday"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste ortodosso",
+      "en": "Orthodox Whit Monday"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-10-01",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-10-28",
+     "title": {
+      "it": "Anniversary of the “Ochi”",
+      "en": "Anniversary of the “Ochi”"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Boxing Day"
+     }
     }
    ]
   },
@@ -1167,6 +1580,97 @@
       "it": "Santo Stefano",
       "en": "St. Stephen's Day"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-05-08",
+     "title": {
+      "it": "Festa della Liberazione",
+      "en": "Liberation Day"
+     }
+    },
+    {
+     "date": "2028-07-05",
+     "title": {
+      "it": "St Cyril and St Methodius Day",
+      "en": "St Cyril and St Methodius Day"
+     }
+    },
+    {
+     "date": "2028-07-06",
+     "title": {
+      "it": "Jan Hus Day",
+      "en": "Jan Hus Day"
+     }
+    },
+    {
+     "date": "2028-09-28",
+     "title": {
+      "it": "Festa dello Stato",
+      "en": "Statehood Day"
+     }
+    },
+    {
+     "date": "2028-10-28",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-11-17",
+     "title": {
+      "it": "Freedom and Democracy Day",
+      "en": "Freedom and Democracy Day"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "St. Stephen's Day"
+     }
     }
    ]
   },
@@ -1313,6 +1817,76 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-13",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Whit Sunday"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "2nd Day of Christmas"
@@ -1477,6 +2051,90 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-02-24",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa di primavera",
+      "en": "Spring Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Whit Sunday"
+     }
+    },
+    {
+     "date": "2028-06-23",
+     "title": {
+      "it": "Festa della Vittoria",
+      "en": "Victory Day"
+     }
+    },
+    {
+     "date": "2028-06-24",
+     "title": {
+      "it": "Festa di mezza estate",
+      "en": "Midsummer Day"
+     }
+    },
+    {
+     "date": "2028-08-20",
+     "title": {
+      "it": "Festa del ripristino dell'indipendenza",
+      "en": "Independence Restoration Day"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "2nd Day of Christmas"
@@ -1673,6 +2331,90 @@
       "it": "Santo Stefano",
       "en": "2nd Day of Christmas"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Primo maggio",
+      "en": "May Day"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Whit Sunday"
+     }
+    },
+    {
+     "date": "2028-12-06",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
     }
    ]
   },
@@ -1837,6 +2579,83 @@
       "it": "Natale",
       "en": "Christmas Day"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-05-08",
+     "title": {
+      "it": "Festa della Vittoria 1945",
+      "en": "Liberation Day / Victory Day"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2028-07-14",
+     "title": {
+      "it": "Festa nazionale (14 luglio)",
+      "en": "Bastille Day / National Holiday"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-11-11",
+     "title": {
+      "it": "Festa dell'Armistizio",
+      "en": "Armistice Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
     }
    ]
   },
@@ -1969,6 +2788,69 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2028-10-03",
+     "title": {
+      "it": "Giorno dell'unità tedesca",
+      "en": "Day of German Unity"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "2nd Day of Christmas"
@@ -2158,6 +3040,90 @@
       "it": "Santo Stefano",
       "en": "2nd Day of Christmas"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-02-28",
+     "title": {
+      "it": "Lunedì puro",
+      "en": "Clean Monday"
+     }
+    },
+    {
+     "date": "2028-03-25",
+     "title": {
+      "it": "Greek Revolution Day",
+      "en": "Greek Revolution Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo ortodosso",
+      "en": "Orthodox Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua ortodossa",
+      "en": "Orthodox Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua ortodossa",
+      "en": "Orthodox Easter Monday"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste ortodosso",
+      "en": "Orthodox Whit Monday"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-10-28",
+     "title": {
+      "it": "Anniversary of the “Ochi”",
+      "en": "Anniversary of the “Ochi”"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
     }
    ]
   },
@@ -2311,6 +3277,69 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2028-08-20",
+     "title": {
+      "it": "State Foundation Day",
+      "en": "State Foundation Day"
+     }
+    },
+    {
+     "date": "2028-10-23",
+     "title": {
+      "it": "Festa della Repubblica",
+      "en": "Republic Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "2nd Day of Christmas"
@@ -2486,6 +3515,27 @@
       "it": "Bank Holiday",
       "en": "Bank Holiday"
      }
+    },
+    {
+     "date": "2028-03-17",
+     "title": {
+      "it": "St Patrick's Day",
+      "en": "St Patrick's Day"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
     }
    ]
   },
@@ -2660,6 +3710,90 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "St. Stephen's Day"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-04-25",
+     "title": {
+      "it": "Festa della Liberazione",
+      "en": "Liberation Day"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-06-02",
+     "title": {
+      "it": "Festa della Repubblica",
+      "en": "Republic Day"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-10-04",
+     "title": {
+      "it": "San Francesco, patrono d'Italia",
+      "en": "Saint Francis patron of Italy"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "St. Stephen's Day"
@@ -2898,6 +4032,104 @@
       "it": "San Silvestro",
       "en": "New Year's Eve"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-05-04",
+     "title": {
+      "it": "Festa del ripristino dell'indipendenza",
+      "en": "Independence Restoration Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Pentecost"
+     }
+    },
+    {
+     "date": "2028-06-23",
+     "title": {
+      "it": "Vigilia di mezza estate",
+      "en": "Midsummer's Eve"
+     }
+    },
+    {
+     "date": "2028-06-24",
+     "title": {
+      "it": "Festa di mezza estate",
+      "en": "Midsummer Day"
+     }
+    },
+    {
+     "date": "2028-11-18",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
+    },
+    {
+     "date": "2028-12-31",
+     "title": {
+      "it": "San Silvestro",
+      "en": "New Year's Eve"
+     }
     }
    ]
   },
@@ -3125,6 +4357,104 @@
       "it": "Santo Stefano",
       "en": "2nd Day of Christmas"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-02-16",
+     "title": {
+      "it": "State Restoration Day",
+      "en": "State Restoration Day"
+     }
+    },
+    {
+     "date": "2028-03-11",
+     "title": {
+      "it": "Festa del ripristino dell'indipendenza",
+      "en": "Independence Restoration Day"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-06-24",
+     "title": {
+      "it": "San Giovanni",
+      "en": "St John's Day"
+     }
+    },
+    {
+     "date": "2028-07-06",
+     "title": {
+      "it": "King Mindaugas' Day",
+      "en": "King Mindaugas' Day"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-11-02",
+     "title": {
+      "it": "Commemorazione dei defunti",
+      "en": "All Souls' Day"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
     }
    ]
   },
@@ -3285,6 +4615,83 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "St. Stephen's Day"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-05-09",
+     "title": {
+      "it": "Europe Day",
+      "en": "Europe Day"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2028-06-23",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "St. Stephen's Day"
@@ -3495,6 +4902,104 @@
       "it": "Natale",
       "en": "Christmas Day"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year's Day"
+     }
+    },
+    {
+     "date": "2028-02-10",
+     "title": {
+      "it": "Feast of St. Paul's Shipwreck",
+      "en": "Feast of St. Paul's Shipwreck"
+     }
+    },
+    {
+     "date": "2028-03-19",
+     "title": {
+      "it": "Feast of St. Joseph",
+      "en": "Feast of St. Joseph"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-03-31",
+     "title": {
+      "it": "Freedom Day",
+      "en": "Freedom Day"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-06-07",
+     "title": {
+      "it": "Sette Giugno",
+      "en": "Sette Giugno"
+     }
+    },
+    {
+     "date": "2028-06-29",
+     "title": {
+      "it": "Feast of St. Peter and St. Paul",
+      "en": "Feast of St. Peter and St. Paul"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-09-08",
+     "title": {
+      "it": "Feast of Our Lady of Victories",
+      "en": "Feast of Our Lady of Victories"
+     }
+    },
+    {
+     "date": "2028-09-21",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Feast of the Immaculate Conception"
+     }
+    },
+    {
+     "date": "2028-12-13",
+     "title": {
+      "it": "Festa della Repubblica",
+      "en": "Republic Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
     }
    ]
   },
@@ -3641,6 +5146,83 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Boxing Day"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-04-27",
+     "title": {
+      "it": "Festa del Re",
+      "en": "King’s Day"
+     }
+    },
+    {
+     "date": "2028-05-05",
+     "title": {
+      "it": "Festa della Liberazione",
+      "en": "Liberation Day"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Whit Sunday"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "Boxing Day"
@@ -3837,6 +5419,104 @@
       "it": "Santo Stefano",
       "en": "2nd Day of Christmas"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-05-03",
+     "title": {
+      "it": "Festa della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Pentecost Sunday"
+     }
+    },
+    {
+     "date": "2028-06-15",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-11-11",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "2nd Day of Christmas"
+     }
     }
    ]
   },
@@ -4025,6 +5705,97 @@
     },
     {
      "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-25",
+     "title": {
+      "it": "Freedom Day",
+      "en": "Freedom Day"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-06-15",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2028-06-10",
+     "title": {
+      "it": "Portugal Day",
+      "en": "Portugal Day"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-10-05",
+     "title": {
+      "it": "Establishment of the Republic",
+      "en": "Establishment of the Republic"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-12-01",
+     "title": {
+      "it": "Restoration of Independence",
+      "en": "Restoration of Independence"
+     }
+    },
+    {
+     "date": "2028-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2028-12-25",
      "title": {
       "it": "Natale",
       "en": "Christmas Day"
@@ -4256,6 +6027,118 @@
       "it": "Santo Stefano",
       "en": "Second day of Christmas"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-02",
+     "title": {
+      "it": "Day after New Year's Day",
+      "en": "Day after New Year's Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-01-07",
+     "title": {
+      "it": "Synaxis of St John the Baptist",
+      "en": "Synaxis of St John the Baptist"
+     }
+    },
+    {
+     "date": "2028-01-24",
+     "title": {
+      "it": "Union of the Romanian Principalities",
+      "en": "Union of the Romanian Principalities"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo ortodosso",
+      "en": "Orthodox Good Friday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua ortodossa",
+      "en": "Orthodox Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua ortodossa",
+      "en": "Orthodox Easter Monday"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste ortodossa",
+      "en": "Orthodox Pentecost Sunday"
+     }
+    },
+    {
+     "date": "2028-06-05",
+     "title": {
+      "it": "Lunedì di Pentecoste ortodosso",
+      "en": "Orthodox Whit Monday"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-11-30",
+     "title": {
+      "it": "Feast of St Andrew",
+      "en": "Feast of St Andrew"
+     }
+    },
+    {
+     "date": "2028-12-01",
+     "title": {
+      "it": "Great Union Day",
+      "en": "Great Union Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Second day of Christmas"
+     }
     }
    ]
   },
@@ -4430,6 +6313,83 @@
     },
     {
      "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "St. Stephen's Day"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "New Year’s Day / Day of the Establishment of the Slovak Republic",
+      "en": "New Year’s Day / Day of the Establishment of the Slovak Republic"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2028-07-05",
+     "title": {
+      "it": "St Cyril and St Methodius Day",
+      "en": "St Cyril and St Methodius Day"
+     }
+    },
+    {
+     "date": "2028-08-29",
+     "title": {
+      "it": "Slovak National Uprising Anniversary",
+      "en": "Slovak National Uprising Anniversary"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
      "title": {
       "it": "Santo Stefano",
       "en": "St. Stephen's Day"
@@ -4626,6 +6586,83 @@
       "it": "Independence and Unity Day",
       "en": "Independence and Unity Day"
      }
+    },
+    {
+     "date": "2028-01-02",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year Holiday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-04-27",
+     "title": {
+      "it": "Resistance Day",
+      "en": "Resistance Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Whit Sunday"
+     }
+    },
+    {
+     "date": "2028-06-25",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-10-31",
+     "title": {
+      "it": "Reformation Day",
+      "en": "Reformation Day"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Independence and Unity Day",
+      "en": "Independence and Unity Day"
+     }
     }
    ]
   },
@@ -4772,6 +6809,69 @@
     },
     {
      "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of the Virgin Mary"
+     }
+    },
+    {
+     "date": "2028-10-12",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-12-06",
+     "title": {
+      "it": "Festa della Costituzione",
+      "en": "Spanish Constitution Day"
+     }
+    },
+    {
+     "date": "2028-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2028-12-25",
      "title": {
       "it": "Natale",
       "en": "Christmas Day"
@@ -4982,6 +7082,97 @@
       "it": "San Silvestro",
       "en": "New Year's Eve"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Primo maggio",
+      "en": "May Day"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Day of Pentecost"
+     }
+    },
+    {
+     "date": "2028-06-06",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2028-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Boxing Day"
+     }
+    },
+    {
+     "date": "2028-12-31",
+     "title": {
+      "it": "San Silvestro",
+      "en": "New Year's Eve"
+     }
     }
    ]
   },
@@ -5174,6 +7365,41 @@
       "it": "Natale",
       "en": "Christmas Day"
      }
+    },
+    {
+     "date": "2028-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2028-06-19",
+     "title": {
+      "it": "Juneteenth",
+      "en": "Juneteenth National Independence Day"
+     }
+    },
+    {
+     "date": "2028-07-04",
+     "title": {
+      "it": "Giorno dell'Indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2028-11-11",
+     "title": {
+      "it": "Veterans Day",
+      "en": "Veterans Day"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
     }
    ]
   },
@@ -5292,6 +7518,27 @@
     },
     {
      "date": "2027-12-28",
+     "title": {
+      "it": "Santo Stefano (giorno sostitutivo)",
+      "en": "Boxing Day (substitute day)"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-12-28",
      "title": {
       "it": "Santo Stefano (giorno sostitutivo)",
       "en": "Boxing Day (substitute day)"
@@ -5435,6 +7682,27 @@
     },
     {
      "date": "2027-12-28",
+     "title": {
+      "it": "Santo Stefano (giorno sostitutivo)",
+      "en": "Boxing Day (substitute day)"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-11-30",
+     "title": {
+      "it": "Sant'Andrea",
+      "en": "St Andrew’s Day"
+     }
+    },
+    {
+     "date": "2028-12-28",
      "title": {
       "it": "Santo Stefano (giorno sostitutivo)",
       "en": "Boxing Day (substitute day)"
@@ -5585,6 +7853,34 @@
     },
     {
      "date": "2027-12-28",
+     "title": {
+      "it": "Santo Stefano (giorno sostitutivo)",
+      "en": "Boxing Day (substitute day)"
+     }
+    },
+    {
+     "date": "2028-03-17",
+     "title": {
+      "it": "San Patrizio",
+      "en": "St Patrick’s Day"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-12-28",
      "title": {
       "it": "Santo Stefano (giorno sostitutivo)",
       "en": "Boxing Day (substitute day)"
@@ -5791,6 +8087,104 @@
     },
     {
      "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2028-03-01",
+     "title": {
+      "it": "Mercoledì delle Ceneri",
+      "en": "Ash Wednesday"
+     }
+    },
+    {
+     "date": "2028-04-09",
+     "title": {
+      "it": "Domenica delle Palme",
+      "en": "Palm Sunday"
+     }
+    },
+    {
+     "date": "2028-04-14",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2028-04-17",
+     "title": {
+      "it": "Lunedì dell'Angelo",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2028-04-16",
+     "title": {
+      "it": "Pasqua ortodossa",
+      "en": "Orthodox Easter"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2028-06-04",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Pentecost"
+     }
+    },
+    {
+     "date": "2028-06-15",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2028-08-15",
+     "title": {
+      "it": "Assunzione di Maria",
+      "en": "Assumption of Mary"
+     }
+    },
+    {
+     "date": "2028-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints' Day"
+     }
+    },
+    {
+     "date": "2028-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2028-12-25",
      "title": {
       "it": "Natale",
       "en": "Christmas Day"
