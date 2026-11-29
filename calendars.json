@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291754,
- "generated": "2026-11-29T17:54:00Z",
+ "version": 202611291849,
+ "generated": "2026-11-29T18:49:13Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -7400,6 +7400,216 @@
       "it": "Natale",
       "en": "Christmas Day"
      }
+    },
+    {
+     "date": "2027-12-31",
+     "title": {
+      "it": "Capodanno (osservato)",
+      "en": "New Year’s Day (observed)"
+     }
+    },
+    {
+     "date": "2028-01-17",
+     "title": {
+      "it": "Martin Luther King Jr. Day",
+      "en": "Birthday of Martin Luther King, Jr."
+     }
+    },
+    {
+     "date": "2028-02-21",
+     "title": {
+      "it": "Presidents' Day (compleanno di Washington)",
+      "en": "Washington’s Birthday"
+     }
+    },
+    {
+     "date": "2028-05-29",
+     "title": {
+      "it": "Memorial Day",
+      "en": "Memorial Day"
+     }
+    },
+    {
+     "date": "2028-09-04",
+     "title": {
+      "it": "Labor Day",
+      "en": "Labor Day"
+     }
+    },
+    {
+     "date": "2028-10-09",
+     "title": {
+      "it": "Columbus Day",
+      "en": "Columbus Day"
+     }
+    },
+    {
+     "date": "2028-11-10",
+     "title": {
+      "it": "Veterans Day (osservato)",
+      "en": "Veterans Day (observed)"
+     }
+    },
+    {
+     "date": "2028-11-23",
+     "title": {
+      "it": "Giorno del Ringraziamento",
+      "en": "Thanksgiving Day"
+     }
+    },
+    {
+     "date": "2029-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2029-01-15",
+     "title": {
+      "it": "Martin Luther King Jr. Day",
+      "en": "Birthday of Martin Luther King, Jr."
+     }
+    },
+    {
+     "date": "2029-02-19",
+     "title": {
+      "it": "Presidents' Day (compleanno di Washington)",
+      "en": "Washington’s Birthday"
+     }
+    },
+    {
+     "date": "2029-05-28",
+     "title": {
+      "it": "Memorial Day",
+      "en": "Memorial Day"
+     }
+    },
+    {
+     "date": "2029-06-19",
+     "title": {
+      "it": "Juneteenth",
+      "en": "Juneteenth National Independence Day"
+     }
+    },
+    {
+     "date": "2029-07-04",
+     "title": {
+      "it": "Giorno dell'Indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2029-09-03",
+     "title": {
+      "it": "Labor Day",
+      "en": "Labor Day"
+     }
+    },
+    {
+     "date": "2029-10-08",
+     "title": {
+      "it": "Columbus Day",
+      "en": "Columbus Day"
+     }
+    },
+    {
+     "date": "2029-11-12",
+     "title": {
+      "it": "Veterans Day (osservato)",
+      "en": "Veterans Day (observed)"
+     }
+    },
+    {
+     "date": "2029-11-22",
+     "title": {
+      "it": "Giorno del Ringraziamento",
+      "en": "Thanksgiving Day"
+     }
+    },
+    {
+     "date": "2029-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2030-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2030-01-21",
+     "title": {
+      "it": "Martin Luther King Jr. Day",
+      "en": "Birthday of Martin Luther King, Jr."
+     }
+    },
+    {
+     "date": "2030-02-18",
+     "title": {
+      "it": "Presidents' Day (compleanno di Washington)",
+      "en": "Washington’s Birthday"
+     }
+    },
+    {
+     "date": "2030-05-27",
+     "title": {
+      "it": "Memorial Day",
+      "en": "Memorial Day"
+     }
+    },
+    {
+     "date": "2030-06-19",
+     "title": {
+      "it": "Juneteenth",
+      "en": "Juneteenth National Independence Day"
+     }
+    },
+    {
+     "date": "2030-07-04",
+     "title": {
+      "it": "Giorno dell'Indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2030-09-02",
+     "title": {
+      "it": "Labor Day",
+      "en": "Labor Day"
+     }
+    },
+    {
+     "date": "2030-10-14",
+     "title": {
+      "it": "Columbus Day",
+      "en": "Columbus Day"
+     }
+    },
+    {
+     "date": "2030-11-11",
+     "title": {
+      "it": "Veterans Day",
+      "en": "Veterans Day"
+     }
+    },
+    {
+     "date": "2030-11-28",
+     "title": {
+      "it": "Giorno del Ringraziamento",
+      "en": "Thanksgiving Day"
+     }
+    },
+    {
+     "date": "2030-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
     }
    ]
   },
@@ -7538,10 +7748,45 @@
      }
     },
     {
-     "date": "2028-12-28",
+     "date": "2028-01-03",
      "title": {
-      "it": "Santo Stefano (giorno sostitutivo)",
-      "en": "Boxing Day (substitute day)"
+      "it": "Capodanno (giorno sostitutivo)",
+      "en": "New Year’s Day (substitute day)"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa di inizio maggio",
+      "en": "Early May bank holiday"
+     }
+    },
+    {
+     "date": "2028-05-29",
+     "title": {
+      "it": "Festa di primavera",
+      "en": "Spring bank holiday"
+     }
+    },
+    {
+     "date": "2028-08-28",
+     "title": {
+      "it": "Festa d'estate",
+      "en": "Summer bank holiday"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Boxing Day"
      }
     }
    ]
@@ -7702,10 +7947,52 @@
      }
     },
     {
-     "date": "2028-12-28",
+     "date": "2028-01-03",
      "title": {
-      "it": "Santo Stefano (giorno sostitutivo)",
-      "en": "Boxing Day (substitute day)"
+      "it": "Capodanno (giorno sostitutivo)",
+      "en": "New Year’s Day (substitute day)"
+     }
+    },
+    {
+     "date": "2028-01-04",
+     "title": {
+      "it": "2 gennaio (giorno sostitutivo)",
+      "en": "2nd January (substitute day)"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa di inizio maggio",
+      "en": "Early May bank holiday"
+     }
+    },
+    {
+     "date": "2028-05-29",
+     "title": {
+      "it": "Festa di primavera",
+      "en": "Spring bank holiday"
+     }
+    },
+    {
+     "date": "2028-08-07",
+     "title": {
+      "it": "Festa d'estate",
+      "en": "Summer bank holiday"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Boxing Day"
      }
     }
    ]
@@ -7880,10 +8167,52 @@
      }
     },
     {
-     "date": "2028-12-28",
+     "date": "2028-01-03",
      "title": {
-      "it": "Santo Stefano (giorno sostitutivo)",
-      "en": "Boxing Day (substitute day)"
+      "it": "Capodanno (giorno sostitutivo)",
+      "en": "New Year’s Day (substitute day)"
+     }
+    },
+    {
+     "date": "2028-05-01",
+     "title": {
+      "it": "Festa di inizio maggio",
+      "en": "Early May bank holiday"
+     }
+    },
+    {
+     "date": "2028-05-29",
+     "title": {
+      "it": "Festa di primavera",
+      "en": "Spring bank holiday"
+     }
+    },
+    {
+     "date": "2028-07-12",
+     "title": {
+      "it": "Battaglia del Boyne",
+      "en": "Battle of the Boyne (Orangemen’s Day)"
+     }
+    },
+    {
+     "date": "2028-08-28",
+     "title": {
+      "it": "Festa d'estate",
+      "en": "Summer bank holiday"
+     }
+    },
+    {
+     "date": "2028-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2028-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Boxing Day"
      }
     }
    ]
