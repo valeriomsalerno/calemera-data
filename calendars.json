@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611292040,
- "generated": "2026-11-29T20:40:48Z",
+ "version": 202611292050,
+ "generated": "2026-11-29T20:50:01Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -13763,6 +13763,78 @@
        "Sky"
       ]
      }
+    },
+    {
+     "date": "2027-02-18",
+     "title": {
+      "it": "UEFA Europa League: Spareggi, andata",
+      "en": "UEFA Europa League: Knockout phase play-offs, first leg"
+     },
+     "phase": "playoffs"
+    },
+    {
+     "date": "2027-02-25",
+     "title": {
+      "it": "UEFA Europa League: Spareggi, ritorno",
+      "en": "UEFA Europa League: Knockout phase play-offs, second leg"
+     },
+     "phase": "playoffs"
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "UEFA Europa League: Ottavi di finale, andata",
+      "en": "UEFA Europa League: Round of 16, first leg"
+     },
+     "phase": "roundOf16"
+    },
+    {
+     "date": "2027-03-18",
+     "title": {
+      "it": "UEFA Europa League: Ottavi di finale, ritorno",
+      "en": "UEFA Europa League: Round of 16, second leg"
+     },
+     "phase": "roundOf16"
+    },
+    {
+     "date": "2027-04-08",
+     "title": {
+      "it": "UEFA Europa League: Quarti di finale, andata",
+      "en": "UEFA Europa League: Quarter-finals, first leg"
+     },
+     "phase": "quarterFinals"
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "UEFA Europa League: Quarti di finale, ritorno",
+      "en": "UEFA Europa League: Quarter-finals, second leg"
+     },
+     "phase": "quarterFinals"
+    },
+    {
+     "date": "2027-04-29",
+     "title": {
+      "it": "UEFA Europa League: Semifinali, andata",
+      "en": "UEFA Europa League: Semi-finals, first leg"
+     },
+     "phase": "semiFinals"
+    },
+    {
+     "date": "2027-05-06",
+     "title": {
+      "it": "UEFA Europa League: Semifinali, ritorno",
+      "en": "UEFA Europa League: Semi-finals, second leg"
+     },
+     "phase": "semiFinals"
+    },
+    {
+     "date": "2027-05-26",
+     "title": {
+      "it": "UEFA Europa League: Finale",
+      "en": "UEFA Europa League: Final"
+     },
+     "phase": "final"
     }
    ],
    "sport": {
@@ -16218,6 +16290,142 @@
       "Inter"
      ],
      "time": "21:00"
+    },
+    {
+     "date": "2027-02-16",
+     "title": {
+      "it": "UEFA Champions League: Spareggi, andata",
+      "en": "UEFA Champions League: Knockout phase play-offs, first leg"
+     },
+     "phase": "playoffs"
+    },
+    {
+     "date": "2027-02-17",
+     "title": {
+      "it": "UEFA Champions League: Spareggi, andata",
+      "en": "UEFA Champions League: Knockout phase play-offs, first leg"
+     },
+     "phase": "playoffs"
+    },
+    {
+     "date": "2027-02-23",
+     "title": {
+      "it": "UEFA Champions League: Spareggi, ritorno",
+      "en": "UEFA Champions League: Knockout phase play-offs, second leg"
+     },
+     "phase": "playoffs"
+    },
+    {
+     "date": "2027-02-24",
+     "title": {
+      "it": "UEFA Champions League: Spareggi, ritorno",
+      "en": "UEFA Champions League: Knockout phase play-offs, second leg"
+     },
+     "phase": "playoffs"
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "UEFA Champions League: Ottavi di finale, andata",
+      "en": "UEFA Champions League: Round of 16, first leg"
+     },
+     "phase": "roundOf16"
+    },
+    {
+     "date": "2027-03-10",
+     "title": {
+      "it": "UEFA Champions League: Ottavi di finale, andata",
+      "en": "UEFA Champions League: Round of 16, first leg"
+     },
+     "phase": "roundOf16"
+    },
+    {
+     "date": "2027-03-16",
+     "title": {
+      "it": "UEFA Champions League: Ottavi di finale, ritorno",
+      "en": "UEFA Champions League: Round of 16, second leg"
+     },
+     "phase": "roundOf16"
+    },
+    {
+     "date": "2027-03-17",
+     "title": {
+      "it": "UEFA Champions League: Ottavi di finale, ritorno",
+      "en": "UEFA Champions League: Round of 16, second leg"
+     },
+     "phase": "roundOf16"
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "UEFA Champions League: Quarti di finale, andata",
+      "en": "UEFA Champions League: Quarter-finals, first leg"
+     },
+     "phase": "quarterFinals"
+    },
+    {
+     "date": "2027-04-07",
+     "title": {
+      "it": "UEFA Champions League: Quarti di finale, andata",
+      "en": "UEFA Champions League: Quarter-finals, first leg"
+     },
+     "phase": "quarterFinals"
+    },
+    {
+     "date": "2027-04-13",
+     "title": {
+      "it": "UEFA Champions League: Quarti di finale, ritorno",
+      "en": "UEFA Champions League: Quarter-finals, second leg"
+     },
+     "phase": "quarterFinals"
+    },
+    {
+     "date": "2027-04-14",
+     "title": {
+      "it": "UEFA Champions League: Quarti di finale, ritorno",
+      "en": "UEFA Champions League: Quarter-finals, second leg"
+     },
+     "phase": "quarterFinals"
+    },
+    {
+     "date": "2027-04-27",
+     "title": {
+      "it": "UEFA Champions League: Semifinali, andata",
+      "en": "UEFA Champions League: Semi-finals, first leg"
+     },
+     "phase": "semiFinals"
+    },
+    {
+     "date": "2027-04-28",
+     "title": {
+      "it": "UEFA Champions League: Semifinali, andata",
+      "en": "UEFA Champions League: Semi-finals, first leg"
+     },
+     "phase": "semiFinals"
+    },
+    {
+     "date": "2027-05-04",
+     "title": {
+      "it": "UEFA Champions League: Semifinali, ritorno",
+      "en": "UEFA Champions League: Semi-finals, second leg"
+     },
+     "phase": "semiFinals"
+    },
+    {
+     "date": "2027-05-05",
+     "title": {
+      "it": "UEFA Champions League: Semifinali, ritorno",
+      "en": "UEFA Champions League: Semi-finals, second leg"
+     },
+     "phase": "semiFinals"
+    },
+    {
+     "date": "2027-06-05",
+     "title": {
+      "it": "UEFA Champions League: Finale",
+      "en": "UEFA Champions League: Final"
+     },
+     "phase": "final"
     }
    ],
    "sport": {
