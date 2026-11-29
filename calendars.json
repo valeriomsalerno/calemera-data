@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291922,
- "generated": "2026-11-29T19:22:25Z",
+ "version": 202611291935,
+ "generated": "2026-11-29T19:35:23Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -10314,7 +10314,34 @@
       "Lazio",
       "Atalanta"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2026-12-06",
@@ -10485,7 +10512,31 @@
       "Venezia",
       "Sassuolo"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
     },
     {
      "date": "2026-12-14",
@@ -10782,7 +10833,7 @@
      }
     },
     {
-     "date": "2027-01-02",
+     "date": "2027-01-03",
      "title": {
       "it": "Monza – Milan",
       "en": "Monza – Milan"
@@ -10884,7 +10935,7 @@
      "time": "15:00"
     },
     {
-     "date": "2027-01-03",
+     "date": "2027-01-04",
      "title": {
       "it": "Parma – Napoli",
       "en": "Parma – Napoli"
@@ -21345,7 +21396,27 @@
       "Magonza",
       "Friburgo"
      ],
-     "time": "15:30"
+     "time": "15:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "Prime Video"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -21357,7 +21428,27 @@
       "Hoffenheim",
       "Bayern Monaco"
      ],
-     "time": "17:30"
+     "time": "17:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "Prime Video"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -21369,7 +21460,27 @@
       "Werder Bremen",
       "Leverkusen"
      ],
-     "time": "19:30"
+     "time": "19:30",
+     "broadcasters": {
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "GB": [
+       "Prime Video"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "US": [
+       "Peacock"
+      ]
+     }
     },
     {
      "date": "2026-12-18",
@@ -26446,6 +26557,1646 @@
     "Al Taawoun",
     "Neom SC"
    ]
+  },
+  {
+   "id": "sports.jupilerproleague",
+   "block": "sports",
+   "title": {
+    "it": "Jupiler Pro League 2026/27",
+    "en": "Jupiler Pro League 2026/27"
+   },
+   "events": [
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "RAAL La Louviere – Anversa",
+      "en": "RAAL La Louviere – Antwerp"
+     },
+     "teams": [
+      "RAAL La Louviere",
+      "Anversa"
+     ],
+     "time": "18:15"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Lommel SK – RAAL La Louviere",
+      "en": "Lommel SK – RAAL La Louviere"
+     },
+     "teams": [
+      "Lommel SK",
+      "RAAL La Louviere"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Lommel SK – Anderlecht",
+      "en": "Lommel SK – Anderlecht"
+     },
+     "teams": [
+      "Lommel SK",
+      "Anderlecht"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Anversa – KV Mechelen",
+      "en": "Antwerp – KV Mechelen"
+     },
+     "teams": [
+      "Anversa",
+      "KV Mechelen"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Kortrijk – Lommel SK",
+      "en": "Kortrijk – Lommel SK"
+     },
+     "teams": [
+      "Kortrijk",
+      "Lommel SK"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "St. Truiden – Kortrijk",
+      "en": "St. Truiden – Kortrijk"
+     },
+     "teams": [
+      "St. Truiden",
+      "Kortrijk"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Kortrijk – Cercle Brugge",
+      "en": "Kortrijk – Cercle Brugge"
+     },
+     "teams": [
+      "Kortrijk",
+      "Cercle Brugge"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Westerlo – Kortrijk",
+      "en": "Westerlo – Kortrijk"
+     },
+     "teams": [
+      "Westerlo",
+      "Kortrijk"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-11-29",
+     "title": {
+      "it": "Royale Union SG – Gent",
+      "en": "Royale Union SG – Gent"
+     },
+     "teams": [
+      "Royale Union SG",
+      "Gent"
+     ],
+     "time": "19:15"
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "KV Mechelen – Royale Union SG",
+      "en": "KV Mechelen – Royale Union SG"
+     },
+     "teams": [
+      "KV Mechelen",
+      "Royale Union SG"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Royale Union SG – Club Brugge",
+      "en": "Royale Union SG – Club Brugge"
+     },
+     "teams": [
+      "Royale Union SG",
+      "Club Brugge"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "St. Liege – Royale Union SG",
+      "en": "St. Liege – Royale Union SG"
+     },
+     "teams": [
+      "St. Liege",
+      "Royale Union SG"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Royale Union SG – RAAL La Louviere",
+      "en": "Royale Union SG – RAAL La Louviere"
+     },
+     "teams": [
+      "Royale Union SG",
+      "RAAL La Louviere"
+     ],
+     "time": "18:15"
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Genk – Lommel SK",
+      "en": "Genk – Lommel SK"
+     },
+     "teams": [
+      "Genk",
+      "Lommel SK"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Beveren – Cercle Brugge",
+      "en": "Beveren – Cercle Brugge"
+     },
+     "teams": [
+      "Beveren",
+      "Cercle Brugge"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Cercle Brugge – Waregem",
+      "en": "Cercle Brugge – Waregem"
+     },
+     "teams": [
+      "Cercle Brugge",
+      "Waregem"
+     ],
+     "time": "18:15"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Cercle Brugge – Genk",
+      "en": "Cercle Brugge – Genk"
+     },
+     "teams": [
+      "Cercle Brugge",
+      "Genk"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "RAAL La Louviere – Beveren",
+      "en": "RAAL La Louviere – Beveren"
+     },
+     "teams": [
+      "RAAL La Louviere",
+      "Beveren"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "Gent – St. Truiden",
+      "en": "Gent – St. Truiden"
+     },
+     "teams": [
+      "Gent",
+      "St. Truiden"
+     ],
+     "time": "19:15"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Westerlo – Gent",
+      "en": "Westerlo – Gent"
+     },
+     "teams": [
+      "Westerlo",
+      "Gent"
+     ],
+     "time": "19:15"
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Gent – Anversa",
+      "en": "Gent – Antwerp"
+     },
+     "teams": [
+      "Gent",
+      "Anversa"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Charleroi – Gent",
+      "en": "Charleroi – Gent"
+     },
+     "teams": [
+      "Charleroi",
+      "Gent"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Beveren – KV Mechelen",
+      "en": "Beveren – KV Mechelen"
+     },
+     "teams": [
+      "Beveren",
+      "KV Mechelen"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-15",
+     "title": {
+      "it": "Beveren – Club Brugge",
+      "en": "Beveren – Club Brugge"
+     },
+     "teams": [
+      "Beveren",
+      "Club Brugge"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "KV Mechelen – Waregem",
+      "en": "KV Mechelen – Waregem"
+     },
+     "teams": [
+      "KV Mechelen",
+      "Waregem"
+     ],
+     "time": "19:15"
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "Anderlecht – Charleroi",
+      "en": "Anderlecht – Charleroi"
+     },
+     "teams": [
+      "Anderlecht",
+      "Charleroi"
+     ],
+     "time": "13:30"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Charleroi – Genk",
+      "en": "Charleroi – Genk"
+     },
+     "teams": [
+      "Charleroi",
+      "Genk"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Club Brugge – Charleroi",
+      "en": "Club Brugge – Charleroi"
+     },
+     "teams": [
+      "Club Brugge",
+      "Charleroi"
+     ],
+     "time": "13:30"
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Anderlecht – St. Truiden",
+      "en": "Anderlecht – St. Truiden"
+     },
+     "teams": [
+      "Anderlecht",
+      "St. Truiden"
+     ],
+     "time": "13:30"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "St. Truiden – St. Liege",
+      "en": "St. Truiden – St. Liege"
+     },
+     "teams": [
+      "St. Truiden",
+      "St. Liege"
+     ],
+     "time": "13:30"
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Genk – Leuven",
+      "en": "Genk – Leuven"
+     },
+     "teams": [
+      "Genk",
+      "Leuven"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-18",
+     "title": {
+      "it": "Anversa – Leuven",
+      "en": "Antwerp – Leuven"
+     },
+     "teams": [
+      "Anversa",
+      "Leuven"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Leuven – Westerlo",
+      "en": "Leuven – Westerlo"
+     },
+     "teams": [
+      "Leuven",
+      "Westerlo"
+     ],
+     "time": "18:15"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Waregem – Leuven",
+      "en": "Waregem – Leuven"
+     },
+     "teams": [
+      "Waregem",
+      "Leuven"
+     ],
+     "time": "19:15"
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "Club Brugge – Westerlo",
+      "en": "Club Brugge – Westerlo"
+     },
+     "teams": [
+      "Club Brugge",
+      "Westerlo"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Waregem – St. Liege",
+      "en": "Waregem – St. Liege"
+     },
+     "teams": [
+      "Waregem",
+      "St. Liege"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-11-29",
+     "title": {
+      "it": "St. Liege – Club Brugge",
+      "en": "St. Liege – Club Brugge"
+     },
+     "teams": [
+      "St. Liege",
+      "Club Brugge"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "St. Liege – Anderlecht",
+      "en": "St. Liege – Anderlecht"
+     },
+     "teams": [
+      "St. Liege",
+      "Anderlecht"
+     ],
+     "time": "13:30"
+    }
+   ],
+   "sport": {
+    "id": "football",
+    "title": {
+     "it": "Calcio",
+     "en": "Football"
+    },
+    "emoji": "⚽️"
+   },
+   "flag": "🇧🇪",
+   "teams": [
+    "Anderlecht",
+    "Anversa",
+    "Beveren",
+    "Cercle Brugge",
+    "Charleroi",
+    "Club Brugge",
+    "Genk",
+    "Gent",
+    "Kortrijk",
+    "KV Mechelen",
+    "Leuven",
+    "Lommel SK",
+    "RAAL La Louviere",
+    "Royale Union SG",
+    "St. Liege",
+    "St. Truiden",
+    "Waregem",
+    "Westerlo"
+   ],
+   "teamNamesEN": {
+    "Anversa": "Antwerp"
+   }
+  },
+  {
+   "id": "sports.superleague",
+   "block": "sports",
+   "title": {
+    "it": "Super League svizzera 2026/27",
+    "en": "Swiss Super League 2026/27"
+   },
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Thun – Luzern",
+      "en": "Thun – Luzern"
+     },
+     "teams": [
+      "Thun",
+      "Luzern"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Vaduz – Young Boys",
+      "en": "Vaduz – Young Boys"
+     },
+     "teams": [
+      "Vaduz",
+      "Young Boys"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Zurigo – Lugano",
+      "en": "Zurich – Lugano"
+     },
+     "teams": [
+      "Zurigo",
+      "Lugano"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "Basilea – Servette",
+      "en": "Basel – Servette"
+     },
+     "teams": [
+      "Basilea",
+      "Servette"
+     ],
+     "time": "14:00"
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "St. Gallen – Grasshoppers",
+      "en": "St. Gallen – Grasshoppers"
+     },
+     "teams": [
+      "St. Gallen",
+      "Grasshoppers"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "Lausanne – Sion",
+      "en": "Lausanne – Sion"
+     },
+     "teams": [
+      "Lausanne",
+      "Sion"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Zurigo – Grasshoppers",
+      "en": "Zurich – Grasshoppers"
+     },
+     "teams": [
+      "Zurigo",
+      "Grasshoppers"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "St. Gallen – Vaduz",
+      "en": "St. Gallen – Vaduz"
+     },
+     "teams": [
+      "St. Gallen",
+      "Vaduz"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Young Boys – Lausanne",
+      "en": "Young Boys – Lausanne"
+     },
+     "teams": [
+      "Young Boys",
+      "Lausanne"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "Luzern – Servette",
+      "en": "Luzern – Servette"
+     },
+     "teams": [
+      "Luzern",
+      "Servette"
+     ],
+     "time": "14:00"
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "Lugano – Thun",
+      "en": "Lugano – Thun"
+     },
+     "teams": [
+      "Lugano",
+      "Thun"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "Sion – Basilea",
+      "en": "Sion – Basel"
+     },
+     "teams": [
+      "Sion",
+      "Basilea"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Grasshoppers – Luzern",
+      "en": "Grasshoppers – Luzern"
+     },
+     "teams": [
+      "Grasshoppers",
+      "Luzern"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Lausanne – St. Gallen",
+      "en": "Lausanne – St. Gallen"
+     },
+     "teams": [
+      "Lausanne",
+      "St. Gallen"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Basilea – Zurigo",
+      "en": "Basel – Zurich"
+     },
+     "teams": [
+      "Basilea",
+      "Zurigo"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Vaduz – Lugano",
+      "en": "Vaduz – Lugano"
+     },
+     "teams": [
+      "Vaduz",
+      "Lugano"
+     ],
+     "time": "14:00"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Thun – Sion",
+      "en": "Thun – Sion"
+     },
+     "teams": [
+      "Thun",
+      "Sion"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Servette – Young Boys",
+      "en": "Servette – Young Boys"
+     },
+     "teams": [
+      "Servette",
+      "Young Boys"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Servette – Thun",
+      "en": "Servette – Thun"
+     },
+     "teams": [
+      "Servette",
+      "Thun"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Basilea – Vaduz",
+      "en": "Basel – Vaduz"
+     },
+     "teams": [
+      "Basilea",
+      "Vaduz"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-16",
+     "title": {
+      "it": "Young Boys – Lugano",
+      "en": "Young Boys – Lugano"
+     },
+     "teams": [
+      "Young Boys",
+      "Lugano"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Zurigo – Lausanne",
+      "en": "Zurich – Lausanne"
+     },
+     "teams": [
+      "Zurigo",
+      "Lausanne"
+     ],
+     "time": "14:00"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Sion – Grasshoppers",
+      "en": "Sion – Grasshoppers"
+     },
+     "teams": [
+      "Sion",
+      "Grasshoppers"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-17",
+     "title": {
+      "it": "Luzern – St. Gallen",
+      "en": "Luzern – St. Gallen"
+     },
+     "teams": [
+      "Luzern",
+      "St. Gallen"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Thun – Zurigo",
+      "en": "Thun – Zurich"
+     },
+     "teams": [
+      "Thun",
+      "Zurigo"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Vaduz – Luzern",
+      "en": "Vaduz – Luzern"
+     },
+     "teams": [
+      "Vaduz",
+      "Luzern"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Grasshoppers – Servette",
+      "en": "Grasshoppers – Servette"
+     },
+     "teams": [
+      "Grasshoppers",
+      "Servette"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-24",
+     "title": {
+      "it": "Lausanne – Basilea",
+      "en": "Lausanne – Basel"
+     },
+     "teams": [
+      "Lausanne",
+      "Basilea"
+     ],
+     "time": "14:00"
+    },
+    {
+     "date": "2027-01-24",
+     "title": {
+      "it": "Lugano – Sion",
+      "en": "Lugano – Sion"
+     },
+     "teams": [
+      "Lugano",
+      "Sion"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-24",
+     "title": {
+      "it": "St. Gallen – Young Boys",
+      "en": "St. Gallen – Young Boys"
+     },
+     "teams": [
+      "St. Gallen",
+      "Young Boys"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "Grasshoppers – Thun",
+      "en": "Grasshoppers – Thun"
+     },
+     "teams": [
+      "Grasshoppers",
+      "Thun"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "Lugano – Lausanne",
+      "en": "Lugano – Lausanne"
+     },
+     "teams": [
+      "Lugano",
+      "Lausanne"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "Basilea – Young Boys",
+      "en": "Basel – Young Boys"
+     },
+     "teams": [
+      "Basilea",
+      "Young Boys"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-31",
+     "title": {
+      "it": "Sion – St. Gallen",
+      "en": "Sion – St. Gallen"
+     },
+     "teams": [
+      "Sion",
+      "St. Gallen"
+     ],
+     "time": "14:00"
+    },
+    {
+     "date": "2027-01-31",
+     "title": {
+      "it": "Luzern – Zurigo",
+      "en": "Luzern – Zurich"
+     },
+     "teams": [
+      "Luzern",
+      "Zurigo"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-31",
+     "title": {
+      "it": "Vaduz – Servette",
+      "en": "Vaduz – Servette"
+     },
+     "teams": [
+      "Vaduz",
+      "Servette"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-02-06",
+     "title": {
+      "it": "Thun – Vaduz",
+      "en": "Thun – Vaduz"
+     },
+     "teams": [
+      "Thun",
+      "Vaduz"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-02-06",
+     "title": {
+      "it": "Lausanne – Luzern",
+      "en": "Lausanne – Luzern"
+     },
+     "teams": [
+      "Lausanne",
+      "Luzern"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-02-06",
+     "title": {
+      "it": "St. Gallen – Basilea",
+      "en": "St. Gallen – Basel"
+     },
+     "teams": [
+      "St. Gallen",
+      "Basilea"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-02-07",
+     "title": {
+      "it": "Zurigo – Sion",
+      "en": "Zurich – Sion"
+     },
+     "teams": [
+      "Zurigo",
+      "Sion"
+     ],
+     "time": "14:00"
+    },
+    {
+     "date": "2027-02-07",
+     "title": {
+      "it": "Young Boys – Grasshoppers",
+      "en": "Young Boys – Grasshoppers"
+     },
+     "teams": [
+      "Young Boys",
+      "Grasshoppers"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-02-07",
+     "title": {
+      "it": "Servette – Lugano",
+      "en": "Servette – Lugano"
+     },
+     "teams": [
+      "Servette",
+      "Lugano"
+     ],
+     "time": "16:30"
+    }
+   ],
+   "sport": {
+    "id": "football",
+    "title": {
+     "it": "Calcio",
+     "en": "Football"
+    },
+    "emoji": "⚽️"
+   },
+   "flag": "🇨🇭",
+   "teams": [
+    "Basilea",
+    "Grasshoppers",
+    "Lausanne",
+    "Lugano",
+    "Luzern",
+    "Servette",
+    "Sion",
+    "St. Gallen",
+    "Thun",
+    "Vaduz",
+    "Young Boys",
+    "Zurigo"
+   ],
+   "teamNamesEN": {
+    "Basilea": "Basel",
+    "Zurigo": "Zurich"
+   }
+  },
+  {
+   "id": "sports.scottishpremiership",
+   "block": "sports",
+   "title": {
+    "it": "Scottish Premiership 2026/27",
+    "en": "Scottish Premiership 2026/27"
+   },
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Celtic – St. Johnstone",
+      "en": "Celtic – St Johnstone"
+     },
+     "teams": [
+      "Celtic",
+      "St. Johnstone"
+     ],
+     "time": "16:00",
+     "broadcasters": {
+      "GB": [
+       "Saints TV"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Motherwell – Kilmarnock",
+      "en": "Motherwell – Kilmarnock"
+     },
+     "teams": [
+      "Motherwell",
+      "Kilmarnock"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-07",
+     "title": {
+      "it": "Hibernian – Rangers",
+      "en": "Hibernian – Rangers"
+     },
+     "teams": [
+      "Hibernian",
+      "Rangers"
+     ],
+     "time": "21:00",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay",
+       "Premier Sport"
+      ],
+      "GB": [
+       "Sky Sports"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Falkirk – Aberdeen",
+      "en": "Falkirk – Aberdeen"
+     },
+     "teams": [
+      "Falkirk",
+      "Aberdeen"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Hibernian – St. Johnstone",
+      "en": "Hibernian – St Johnstone"
+     },
+     "teams": [
+      "Hibernian",
+      "St. Johnstone"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "St. Mirren – Falkirk",
+      "en": "St. Mirren – Falkirk"
+     },
+     "teams": [
+      "St. Mirren",
+      "Falkirk"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Aberdeen – Celtic",
+      "en": "Aberdeen – Celtic"
+     },
+     "teams": [
+      "Aberdeen",
+      "Celtic"
+     ],
+     "time": "13:00"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Celtic – Motherwell",
+      "en": "Celtic – Motherwell"
+     },
+     "teams": [
+      "Celtic",
+      "Motherwell"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "St. Johnstone – Aberdeen",
+      "en": "St Johnstone – Aberdeen"
+     },
+     "teams": [
+      "St. Johnstone",
+      "Aberdeen"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Kilmarnock – Rangers",
+      "en": "Kilmarnock – Rangers"
+     },
+     "teams": [
+      "Kilmarnock",
+      "Rangers"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Falkirk – Hibernian",
+      "en": "Falkirk – Hibernian"
+     },
+     "teams": [
+      "Falkirk",
+      "Hibernian"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Motherwell – St. Johnstone",
+      "en": "Motherwell – St Johnstone"
+     },
+     "teams": [
+      "Motherwell",
+      "St. Johnstone"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Rangers – Celtic",
+      "en": "Rangers – Celtic"
+     },
+     "teams": [
+      "Rangers",
+      "Celtic"
+     ],
+     "time": "13:00"
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "St. Mirren – Aberdeen",
+      "en": "St. Mirren – Aberdeen"
+     },
+     "teams": [
+      "St. Mirren",
+      "Aberdeen"
+     ],
+     "time": "15:30"
+    },
+    {
+     "date": "2027-01-13",
+     "title": {
+      "it": "Celtic – Hibernian",
+      "en": "Celtic – Hibernian"
+     },
+     "teams": [
+      "Celtic",
+      "Hibernian"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-13",
+     "title": {
+      "it": "St. Johnstone – Rangers",
+      "en": "St Johnstone – Rangers"
+     },
+     "teams": [
+      "St. Johnstone",
+      "Rangers"
+     ],
+     "time": "21:00"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Hibernian – Kilmarnock",
+      "en": "Hibernian – Kilmarnock"
+     },
+     "teams": [
+      "Hibernian",
+      "Kilmarnock"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Rangers – St. Johnstone",
+      "en": "Rangers – St Johnstone"
+     },
+     "teams": [
+      "Rangers",
+      "St. Johnstone"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-24",
+     "title": {
+      "it": "St. Mirren – Celtic",
+      "en": "St. Mirren – Celtic"
+     },
+     "teams": [
+      "St. Mirren",
+      "Celtic"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-29",
+     "title": {
+      "it": "Aberdeen – Rangers",
+      "en": "Aberdeen – Rangers"
+     },
+     "teams": [
+      "Aberdeen",
+      "Rangers"
+     ],
+     "time": "21:00"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "Kilmarnock – Motherwell",
+      "en": "Kilmarnock – Motherwell"
+     },
+     "teams": [
+      "Kilmarnock",
+      "Motherwell"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-31",
+     "title": {
+      "it": "Celtic – Falkirk",
+      "en": "Celtic – Falkirk"
+     },
+     "teams": [
+      "Celtic",
+      "Falkirk"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-02-03",
+     "title": {
+      "it": "Motherwell – Celtic",
+      "en": "Motherwell – Celtic"
+     },
+     "teams": [
+      "Motherwell",
+      "Celtic"
+     ],
+     "time": "21:00"
+    },
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "St. Mirren – Hearts",
+      "en": "St. Mirren – Hearts"
+     },
+     "teams": [
+      "St. Mirren",
+      "Hearts"
+     ],
+     "time": "18:30",
+     "broadcasters": {
+      "DE": [
+       "Sportdigital"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "US": [
+       "Paramount+"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "Hearts – Motherwell",
+      "en": "Hearts – Motherwell"
+     },
+     "teams": [
+      "Hearts",
+      "Motherwell"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Rangers – Hearts",
+      "en": "Rangers – Hearts"
+     },
+     "teams": [
+      "Rangers",
+      "Hearts"
+     ],
+     "time": "15:30"
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Hearts – Hibernian",
+      "en": "Hearts – Hibernian"
+     },
+     "teams": [
+      "Hearts",
+      "Hibernian"
+     ],
+     "time": "13:00"
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Hearts – Kilmarnock",
+      "en": "Hearts – Kilmarnock"
+     },
+     "teams": [
+      "Hearts",
+      "Kilmarnock"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "Dundee Utd – Hearts",
+      "en": "Dundee Utd – Hearts"
+     },
+     "teams": [
+      "Dundee Utd",
+      "Hearts"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Falkirk – Hearts",
+      "en": "Falkirk – Hearts"
+     },
+     "teams": [
+      "Falkirk",
+      "Hearts"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "Hearts – St. Mirren",
+      "en": "Hearts – St. Mirren"
+     },
+     "teams": [
+      "Hearts",
+      "St. Mirren"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Aberdeen – Dundee Utd",
+      "en": "Aberdeen – Dundee Utd"
+     },
+     "teams": [
+      "Aberdeen",
+      "Dundee Utd"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Dundee Utd – St. Mirren",
+      "en": "Dundee Utd – St. Mirren"
+     },
+     "teams": [
+      "Dundee Utd",
+      "St. Mirren"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Dundee Utd – Kilmarnock",
+      "en": "Dundee Utd – Kilmarnock"
+     },
+     "teams": [
+      "Dundee Utd",
+      "Kilmarnock"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Falkirk – Dundee Utd",
+      "en": "Falkirk – Dundee Utd"
+     },
+     "teams": [
+      "Falkirk",
+      "Dundee Utd"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Dundee FC – Dundee Utd",
+      "en": "Dundee FC – Dundee Utd"
+     },
+     "teams": [
+      "Dundee FC",
+      "Dundee Utd"
+     ],
+     "time": "13:30"
+    },
+    {
+     "date": "2027-01-09",
+     "title": {
+      "it": "Dundee Utd – Rangers",
+      "en": "Dundee Utd – Rangers"
+     },
+     "teams": [
+      "Dundee Utd",
+      "Rangers"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Motherwell – Dundee Utd",
+      "en": "Motherwell – Dundee Utd"
+     },
+     "teams": [
+      "Motherwell",
+      "Dundee Utd"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "St. Johnstone – Dundee Utd",
+      "en": "St Johnstone – Dundee Utd"
+     },
+     "teams": [
+      "St. Johnstone",
+      "Dundee Utd"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-23",
+     "title": {
+      "it": "Dundee FC – Aberdeen",
+      "en": "Dundee FC – Aberdeen"
+     },
+     "teams": [
+      "Dundee FC",
+      "Aberdeen"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Motherwell – Dundee FC",
+      "en": "Motherwell – Dundee FC"
+     },
+     "teams": [
+      "Motherwell",
+      "Dundee FC"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2027-01-30",
+     "title": {
+      "it": "Dundee FC – Hibernian",
+      "en": "Dundee FC – Hibernian"
+     },
+     "teams": [
+      "Dundee FC",
+      "Hibernian"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-05",
+     "title": {
+      "it": "Dundee FC – Falkirk",
+      "en": "Dundee FC – Falkirk"
+     },
+     "teams": [
+      "Dundee FC",
+      "Falkirk"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Kilmarnock – Dundee FC",
+      "en": "Kilmarnock – Dundee FC"
+     },
+     "teams": [
+      "Kilmarnock",
+      "Dundee FC"
+     ],
+     "time": "16:00"
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Dundee FC – St. Mirren",
+      "en": "Dundee FC – St. Mirren"
+     },
+     "teams": [
+      "Dundee FC",
+      "St. Mirren"
+     ],
+     "time": "16:00"
+    }
+   ],
+   "sport": {
+    "id": "football",
+    "title": {
+     "it": "Calcio",
+     "en": "Football"
+    },
+    "emoji": "⚽️"
+   },
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "teams": [
+    "Aberdeen",
+    "Celtic",
+    "Dundee FC",
+    "Dundee Utd",
+    "Falkirk",
+    "Hearts",
+    "Hibernian",
+    "Kilmarnock",
+    "Motherwell",
+    "Rangers",
+    "St. Johnstone",
+    "St. Mirren"
+   ],
+   "teamNamesEN": {
+    "St. Johnstone": "St Johnstone"
+   }
   },
   {
    "id": "sports.mls",
