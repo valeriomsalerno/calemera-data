@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291911,
- "generated": "2026-11-29T19:11:11Z",
+ "version": 202611291922,
+ "generated": "2026-11-29T19:22:25Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -10508,7 +10508,8 @@
      "teams": [
       "Cagliari",
       "Venezia"
-     ]
+     ],
+     "time": "15:00"
     },
     {
      "date": "2026-12-12",
@@ -10537,7 +10538,8 @@
      "teams": [
       "Inter",
       "Torino"
-     ]
+     ],
+     "time": "15:00"
     },
     {
      "date": "2026-12-14",
@@ -10566,7 +10568,8 @@
      "teams": [
       "Lazio",
       "Roma"
-     ]
+     ],
+     "time": "12:30"
     },
     {
      "date": "2026-12-12",
@@ -10619,7 +10622,8 @@
      "teams": [
       "Udinese",
       "Frosinone"
-     ]
+     ],
+     "time": "20:45"
     },
     {
      "date": "2026-12-18",
@@ -10736,6 +10740,18 @@
      "time": "20:45"
     },
     {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Milan – Como",
+      "en": "Milan – Como"
+     },
+     "teams": [
+      "Milan",
+      "Como"
+     ],
+     "time": "18:00"
+    },
+    {
      "date": "2026-12-20",
      "title": {
       "it": "Torino – Cagliari",
@@ -10744,7 +10760,8 @@
      "teams": [
       "Torino",
       "Cagliari"
-     ]
+     ],
+     "time": "15:00"
     },
     {
      "date": "2027-01-02",
@@ -10765,7 +10782,7 @@
      }
     },
     {
-     "date": "2027-01-03",
+     "date": "2027-01-02",
      "title": {
       "it": "Monza – Milan",
       "en": "Monza – Milan"
@@ -10783,7 +10800,91 @@
      }
     },
     {
-     "date": "2027-01-04",
+     "date": "2027-01-03",
+     "title": {
+      "it": "Bologna – Juventus",
+      "en": "Bologna – Juventus"
+     },
+     "teams": [
+      "Bologna",
+      "Juventus"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Cagliari – Genoa",
+      "en": "Cagliari – Genoa"
+     },
+     "teams": [
+      "Cagliari",
+      "Genoa"
+     ],
+     "time": "12:30"
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Como – Lecce",
+      "en": "Como – Lecce"
+     },
+     "teams": [
+      "Como",
+      "Lecce"
+     ],
+     "time": "15:00"
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Fiorentina – Lazio",
+      "en": "Fiorentina – Lazio"
+     },
+     "teams": [
+      "Fiorentina",
+      "Lazio"
+     ],
+     "time": "15:00"
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Inter – Sassuolo",
+      "en": "Inter – Sassuolo"
+     },
+     "teams": [
+      "Inter",
+      "Sassuolo"
+     ],
+     "time": "12:30"
+    },
+    {
+     "date": "2027-01-02",
+     "title": {
+      "it": "Roma – Frosinone",
+      "en": "Roma – Frosinone"
+     },
+     "teams": [
+      "Roma",
+      "Frosinone"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Udinese – Atalanta",
+      "en": "Udinese – Atalanta"
+     },
+     "teams": [
+      "Udinese",
+      "Atalanta"
+     ],
+     "time": "15:00"
+    },
+    {
+     "date": "2027-01-03",
      "title": {
       "it": "Parma – Napoli",
       "en": "Parma – Napoli"
@@ -10855,6 +10956,90 @@
      }
     },
     {
+     "date": "2027-01-06",
+     "title": {
+      "it": "Atalanta – Como",
+      "en": "Atalanta – Como"
+     },
+     "teams": [
+      "Atalanta",
+      "Como"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-05",
+     "title": {
+      "it": "Genoa – Monza",
+      "en": "Genoa – Monza"
+     },
+     "teams": [
+      "Genoa",
+      "Monza"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2027-01-06",
+     "title": {
+      "it": "Juventus – Torino",
+      "en": "Juventus – Torino"
+     },
+     "teams": [
+      "Juventus",
+      "Torino"
+     ],
+     "time": "12:30"
+    },
+    {
+     "date": "2027-01-06",
+     "title": {
+      "it": "Lazio – Inter",
+      "en": "Lazio – Inter"
+     },
+     "teams": [
+      "Lazio",
+      "Inter"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-06",
+     "title": {
+      "it": "Lecce – Parma",
+      "en": "Lecce – Parma"
+     },
+     "teams": [
+      "Lecce",
+      "Parma"
+     ],
+     "time": "15:00"
+    },
+    {
+     "date": "2027-01-07",
+     "title": {
+      "it": "Napoli – Cagliari",
+      "en": "Napoli – Cagliari"
+     },
+     "teams": [
+      "Napoli",
+      "Cagliari"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-07",
+     "title": {
+      "it": "Sassuolo – Udinese",
+      "en": "Sassuolo – Udinese"
+     },
+     "teams": [
+      "Sassuolo",
+      "Udinese"
+     ],
+     "time": "18:30"
+    },
+    {
      "date": "2027-01-09",
      "title": {
       "it": "Bologna – Genoa",
@@ -10889,6 +11074,90 @@
        "Sky"
       ]
      }
+    },
+    {
+     "date": "2027-01-11",
+     "title": {
+      "it": "Cagliari – Sassuolo",
+      "en": "Cagliari – Sassuolo"
+     },
+     "teams": [
+      "Cagliari",
+      "Sassuolo"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Como – Lazio",
+      "en": "Como – Lazio"
+     },
+     "teams": [
+      "Como",
+      "Lazio"
+     ],
+     "time": "12:30"
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Fiorentina – Lecce",
+      "en": "Fiorentina – Lecce"
+     },
+     "teams": [
+      "Fiorentina",
+      "Lecce"
+     ],
+     "time": "15:00"
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Inter – Juventus",
+      "en": "Inter – Juventus"
+     },
+     "teams": [
+      "Inter",
+      "Juventus"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-09",
+     "title": {
+      "it": "Monza – Frosinone",
+      "en": "Monza – Frosinone"
+     },
+     "teams": [
+      "Monza",
+      "Frosinone"
+     ],
+     "time": "15:00"
+    },
+    {
+     "date": "2027-01-10",
+     "title": {
+      "it": "Parma – Venezia",
+      "en": "Parma – Venezia"
+     },
+     "teams": [
+      "Parma",
+      "Venezia"
+     ],
+     "time": "15:00"
+    },
+    {
+     "date": "2027-01-09",
+     "title": {
+      "it": "Roma – Milan",
+      "en": "Roma – Milan"
+     },
+     "teams": [
+      "Roma",
+      "Milan"
+     ],
+     "time": "18:00"
     },
     {
      "date": "2027-01-11",
@@ -19992,6 +20261,18 @@
      }
     },
     {
+     "date": "2026-12-09",
+     "title": {
+      "it": "Rayo Vallecano – Athletic Bilbao",
+      "en": "Rayo Vallecano – Athletic Club"
+     },
+     "teams": [
+      "Rayo Vallecano",
+      "Athletic Bilbao"
+     ],
+     "time": "20:00"
+    },
+    {
      "date": "2026-12-11",
      "title": {
       "it": "Elche – Siviglia",
@@ -25412,6 +25693,114 @@
       "Estoril"
      ],
      "time": "21:45"
+    },
+    {
+     "date": "2026-12-29",
+     "title": {
+      "it": "Benfica – Sporting Lisbona",
+      "en": "Benfica – Sporting CP"
+     },
+     "teams": [
+      "Benfica",
+      "Sporting Lisbona"
+     ],
+     "time": "21:45"
+    },
+    {
+     "date": "2026-12-29",
+     "title": {
+      "it": "Casa Pia – Famalicão",
+      "en": "Casa Pia – Famalicão"
+     },
+     "teams": [
+      "Casa Pia",
+      "Famalicão"
+     ],
+     "time": "19:45"
+    },
+    {
+     "date": "2026-12-30",
+     "title": {
+      "it": "Estoril – Alverca",
+      "en": "Estoril – Alverca"
+     },
+     "teams": [
+      "Estoril",
+      "Alverca"
+     ],
+     "time": "21:15"
+    },
+    {
+     "date": "2026-12-28",
+     "title": {
+      "it": "Porto – Nacional",
+      "en": "Porto – Nacional"
+     },
+     "teams": [
+      "Porto",
+      "Nacional"
+     ],
+     "time": "21:45"
+    },
+    {
+     "date": "2026-12-28",
+     "title": {
+      "it": "Gil Vicente – Arouca",
+      "en": "Gil Vicente – Arouca"
+     },
+     "teams": [
+      "Gil Vicente",
+      "Arouca"
+     ],
+     "time": "19:45"
+    },
+    {
+     "date": "2026-12-28",
+     "title": {
+      "it": "Marítimo – Braga",
+      "en": "Marítimo – Braga"
+     },
+     "teams": [
+      "Marítimo",
+      "Braga"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Moreirense – Académico de Viseu",
+      "en": "Moreirense – Académico de Viseu"
+     },
+     "teams": [
+      "Moreirense",
+      "Académico de Viseu"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2026-12-27",
+     "title": {
+      "it": "Santa Clara – Estrela da Amadora",
+      "en": "Santa Clara – Estrela da Amadora"
+     },
+     "teams": [
+      "Santa Clara",
+      "Estrela da Amadora"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2027-01-03",
+     "title": {
+      "it": "Vitória Guimarães – Rio Ave",
+      "en": "Vitória Guimarães – Rio Ave"
+     },
+     "teams": [
+      "Vitória Guimarães",
+      "Rio Ave"
+     ],
+     "time": "21:30"
     }
    ],
    "sport": {
