@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291555,
- "generated": "2026-11-29T15:55:38Z",
+ "version": 202611291606,
+ "generated": "2026-11-29T16:06:58Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17630,7 +17630,8 @@
      "teams": [
       "Gil Vicente",
       "Estoril"
-     ]
+     ],
+     "time": "19:00"
     },
     {
      "date": "2026-11-29",
@@ -17641,7 +17642,8 @@
      "teams": [
       "Porto",
       "Sporting Lisbona"
-     ]
+     ],
+     "time": "21:30"
     },
     {
      "date": "2026-11-30",
@@ -17652,7 +17654,8 @@
      "teams": [
       "Benfica",
       "Famalicão"
-     ]
+     ],
+     "time": "21:15"
     },
     {
      "date": "2026-11-30",
@@ -17663,7 +17666,8 @@
      "teams": [
       "Casa Pia",
       "Braga"
-     ]
+     ],
+     "time": "21:15"
     },
     {
      "date": "2026-12-04",
@@ -17674,7 +17678,8 @@
      "teams": [
       "Sporting Lisbona",
       "Marítimo"
-     ]
+     ],
+     "time": "21:15"
     },
     {
      "date": "2026-12-05",
@@ -17685,7 +17690,8 @@
      "teams": [
       "Nacional",
       "Benfica"
-     ]
+     ],
+     "time": "16:30"
     },
     {
      "date": "2026-12-05",
@@ -17696,7 +17702,8 @@
      "teams": [
       "Santa Clara",
       "Porto"
-     ]
+     ],
+     "time": "19:00"
     },
     {
      "date": "2026-12-05",
@@ -17707,7 +17714,8 @@
      "teams": [
       "Braga",
       "Arouca"
-     ]
+     ],
+     "time": "21:30"
     },
     {
      "date": "2026-12-06",
@@ -17718,7 +17726,8 @@
      "teams": [
       "Estrela da Amadora",
       "Gil Vicente"
-     ]
+     ],
+     "time": "16:30"
     },
     {
      "date": "2026-12-06",
@@ -17729,7 +17738,8 @@
      "teams": [
       "Rio Ave",
       "Casa Pia"
-     ]
+     ],
+     "time": "16:30"
     },
     {
      "date": "2026-12-06",
@@ -17740,7 +17750,8 @@
      "teams": [
       "Estoril",
       "Vitória Guimarães"
-     ]
+     ],
+     "time": "19:00"
     },
     {
      "date": "2026-12-06",
@@ -17751,7 +17762,8 @@
      "teams": [
       "Famalicão",
       "Académico de Viseu"
-     ]
+     ],
+     "time": "21:30"
     },
     {
      "date": "2026-12-07",
@@ -17762,7 +17774,8 @@
      "teams": [
       "Alverca",
       "Moreirense"
-     ]
+     ],
+     "time": "21:15"
     },
     {
      "date": "2026-12-11",
@@ -17773,7 +17786,8 @@
      "teams": [
       "Académico de Viseu",
       "Arouca"
-     ]
+     ],
+     "time": "21:15"
     },
     {
      "date": "2026-12-12",
@@ -17784,7 +17798,8 @@
      "teams": [
       "Estoril",
       "Santa Clara"
-     ]
+     ],
+     "time": "16:30"
     },
     {
      "date": "2026-12-12",
@@ -17795,7 +17810,8 @@
      "teams": [
       "Marítimo",
       "Rio Ave"
-     ]
+     ],
+     "time": "19:00"
     },
     {
      "date": "2026-12-12",
@@ -17806,7 +17822,8 @@
      "teams": [
       "Gil Vicente",
       "Sporting Lisbona"
-     ]
+     ],
+     "time": "21:30"
     },
     {
      "date": "2026-12-13",
@@ -17817,7 +17834,8 @@
      "teams": [
       "Casa Pia",
       "Nacional"
-     ]
+     ],
+     "time": "16:30"
     },
     {
      "date": "2026-12-13",
@@ -17828,7 +17846,8 @@
      "teams": [
       "Moreirense",
       "Famalicão"
-     ]
+     ],
+     "time": "16:30"
     },
     {
      "date": "2026-12-13",
@@ -17839,7 +17858,8 @@
      "teams": [
       "Vitória Guimarães",
       "Alverca"
-     ]
+     ],
+     "time": "19:00"
     },
     {
      "date": "2026-12-13",
@@ -17850,7 +17870,8 @@
      "teams": [
       "Porto",
       "Estrela da Amadora"
-     ]
+     ],
+     "time": "21:30"
     },
     {
      "date": "2026-12-14",
@@ -17861,7 +17882,116 @@
      "teams": [
       "Benfica",
       "Braga"
-     ]
+     ],
+     "time": "21:15"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Alverca – Gil Vicente",
+      "en": "Alverca – Gil Vicente"
+     },
+     "teams": [
+      "Alverca",
+      "Gil Vicente"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-19",
+     "title": {
+      "it": "Arouca – Casa Pia",
+      "en": "Arouca – Casa Pia"
+     },
+     "teams": [
+      "Arouca",
+      "Casa Pia"
+     ],
+     "time": "21:30"
+    },
+    {
+     "date": "2026-12-22",
+     "title": {
+      "it": "Braga – Académico de Viseu",
+      "en": "Braga – Académico de Viseu"
+     },
+     "teams": [
+      "Braga",
+      "Académico de Viseu"
+     ],
+     "time": "19:45"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Nacional – Moreirense",
+      "en": "Nacional – Moreirense"
+     },
+     "teams": [
+      "Nacional",
+      "Moreirense"
+     ],
+     "time": "16:30"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Estrela da Amadora – Marítimo",
+      "en": "Estrela da Amadora – Marítimo"
+     },
+     "teams": [
+      "Estrela da Amadora",
+      "Marítimo"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-21",
+     "title": {
+      "it": "Famalicão – Porto",
+      "en": "Famalicão – Porto"
+     },
+     "teams": [
+      "Famalicão",
+      "Porto"
+     ],
+     "time": "21:45"
+    },
+    {
+     "date": "2026-12-21",
+     "title": {
+      "it": "Rio Ave – Benfica",
+      "en": "Rio Ave – Benfica"
+     },
+     "teams": [
+      "Rio Ave",
+      "Benfica"
+     ],
+     "time": "19:45"
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Santa Clara – Vitória Guimarães",
+      "en": "Santa Clara – Vitória Guimarães"
+     },
+     "teams": [
+      "Santa Clara",
+      "Vitória Guimarães"
+     ],
+     "time": "21:30"
+    },
+    {
+     "date": "2026-12-22",
+     "title": {
+      "it": "Sporting Lisbona – Estoril",
+      "en": "Sporting CP – Estoril"
+     },
+     "teams": [
+      "Sporting Lisbona",
+      "Estoril"
+     ],
+     "time": "21:45"
     }
    ],
    "sport": {
