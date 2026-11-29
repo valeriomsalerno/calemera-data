@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291859,
- "generated": "2026-11-29T18:59:04Z",
+ "version": 202611291911,
+ "generated": "2026-11-29T19:11:11Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -10178,6 +10178,7 @@
       "Frosinone",
       "Inter"
      ],
+     "time": "18:00",
      "broadcasters": {
       "AT": [
        "DAZN"
@@ -10302,6 +10303,18 @@
        "Paramount+"
       ]
      }
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "Lazio – Atalanta",
+      "en": "Lazio – Atalanta"
+     },
+     "teams": [
+      "Lazio",
+      "Atalanta"
+     ],
+     "time": "15:00"
     },
     {
      "date": "2026-12-06",
@@ -10461,6 +10474,18 @@
        "Peacock"
       ]
      }
+    },
+    {
+     "date": "2026-12-07",
+     "title": {
+      "it": "Venezia – Sassuolo",
+      "en": "Venezia – Sassuolo"
+     },
+     "teams": [
+      "Venezia",
+      "Sassuolo"
+     ],
+     "time": "18:30"
     },
     {
      "date": "2026-12-14",
@@ -12375,7 +12400,7 @@
       "Celje",
       "Olympiacos"
      ],
-     "time": "21:00",
+     "time": "18:45",
      "broadcasters": {
       "DK": [
        "Disney+"
@@ -19965,18 +19990,6 @@
        "ESPN"
       ]
      }
-    },
-    {
-     "date": "2026-12-09",
-     "title": {
-      "it": "Rayo Vallecano – Athletic Bilbao",
-      "en": "Rayo Vallecano – Athletic Club"
-     },
-     "teams": [
-      "Rayo Vallecano",
-      "Athletic Bilbao"
-     ],
-     "time": "20:00"
     },
     {
      "date": "2026-12-11",
