@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291935,
- "generated": "2026-11-29T19:35:23Z",
+ "version": 202611291946,
+ "generated": "2026-11-29T19:46:27Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -10833,7 +10833,7 @@
      }
     },
     {
-     "date": "2027-01-03",
+     "date": "2027-01-02",
      "title": {
       "it": "Monza – Milan",
       "en": "Monza – Milan"
@@ -10935,7 +10935,7 @@
      "time": "15:00"
     },
     {
-     "date": "2027-01-04",
+     "date": "2027-01-03",
      "title": {
       "it": "Parma – Napoli",
       "en": "Parma – Napoli"
