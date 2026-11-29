@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611291849,
- "generated": "2026-11-29T18:49:13Z",
+ "version": 202611291859,
+ "generated": "2026-11-29T18:59:04Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -8622,6 +8622,55 @@
     },
     {
      "date": "2027-08-14",
+     "title": {
+      "it": "Mawlid (nascita del Profeta)",
+      "en": "Mawlid (Prophet's Birthday)"
+     }
+    },
+    {
+     "date": "2028-01-28",
+     "title": {
+      "it": "Inizio del Ramadan",
+      "en": "Start of Ramadan"
+     }
+    },
+    {
+     "date": "2028-02-26",
+     "title": {
+      "it": "Eid al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2028-05-04",
+     "title": {
+      "it": "Giorno di Arafa",
+      "en": "Day of Arafah"
+     }
+    },
+    {
+     "date": "2028-05-05",
+     "title": {
+      "it": "Eid al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2028-05-25",
+     "title": {
+      "it": "Capodanno islamico",
+      "en": "Islamic New Year"
+     }
+    },
+    {
+     "date": "2028-06-03",
+     "title": {
+      "it": "Ashura",
+      "en": "Ashura"
+     }
+    },
+    {
+     "date": "2028-08-03",
      "title": {
       "it": "Mawlid (nascita del Profeta)",
       "en": "Mawlid (Prophet's Birthday)"
