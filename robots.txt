@@ -1,0 +1,6 @@
+# Calèmera: the three pages are for everyone; the calendars file is data for the app, not a page to search.
+User-agent: *
+Disallow: /calendars.json
+Disallow: /calendars.json.sig
+
+Sitemap: https://calemera.vmsalerno.me/sitemap.xml
