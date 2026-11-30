@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202611300401,
- "generated": "2026-11-30T04:01:11Z",
+ "version": 202611300437,
+ "generated": "2026-11-30T04:37:14Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -8719,6 +8719,104 @@
      "title": {
       "it": "Diwali",
       "en": "Diwali (Deepavali)"
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "title": {
+      "it": "Makar Sankranti",
+      "en": "Makar Sankranti"
+     }
+    },
+    {
+     "date": "2027-02-11",
+     "title": {
+      "it": "Vasant Panchami",
+      "en": "Vasant Panchami"
+     }
+    },
+    {
+     "date": "2027-03-06",
+     "title": {
+      "it": "Maha Shivaratri",
+      "en": "Maha Shivaratri"
+     }
+    },
+    {
+     "date": "2027-03-23",
+     "title": {
+      "it": "Holi",
+      "en": "Holi"
+     }
+    },
+    {
+     "date": "2027-04-07",
+     "title": {
+      "it": "Inizio di Chaitra Navratri",
+      "en": "Chaitra Navratri begins"
+     }
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "Ram Navami",
+      "en": "Ram Navami"
+     }
+    },
+    {
+     "date": "2027-08-17",
+     "title": {
+      "it": "Raksha Bandhan",
+      "en": "Raksha Bandhan"
+     }
+    },
+    {
+     "date": "2027-08-25",
+     "title": {
+      "it": "Janmashtami",
+      "en": "Janmashtami"
+     }
+    },
+    {
+     "date": "2027-09-04",
+     "title": {
+      "it": "Ganesh Chaturthi",
+      "en": "Ganesh Chaturthi"
+     }
+    },
+    {
+     "date": "2027-10-09",
+     "title": {
+      "it": "Dussehra",
+      "en": "Dussehra"
+     }
+    },
+    {
+     "date": "2027-10-29",
+     "title": {
+      "it": "Diwali",
+      "en": "Diwali (Deepavali)"
+     }
+    },
+    {
+     "date": "2027-10-30",
+     "title": {
+      "it": "Govardhan Puja",
+      "en": "Govardhan Puja"
+     }
+    },
+    {
+     "date": "2027-10-31",
+     "title": {
+      "it": "Bhai Dooj",
+      "en": "Bhai Duj"
+     }
+    },
+    {
+     "date": "2027-11-04",
+     "title": {
+      "it": "Chhath Puja",
+      "en": "Chhath Puja"
      }
     }
    ]
