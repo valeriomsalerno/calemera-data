@@ -10,7 +10,7 @@
 <body>
 <main>
 <h1>Privacy</h1>
-<p class="sub">Calèmera · ultimo aggiornamento / last updated: 23/11/2026</p>
+<p class="sub">Calèmera · ultimo aggiornamento / last updated: 30/11/2026</p>
 <nav><a href="index.html">Calèmera</a> · <a href="support.html">Assistenza / Support</a> · <a href="#it">Italiano</a> · <a href="#en">English</a></nav>
 
 <section id="it" lang="it">
@@ -44,6 +44,19 @@
 <li><strong>File di Google Drive creati dall'app</strong> (drive.file): per salvare su Drive gli allegati degli eventi Google. L'app vede solo i file che ha creato lei, non il resto del tuo Drive.</li>
 </ul>
 <p>L'app comunica direttamente con Google dall'iPhone. Le chiavi di accesso sono conservate nel Portachiavi dell'iPhone e non vengono sincronizzate. I dati di Google vengono usati solo per le funzioni elencate, su tua richiesta: non vengono inviati allo sviluppatore né a terzi, non vengono venduti né usati per pubblicità o per addestrare modelli di intelligenza artificiale. Puoi scollegare l'account in qualsiasi momento in Impostazioni › Google (l'app revoca anche l'accesso) o da <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h4 id="condivisione-dati-google">Con chi vengono condivisi i dati utente di Google</h4>
+<p>Con nessuno. Calèmera <strong>non condivide, non trasferisce e non divulga</strong> i dati utente di Google a terzi: né allo sviluppatore, né a fornitori di servizi, né a reti pubblicitarie, intermediari di dati o altre aziende. I dati viaggiano solo fra il tuo iPhone e i server di Google, con il tuo account. Fa eccezione soltanto ciò che chiedi tu stesso a Google di fare: per esempio, quando aggiungi un invitato a un evento, è Google Calendar a mandargli l'invito. Lo sviluppatore non ha un server e non riceve nessuna copia dei tuoi dati; se una legge imponesse di consegnarli, non avrebbe nulla da consegnare.</p>
+
+<h4 id="protezione-dati-google">Come vengono protetti i dati</h4>
+<ul>
+<li><strong>In transito:</strong> ogni comunicazione con Google avviene direttamente dall'iPhone, su connessioni cifrate (HTTPS/TLS).</li>
+<li><strong>Chiavi di accesso:</strong> i token OAuth sono conservati nel Portachiavi di iOS, cifrati dal sistema, leggibili solo da Calèmera su quel dispositivo, non sincronizzati con iCloud e non inclusi nei trasferimenti verso altri dispositivi.</li>
+<li><strong>Sul dispositivo:</strong> ciò che l'app conserva dei dati di Google resta nello spazio privato dell'app sull'iPhone, protetto dalla cifratura di iOS e dal codice del dispositivo. Nessun'altra app può leggerlo.</li>
+<li><strong>Accesso minimo:</strong> l'app chiede solo i permessi elencati sopra; su Google Drive vede soltanto i file che ha creato lei.</li>
+<li><strong>Nessun accesso da parte di persone:</strong> nessuno, sviluppatore compreso, può vedere i tuoi dati di Google, perché non lasciano mai il tuo iPhone e il tuo account.</li>
+<li><strong>Conservazione ed eliminazione:</strong> quando scolleghi l'account in Impostazioni › Google, l'app revoca l'accesso presso Google e cancella le chiavi dal Portachiavi. Eliminando l'app si elimina tutto ciò che conservava. I tuoi eventi e file restano nel tuo account Google, dove li gestisci tu.</li>
+</ul>
+
 <p>L'uso e il trasferimento ad altre app delle informazioni ricevute dalle API di Google rispettano le <a href="https://developers.google.com/terms/api-services-user-data-policy">Norme sui dati utente dei servizi API di Google</a>, compresi i requisiti di Uso limitato (Limited Use).</p>
 
 <h3>Abbonamento</h3>
@@ -87,6 +100,19 @@
 <li><strong>Google Drive files created by the app</strong> (drive.file): to save the attachments of Google events in Drive. The app sees only the files it created, not the rest of your Drive.</li>
 </ul>
 <p>The app talks to Google directly from the iPhone. Access tokens are kept in the iPhone's Keychain and are not synced. Google data is used only for the features listed above, at your request: it is not sent to the developer or to third parties, not sold, and not used for advertising or to train artificial-intelligence models. You can unlink the account at any time in Settings › Google (the app also revokes access) or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h4 id="google-data-sharing">Who Google user data is shared with</h4>
+<p>No one. Calèmera <strong>does not share, transfer or disclose</strong> Google user data to any third party: not to the developer, not to service providers, not to advertising networks, data brokers or any other company. The data travels only between your iPhone and Google's servers, under your own account. The only exception is what you yourself ask Google to do: for example, when you add a guest to an event, Google Calendar sends them the invitation. The developer has no server and receives no copy of your data; if a law required handing it over, there would be nothing to hand over.</p>
+
+<h4 id="google-data-protection">How the data is protected</h4>
+<ul>
+<li><strong>In transit:</strong> all communication with Google happens directly from the iPhone, over encrypted connections (HTTPS/TLS).</li>
+<li><strong>Access tokens:</strong> OAuth tokens are stored in the iOS Keychain, encrypted by the system, readable only by Calèmera on that device, not synced to iCloud and not included in transfers to other devices.</li>
+<li><strong>On the device:</strong> whatever the app keeps of Google data stays in the app's private storage on the iPhone, protected by iOS encryption and the device passcode. No other app can read it.</li>
+<li><strong>Minimum access:</strong> the app requests only the permissions listed above; in Google Drive it sees only the files it created.</li>
+<li><strong>No human access:</strong> nobody, the developer included, can see your Google data, because it never leaves your iPhone and your account.</li>
+<li><strong>Retention and deletion:</strong> when you unlink the account in Settings › Google, the app revokes its access at Google and deletes the tokens from the Keychain. Deleting the app deletes everything it kept. Your events and files stay in your Google account, where you manage them.</li>
+</ul>
+
 <p>Calèmera's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h3>Subscription</h3>
