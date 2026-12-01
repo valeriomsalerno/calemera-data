@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612010731,
- "generated": "2026-12-01T07:31:41Z",
+ "version": 202612010842,
+ "generated": "2026-12-01T08:41:35Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -9473,10 +9473,38 @@
      }
     },
     {
+     "date": "2027-06-21",
+     "title": {
+      "it": "Anniversario del generale Güemes",
+      "en": "General Güemes Day"
+     }
+    },
+    {
      "date": "2027-07-09",
      "title": {
       "it": "Festa dell'indipendenza",
       "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-08-16",
+     "title": {
+      "it": "Anniversario del generale San Martín",
+      "en": "General San Martín Day"
+     }
+    },
+    {
+     "date": "2027-10-11",
+     "title": {
+      "it": "Giornata del rispetto della diversità culturale",
+      "en": "Day of Respect for Cultural Diversity"
+     }
+    },
+    {
+     "date": "2027-11-20",
+     "title": {
+      "it": "Giornata della sovranità nazionale",
+      "en": "National Sovereignty Day"
      }
     },
     {
@@ -10168,6 +10196,62 @@
      }
     },
     {
+     "date": "2027-03-10",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Id-ul-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-23",
+     "title": {
+      "it": "Holi",
+      "en": "Holi"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "Ram Navami",
+      "en": "Ram Navami"
+     }
+    },
+    {
+     "date": "2027-04-19",
+     "title": {
+      "it": "Mahavir Jayanti",
+      "en": "Mahavir Jayanti"
+     }
+    },
+    {
+     "date": "2027-05-17",
+     "title": {
+      "it": "Id al-Adha (Bakrid)",
+      "en": "Id-ul-Zuha (Bakrid)"
+     }
+    },
+    {
+     "date": "2027-05-20",
+     "title": {
+      "it": "Buddha Purnima",
+      "en": "Buddha Purnima"
+     }
+    },
+    {
+     "date": "2027-06-16",
+     "title": {
+      "it": "Muharram",
+      "en": "Muharram"
+     }
+    },
+    {
      "date": "2027-08-15",
      "title": {
       "it": "Festa dell'indipendenza",
@@ -10175,10 +10259,45 @@
      }
     },
     {
+     "date": "2027-08-15",
+     "title": {
+      "it": "Nascita del Profeta",
+      "en": "Milad-un-Nabi"
+     }
+    },
+    {
+     "date": "2027-08-25",
+     "title": {
+      "it": "Janmashtami",
+      "en": "Janmashtami"
+     }
+    },
+    {
      "date": "2027-10-02",
      "title": {
       "it": "Compleanno del Mahatma Gandhi",
       "en": "Mahatma Gandhi’s Birthday"
+     }
+    },
+    {
+     "date": "2027-10-09",
+     "title": {
+      "it": "Dussehra",
+      "en": "Dussehra"
+     }
+    },
+    {
+     "date": "2027-10-29",
+     "title": {
+      "it": "Diwali",
+      "en": "Diwali (Deepavali)"
+     }
+    },
+    {
+     "date": "2027-11-14",
+     "title": {
+      "it": "Compleanno di Guru Nanak",
+      "en": "Guru Nanak’s Birthday"
      }
     },
     {
@@ -12504,6 +12623,13 @@
      }
     },
     {
+     "date": "2027-09-17",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
      "date": "2027-09-18",
      "title": {
       "it": "Festa dell'indipendenza",
@@ -12577,6 +12703,13 @@
      }
     },
     {
+     "date": "2026-03-20",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
      "date": "2026-04-02",
      "title": {
       "it": "Giovedì Santo",
@@ -12609,6 +12742,13 @@
      "title": {
       "it": "Festa del lavoro",
       "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-05-27",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
      }
     },
     {
@@ -12696,6 +12836,20 @@
      }
     },
     {
+     "date": "2027-02-06",
+     "title": {
+      "it": "Capodanno cinese",
+      "en": "Chinese New Year"
+     }
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
      "date": "2027-03-25",
      "title": {
       "it": "Giovedì Santo",
@@ -12728,6 +12882,13 @@
      "title": {
       "it": "Festa del lavoro",
       "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-16",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
      }
     },
     {
@@ -14183,6 +14344,341 @@
      "title": {
       "it": "San Silvestro (dal pomeriggio)",
       "en": "New Year’s Eve (from noon)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.AE",
+   "block": "national",
+   "title": {
+    "it": "Emirati Arabi Uniti",
+    "en": "United Arab Emirates"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-03-18",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-19",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-20",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-21",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-22",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-05-26",
+     "title": {
+      "it": "Giorno di Arafa",
+      "en": "Day of Arafah"
+     }
+    },
+    {
+     "date": "2026-05-27",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-28",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-29",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-06-16",
+     "title": {
+      "it": "Capodanno islamico",
+      "en": "Islamic New Year"
+     }
+    },
+    {
+     "date": "2026-08-25",
+     "title": {
+      "it": "Nascita del Profeta",
+      "en": "Mawlid (Prophet's Birthday)"
+     }
+    },
+    {
+     "date": "2026-12-02",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-08",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-05-15",
+     "title": {
+      "it": "Giorno di Arafa",
+      "en": "Day of Arafah"
+     }
+    },
+    {
+     "date": "2027-05-16",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-17",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-18",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-06-06",
+     "title": {
+      "it": "Capodanno islamico",
+      "en": "Islamic New Year"
+     }
+    },
+    {
+     "date": "2027-08-14",
+     "title": {
+      "it": "Nascita del Profeta",
+      "en": "Mawlid (Prophet's Birthday)"
+     }
+    },
+    {
+     "date": "2027-12-02",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2027-12-03",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.SA",
+   "block": "national",
+   "title": {
+    "it": "Arabia Saudita",
+    "en": "Saudi Arabia"
+   },
+   "events": [
+    {
+     "date": "2026-02-22",
+     "title": {
+      "it": "Giorno della fondazione",
+      "en": "Founding Day"
+     }
+    },
+    {
+     "date": "2026-03-20",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-21",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-22",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-05-26",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-27",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-28",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-29",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-09-23",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2027-02-22",
+     "title": {
+      "it": "Giorno della fondazione",
+      "en": "Founding Day"
+     }
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-05-15",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-16",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-17",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-18",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-09-23",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
      }
     }
    ]
