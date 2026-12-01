@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calèmera · Privacy</title>
-<meta name="description" content="Informativa sulla privacy di Calèmera. Calèmera privacy policy.">
+<meta name="description" content="Informativa sulla privacy di Calèmera. Calèmera privacy policy. Política de privacidad. Política de privacidade. Politique de confidentialité. プライバシーポリシー.">
 <link rel="canonical" href="https://calemera.vmsalerno.me/privacy.html">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -12,7 +12,7 @@
 <main>
 <h1>Privacy</h1>
 <p class="sub">Calèmera · ultimo aggiornamento / last updated: 30/11/2026</p>
-<nav><a href="index.html">Calèmera</a> · <a href="support.html">Assistenza / Support</a> · <a href="#it">Italiano</a> · <a href="#en">English</a></nav>
+<nav><a href="index.html">Calèmera</a> · <a href="support.html">Assistenza / Support</a> · <a href="#it">Italiano</a> · <a href="#en">English</a> · <a href="#es">Español</a> · <a href="#pt">Português</a> · <a href="#fr">Français</a> · <a href="#ja">日本語</a></nav>
 
 <section id="it" lang="it">
 <h2>Informativa sulla privacy</h2>
@@ -126,6 +126,234 @@
 
 <h3>Changes and contact</h3>
 <p>If this policy changes, the updated version is published on this page with a new date. Questions: <a href="mailto:calemera@pm.me">calemera@pm.me</a>.</p>
+</section>
+
+<section id="es" lang="es">
+<h2>Política de privacidad</h2>
+<p><strong>En resumen:</strong> Calèmera no tiene un servidor propio, no tiene cuentas, anuncios ni estadísticas de uso, y el desarrollador no recibe ni ve tus datos. La app trabaja con los datos que ya tienes en el iPhone y, solo si tú lo decides, en tu iCloud y en tu cuenta de Google.</p>
+
+<h3>Calendarios y Recordatorios</h3>
+<p>Con tu permiso, la app lee y modifica los eventos del Calendario y los Recordatorios del iPhone, para mostrarlos y para que puedas crearlos, editarlos y eliminarlos. Se quedan donde los guarda iOS (en el iPhone y en las cuentas que configuraste, como iCloud o Google).</p>
+
+<h3>Ubicación y clima</h3>
+<p>Con tu permiso, la app usa la ubicación aproximada del iPhone mientras está abierta, para mostrar el clima de cada día. Las coordenadas se envían solo a Clima de Apple (WeatherKit) para obtener el pronóstico; la ubicación se queda en el iPhone y no se envía a nadie más. El clima en el lugar de un evento también usa WeatherKit. Las sugerencias de lugares mientras escribes vienen de Mapas de Apple.</p>
+
+<h3>Contactos</h3>
+<p>Con tu permiso, la app lee tus Contactos solo para sugerir nombres y direcciones de correo cuando agregas invitados a un evento. Los contactos nunca salen del iPhone.</p>
+
+<h3>Alarmas y notificaciones</h3>
+<p>Las alarmas y notificaciones se programan en el iPhone y no pasan por ningún servidor.</p>
+
+<h3>Archivos adjuntos e iCloud</h3>
+<p>Los archivos adjuntos de eventos y recordatorios se guardan en tu base de datos privada de iCloud (CloudKit), a la que solo tú tienes acceso con tu cuenta de Apple. El desarrollador no puede leerlos.</p>
+
+<h3>Calendarios temáticos</h3>
+<p>La app descarga la lista de calendarios temáticos (días festivos, fiestas, deportes) desde este sitio, alojado en GitHub. La descarga no contiene datos personales; como cualquier sitio web, GitHub recibe la dirección IP de la solicitud.</p>
+
+<h3>Cuenta de Google (opcional)</h3>
+<p>Si vinculas una cuenta de Google en Configuración › Google, la app pide estos permisos:</p>
+<ul>
+<li><strong>Dirección de correo</strong> (openid, userinfo.email): para mostrarte qué cuenta está vinculada;</li>
+<li><strong>Eventos de Google Calendar</strong> (calendar.events): para agregar Google Meet, administrar invitados, responder invitaciones, elegir los colores de Google y crear eventos especiales (Fuera de la oficina, Tiempo de concentración, Ubicación de trabajo) en los eventos de tus calendarios de Google;</li>
+<li><strong>Lista de calendarios</strong> (calendar.calendarlist.readonly, solo lectura): para saber en qué calendario de Google está un evento;</li>
+<li><strong>Uso compartido de calendarios</strong> (calendar.acls): para mostrarte con quién está compartido uno de tus calendarios de Google y, cuando lo pidas, compartirlo con una persona (para ver o para editar) o dejar de compartirlo;</li>
+<li><strong>Archivos de Google Drive creados por la app</strong> (drive.file): para guardar en Drive los archivos adjuntos de los eventos de Google. La app solo ve los archivos que ella creó, no el resto de tu Drive.</li>
+</ul>
+<p>La app se comunica directamente con Google desde el iPhone. Las claves de acceso se guardan en el Llavero del iPhone y no se sincronizan. Los datos de Google se usan solo para las funciones mencionadas, cuando tú lo pides: no se envían al desarrollador ni a terceros, no se venden ni se usan para publicidad ni para entrenar modelos de inteligencia artificial. Puedes desvincular la cuenta en cualquier momento en Configuración › Google (la app también revoca el acceso) o en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h4 id="google-data-sharing-es">Con quién se comparten los datos de usuario de Google</h4>
+<p>Con nadie. Calèmera <strong>no comparte, no transfiere y no divulga</strong> los datos de usuario de Google a terceros: ni al desarrollador, ni a proveedores de servicios, ni a redes publicitarias, intermediarios de datos u otras empresas. Los datos viajan solo entre tu iPhone y los servidores de Google, con tu propia cuenta. La única excepción es lo que tú mismo le pides a Google: por ejemplo, cuando agregas un invitado a un evento, es Google Calendar quien le envía la invitación. El desarrollador no tiene un servidor y no recibe ninguna copia de tus datos; si una ley obligara a entregarlos, no habría nada que entregar.</p>
+
+<h4 id="google-data-protection-es">Cómo se protegen los datos</h4>
+<ul>
+<li><strong>En tránsito:</strong> toda comunicación con Google se hace directamente desde el iPhone, mediante conexiones cifradas (HTTPS/TLS).</li>
+<li><strong>Claves de acceso:</strong> los tokens OAuth se guardan en el Llavero de iOS, cifrados por el sistema, legibles solo por Calèmera en ese dispositivo, no se sincronizan con iCloud y no se incluyen en las transferencias a otros dispositivos.</li>
+<li><strong>En el dispositivo:</strong> lo que la app conserva de los datos de Google se queda en el espacio privado de la app en el iPhone, protegido por el cifrado de iOS y el código del dispositivo. Ninguna otra app puede leerlo.</li>
+<li><strong>Acceso mínimo:</strong> la app solo pide los permisos mencionados arriba; en Google Drive solo ve los archivos que ella creó.</li>
+<li><strong>Ningún acceso por parte de personas:</strong> nadie, ni siquiera el desarrollador, puede ver tus datos de Google, porque nunca salen de tu iPhone y de tu cuenta.</li>
+<li><strong>Conservación y eliminación:</strong> cuando desvinculas la cuenta en Configuración › Google, la app revoca su acceso en Google y borra las claves del Llavero. Al eliminar la app se elimina todo lo que guardaba. Tus eventos y archivos se quedan en tu cuenta de Google, donde tú los administras.</li>
+</ul>
+
+<p>El uso y la transferencia a otras apps de la información recibida de las API de Google cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos del usuario de los servicios de las API de Google</a>, incluidos los requisitos de Uso limitado (Limited Use).</p>
+
+<h3>Suscripción</h3>
+<p>Las compras se gestionan por completo a través de Apple en el App Store; el desarrollador no recibe tus datos de pago.</p>
+
+<h3>Menores</h3>
+<p>La app no recopila datos de nadie, incluidos los menores.</p>
+
+<h3>Cambios y contacto</h3>
+<p>Si esta política cambia, la versión actualizada se publica en esta página con una nueva fecha. Preguntas: <a href="mailto:calemera@pm.me">calemera@pm.me</a>. Respondo en inglés y en italiano. Si hubiera diferencias entre las traducciones, prevalece el texto en italiano.</p>
+</section>
+
+<section id="pt" lang="pt-BR">
+<h2>Política de privacidade</h2>
+<p><strong>Em resumo:</strong> o Calèmera não tem servidor próprio, não tem contas, anúncios nem estatísticas de uso, e o desenvolvedor não recebe nem vê os seus dados. O app trabalha com os dados que você já tem no iPhone e, só se você quiser, no seu iCloud e na sua conta Google.</p>
+
+<h3>Calendários e Lembretes</h3>
+<p>Com a sua permissão, o app lê e altera os eventos do Calendário e os Lembretes do iPhone, para mostrá-los e para que você possa criá-los, editá-los e apagá-los. Eles ficam onde o iOS os guarda (no iPhone e nas contas que você configurou, como iCloud ou Google).</p>
+
+<h3>Localização e previsão do tempo</h3>
+<p>Com a sua permissão, o app usa a localização aproximada do iPhone enquanto está aberto, para mostrar a previsão do tempo de cada dia. As coordenadas são enviadas apenas ao Tempo da Apple (WeatherKit) para obter a previsão; a localização fica no iPhone e não é enviada a mais ninguém. A previsão do tempo no local de um evento também usa o WeatherKit. As sugestões de lugares enquanto você digita vêm do Mapas da Apple.</p>
+
+<h3>Contatos</h3>
+<p>Com a sua permissão, o app lê os seus Contatos apenas para sugerir nomes e endereços de e-mail quando você adiciona convidados a um evento. Os contatos nunca saem do iPhone.</p>
+
+<h3>Alarmes e notificações</h3>
+<p>Alarmes e notificações são programados no iPhone e não passam por nenhum servidor.</p>
+
+<h3>Anexos e iCloud</h3>
+<p>Os anexos de eventos e lembretes são salvos no seu banco de dados privado do iCloud (CloudKit), acessível somente a você pela sua Conta Apple. O desenvolvedor não pode lê-los.</p>
+
+<h3>Calendários temáticos</h3>
+<p>O app baixa a lista de calendários temáticos (feriados, datas religiosas, esportes) deste site, hospedado no GitHub. O download não contém dados pessoais; como qualquer site, o GitHub recebe o endereço IP da solicitação.</p>
+
+<h3>Conta Google (opcional)</h3>
+<p>Se você vincular uma conta Google em Ajustes › Google, o app pede estas permissões:</p>
+<ul>
+<li><strong>Endereço de e-mail</strong> (openid, userinfo.email): para mostrar qual conta está vinculada;</li>
+<li><strong>Eventos do Google Agenda</strong> (calendar.events): para adicionar o Google Meet, gerenciar convidados, responder a convites, escolher as cores do Google e criar eventos especiais (Fora do escritório, Tempo de foco, Local de trabalho) nos eventos das suas agendas do Google;</li>
+<li><strong>Lista de agendas</strong> (calendar.calendarlist.readonly, somente leitura): para saber em qual agenda do Google está um evento;</li>
+<li><strong>Compartilhamento de agendas</strong> (calendar.acls): para mostrar com quem uma das suas agendas do Google está compartilhada e, quando você pedir, compartilhá-la com uma pessoa (para ver ou para editar) ou parar de compartilhá-la;</li>
+<li><strong>Arquivos do Google Drive criados pelo app</strong> (drive.file): para salvar no Drive os anexos dos eventos do Google. O app vê apenas os arquivos que ele mesmo criou, não o resto do seu Drive.</li>
+</ul>
+<p>O app se comunica diretamente com o Google a partir do iPhone. As chaves de acesso ficam guardadas nas Chaves do iPhone e não são sincronizadas. Os dados do Google são usados somente para as funções listadas, quando você pede: não são enviados ao desenvolvedor nem a terceiros, não são vendidos nem usados para publicidade ou para treinar modelos de inteligência artificial. Você pode desvincular a conta a qualquer momento em Ajustes › Google (o app também revoga o acesso) ou em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h4 id="google-data-sharing-pt">Com quem os dados de usuário do Google são compartilhados</h4>
+<p>Com ninguém. O Calèmera <strong>não compartilha, não transfere e não divulga</strong> os dados de usuário do Google a terceiros: nem ao desenvolvedor, nem a prestadores de serviços, nem a redes de publicidade, corretores de dados ou outras empresas. Os dados circulam apenas entre o seu iPhone e os servidores do Google, com a sua própria conta. A única exceção é o que você mesmo pede ao Google: por exemplo, quando você adiciona um convidado a um evento, é o Google Agenda que envia o convite. O desenvolvedor não tem servidor e não recebe nenhuma cópia dos seus dados; se uma lei exigisse entregá-los, não haveria nada a entregar.</p>
+
+<h4 id="google-data-protection-pt">Como os dados são protegidos</h4>
+<ul>
+<li><strong>Em trânsito:</strong> toda comunicação com o Google acontece diretamente a partir do iPhone, por conexões criptografadas (HTTPS/TLS).</li>
+<li><strong>Chaves de acesso:</strong> os tokens OAuth ficam guardados nas Chaves do iOS, criptografados pelo sistema, legíveis apenas pelo Calèmera naquele aparelho, não sincronizados com o iCloud e não incluídos nas transferências para outros aparelhos.</li>
+<li><strong>No aparelho:</strong> o que o app guarda dos dados do Google fica no espaço privado do app no iPhone, protegido pela criptografia do iOS e pelo código do aparelho. Nenhum outro app pode lê-lo.</li>
+<li><strong>Acesso mínimo:</strong> o app pede apenas as permissões listadas acima; no Google Drive ele vê apenas os arquivos que criou.</li>
+<li><strong>Nenhum acesso por pessoas:</strong> ninguém, nem mesmo o desenvolvedor, pode ver os seus dados do Google, porque eles nunca saem do seu iPhone e da sua conta.</li>
+<li><strong>Retenção e exclusão:</strong> quando você desvincula a conta em Ajustes › Google, o app revoga o acesso junto ao Google e apaga as chaves das Chaves do iPhone. Apagar o app apaga tudo o que ele guardava. Seus eventos e arquivos ficam na sua conta Google, onde você os gerencia.</li>
+</ul>
+
+<p>O uso e a transferência para outros apps das informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de Uso limitado (Limited Use).</p>
+
+<h3>Assinatura</h3>
+<p>As compras são feitas inteiramente pela Apple na App Store; o desenvolvedor não recebe os seus dados de pagamento.</p>
+
+<h3>Crianças</h3>
+<p>O app não coleta dados de ninguém, inclusive de crianças.</p>
+
+<h3>Alterações e contato</h3>
+<p>Se esta política mudar, a versão atualizada será publicada nesta página com uma nova data. Dúvidas: <a href="mailto:calemera@pm.me">calemera@pm.me</a>. Respondo em inglês e em italiano. Se houver diferenças entre as traduções, prevalece o texto em italiano.</p>
+</section>
+
+<section id="fr" lang="fr-CA">
+<h2>Politique de confidentialité</h2>
+<p><strong>En bref :</strong> Calèmera n'a pas de serveur à lui, ni comptes, ni publicité, ni statistiques d'utilisation, et le développeur ne reçoit ni ne voit vos données. L'app travaille sur les données qui se trouvent déjà sur votre iPhone et, seulement si vous le choisissez, dans votre iCloud et votre compte Google.</p>
+
+<h3>Calendriers et Rappels</h3>
+<p>Avec votre permission, l'app lit et modifie les événements du Calendrier et les Rappels de l'iPhone, pour les afficher et vous permettre de les créer, de les modifier et de les supprimer. Ils restent là où iOS les garde (sur l'iPhone et dans les comptes que vous avez configurés, comme iCloud ou Google).</p>
+
+<h3>Localisation et météo</h3>
+<p>Avec votre permission, l'app utilise la position approximative de l'iPhone lorsqu'elle est ouverte, pour afficher la météo de chaque jour. Les coordonnées sont envoyées uniquement à Météo d'Apple (WeatherKit) pour obtenir les prévisions; la position reste sur l'iPhone et n'est envoyée à personne d'autre. La météo à l'endroit d'un événement utilise aussi WeatherKit. Les suggestions de lieux pendant que vous tapez viennent de Plans d'Apple.</p>
+
+<h3>Contacts</h3>
+<p>Avec votre permission, l'app lit vos Contacts uniquement pour suggérer des noms et des adresses courriel lorsque vous ajoutez des invités à un événement. Les contacts ne quittent jamais l'iPhone.</p>
+
+<h3>Alarmes et notifications</h3>
+<p>Les alarmes et les notifications sont programmées sur l'iPhone et ne passent par aucun serveur.</p>
+
+<h3>Pièces jointes et iCloud</h3>
+<p>Les pièces jointes des événements et des rappels sont enregistrées dans votre base de données privée iCloud (CloudKit), accessible uniquement à vous avec votre compte Apple. Le développeur ne peut pas les lire.</p>
+
+<h3>Calendriers thématiques</h3>
+<p>L'app télécharge la liste des calendriers thématiques (jours fériés, fêtes, sports) à partir de ce site, hébergé par GitHub. Le téléchargement ne contient aucune donnée personnelle; comme tout site Web, GitHub reçoit l'adresse IP de la requête.</p>
+
+<h3>Compte Google (facultatif)</h3>
+<p>Si vous liez un compte Google dans Réglages › Google, l'app demande ces autorisations :</p>
+<ul>
+<li><strong>Adresse courriel</strong> (openid, userinfo.email) : pour vous montrer quel compte est lié;</li>
+<li><strong>Événements de Google Agenda</strong> (calendar.events) : pour ajouter Google Meet, gérer les invités, répondre aux invitations, choisir les couleurs de Google et créer des événements spéciaux (Absent du bureau, Moments de concentration, Lieu de travail) parmi les événements de vos agendas Google;</li>
+<li><strong>Liste des agendas</strong> (calendar.calendarlist.readonly, lecture seule) : pour trouver dans quel agenda Google se trouve un événement;</li>
+<li><strong>Partage des agendas</strong> (calendar.acls) : pour vous montrer avec qui l'un de vos agendas Google est partagé et, quand vous le demandez, le partager avec une personne (en lecture ou en modification) ou cesser de le partager;</li>
+<li><strong>Fichiers Google Drive créés par l'app</strong> (drive.file) : pour enregistrer dans Drive les pièces jointes des événements Google. L'app ne voit que les fichiers qu'elle a créés, pas le reste de votre Drive.</li>
+</ul>
+<p>L'app communique directement avec Google à partir de l'iPhone. Les clés d'accès sont conservées dans le trousseau de l'iPhone et ne sont pas synchronisées. Les données de Google servent uniquement aux fonctions énumérées, à votre demande : elles ne sont pas envoyées au développeur ni à des tiers, ne sont pas vendues et ne servent ni à la publicité ni à entraîner des modèles d'intelligence artificielle. Vous pouvez délier le compte en tout temps dans Réglages › Google (l'app révoque aussi l'accès) ou à <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h4 id="google-data-sharing-fr">Avec qui les données utilisateur de Google sont partagées</h4>
+<p>Avec personne. Calèmera <strong>ne partage pas, ne transfère pas et ne divulgue pas</strong> les données utilisateur de Google à des tiers : ni au développeur, ni à des fournisseurs de services, ni à des réseaux publicitaires, courtiers en données ou autres entreprises. Les données circulent uniquement entre votre iPhone et les serveurs de Google, avec votre propre compte. Seule exception : ce que vous demandez vous-même à Google. Par exemple, lorsque vous ajoutez un invité à un événement, c'est Google Agenda qui lui envoie l'invitation. Le développeur n'a pas de serveur et ne reçoit aucune copie de vos données; si une loi exigeait de les remettre, il n'aurait rien à remettre.</p>
+
+<h4 id="google-data-protection-fr">Comment les données sont protégées</h4>
+<ul>
+<li><strong>En transit :</strong> toutes les communications avec Google se font directement à partir de l'iPhone, par des connexions chiffrées (HTTPS/TLS).</li>
+<li><strong>Clés d'accès :</strong> les jetons OAuth sont conservés dans le trousseau d'iOS, chiffrés par le système, lisibles uniquement par Calèmera sur cet appareil, non synchronisés avec iCloud et non inclus dans les transferts vers d'autres appareils.</li>
+<li><strong>Sur l'appareil :</strong> ce que l'app conserve des données de Google reste dans l'espace privé de l'app sur l'iPhone, protégé par le chiffrement d'iOS et le code de l'appareil. Aucune autre app ne peut le lire.</li>
+<li><strong>Accès minimal :</strong> l'app ne demande que les autorisations énumérées ci-dessus; dans Google Drive, elle ne voit que les fichiers qu'elle a créés.</li>
+<li><strong>Aucun accès humain :</strong> personne, pas même le développeur, ne peut voir vos données Google, car elles ne quittent jamais votre iPhone et votre compte.</li>
+<li><strong>Conservation et suppression :</strong> lorsque vous déliez le compte dans Réglages › Google, l'app révoque son accès auprès de Google et efface les clés du trousseau. Supprimer l'app supprime tout ce qu'elle conservait. Vos événements et vos fichiers restent dans votre compte Google, où vous les gérez.</li>
+</ul>
+
+<p>L'utilisation et le transfert vers d'autres apps des informations reçues des API de Google respectent les <a href="https://developers.google.com/terms/api-services-user-data-policy">Règles relatives aux données utilisateur dans les services d'API Google</a>, y compris les exigences d'utilisation limitée (Limited Use).</p>
+
+<h3>Abonnement</h3>
+<p>Les achats éventuels sont entièrement gérés par Apple dans l'App Store; le développeur ne reçoit pas vos données de paiement.</p>
+
+<h3>Enfants</h3>
+<p>L'app ne recueille de données sur personne, y compris les enfants.</p>
+
+<h3>Modifications et contact</h3>
+<p>Si cette politique change, la version mise à jour est publiée sur cette page avec une nouvelle date. Questions : <a href="mailto:calemera@pm.me">calemera@pm.me</a>. Je réponds en anglais et en italien. En cas de différence entre les traductions, le texte italien prévaut.</p>
+</section>
+
+<section id="ja" lang="ja">
+<h2>プライバシーポリシー</h2>
+<p><strong>概要：</strong>Calèmeraは独自のサーバーを持たず、アカウント、広告、利用状況の解析もありません。デベロッパがあなたのデータを受け取ったり、見たりすることはありません。アプリはiPhoneにすでにあるデータを使い、あなたが選んだ場合に限り、あなたのiCloudとGoogleアカウントのデータも使います。</p>
+
+<h3>カレンダーとリマインダー</h3>
+<p>あなたの許可を得て、アプリはiPhoneのカレンダーのイベントとリマインダーを読み取り、変更します。表示するため、そしてあなたが作成・編集・削除できるようにするためです。データはiOSが保存している場所（iPhoneと、iCloudやGoogleなど設定済みのアカウント）にとどまります。</p>
+
+<h3>位置情報と天気</h3>
+<p>あなたの許可を得て、アプリは起動中にiPhoneのおおよその位置情報を使い、各日の天気を表示します。座標は予報を取得するためにAppleの天気（WeatherKit）にのみ送信され、位置情報はiPhoneにとどまり、ほかの誰にも送信されません。イベントの場所の天気もWeatherKitを使います。入力中の場所の候補はAppleのマップから提供されます。</p>
+
+<h3>連絡先</h3>
+<p>あなたの許可を得て、アプリはイベントに参加者を追加するときに名前とメールアドレスの候補を表示するためだけに連絡先を読み取ります。連絡先がiPhoneの外に出ることはありません。</p>
+
+<h3>アラームと通知</h3>
+<p>アラームと通知はiPhone上で設定され、どのサーバーも経由しません。</p>
+
+<h3>添付ファイルとiCloud</h3>
+<p>イベントとリマインダーの添付ファイルは、あなたのiCloudのプライベートデータベース（CloudKit）に保存され、あなたのAppleアカウントでのみアクセスできます。デベロッパが読むことはできません。</p>
+
+<h3>テーマ別カレンダー</h3>
+<p>アプリは、テーマ別カレンダー（祝日、宗教行事、スポーツ）の一覧を、GitHubがホストするこのサイトからダウンロードします。ダウンロードに個人データは含まれません。ほかのWebサイトと同様に、GitHubはリクエストのIPアドレスを受け取ります。</p>
+
+<h3>Googleアカウント（任意）</h3>
+<p>設定 › GoogleでGoogleアカウントを連携すると、アプリは次の権限を求めます。</p>
+<ul>
+<li><strong>メールアドレス</strong>（openid、userinfo.email）：どのアカウントが連携されているかを表示するため。</li>
+<li><strong>Googleカレンダーのイベント</strong>（calendar.events）：Googleカレンダーのイベントに、Google Meetの追加、参加者の管理、招待への返信、Googleの色の選択、特別なイベント（不在、サイレント モード、勤務場所）の作成を行うため。</li>
+<li><strong>カレンダーリスト</strong>（calendar.calendarlist.readonly、読み取り専用）：イベントがどのGoogleカレンダーにあるかを調べるため。</li>
+<li><strong>カレンダーの共有</strong>（calendar.acls）：あなたのGoogleカレンダーが誰と共有されているかを表示し、あなたが求めたときに、特定の人と共有（閲覧または編集）したり、共有をやめたりするため。</li>
+<li><strong>アプリが作成したGoogleドライブのファイル</strong>（drive.file）：Googleのイベントの添付ファイルをドライブに保存するため。アプリが見られるのは自分で作成したファイルだけで、ドライブのほかの内容は見られません。</li>
+</ul>
+<p>アプリはiPhoneから直接Googleと通信します。アクセスキーはiPhoneのキーチェーンに保存され、同期されません。Googleのデータは、あなたの求めに応じて、上記の機能のためだけに使われます。デベロッパや第三者に送信されることはなく、販売されることも、広告や人工知能モデルの学習に使われることもありません。アカウントの連携は、設定 › Google（アプリはアクセス権も取り消します）または <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> でいつでも解除できます。</p>
+<h4 id="google-data-sharing-ja">Googleのユーザーデータの共有先</h4>
+<p>共有先はありません。Calèmeraは、Googleのユーザーデータを第三者と<strong>共有、転送、開示しません</strong>。デベロッパにも、サービス提供者にも、広告ネットワークやデータブローカー、その他の企業にも渡しません。データはあなた自身のアカウントのもとで、あなたのiPhoneとGoogleのサーバーの間だけをやり取りします。唯一の例外は、あなた自身がGoogleに求めることです。たとえば、イベントに参加者を追加すると、Googleカレンダーがその人に招待を送ります。デベロッパはサーバーを持たず、あなたのデータのコピーを受け取ることもありません。法律で提出を求められても、提出できるものはありません。</p>
+
+<h4 id="google-data-protection-ja">データの保護方法</h4>
+<ul>
+<li><strong>通信中：</strong>Googleとの通信はすべてiPhoneから直接、暗号化された接続（HTTPS/TLS）で行われます。</li>
+<li><strong>アクセスキー：</strong>OAuthトークンはiOSのキーチェーンにシステムによって暗号化されて保存され、そのデバイス上のCalèmeraだけが読み取れます。iCloudとは同期されず、ほかのデバイスへの転送にも含まれません。</li>
+<li><strong>デバイス上：</strong>アプリが保持するGoogleのデータは、iPhone上のアプリ専用の領域にとどまり、iOSの暗号化とデバイスのパスコードで保護されます。ほかのアプリが読むことはできません。</li>
+<li><strong>最小限のアクセス：</strong>アプリが求めるのは上記の権限だけです。Googleドライブでは、自分で作成したファイルしか見られません。</li>
+<li><strong>人によるアクセスなし：</strong>あなたのGoogleのデータは、あなたのiPhoneとアカウントの外に出ないため、デベロッパを含め誰も見ることができません。</li>
+<li><strong>保持と削除：</strong>設定 › Googleでアカウントの連携を解除すると、アプリはGoogle側でアクセス権を取り消し、キーチェーンからキーを削除します。アプリを削除すると、アプリが保持していたものはすべて削除されます。あなたのイベントとファイルは、あなたが管理するGoogleアカウントに残ります。</li>
+</ul>
+
+<p>Google APIから受け取った情報の使用およびほかのアプリへの転送は、限定使用（Limited Use）の要件を含め、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>に従います。</p>
+
+<h3>サブスクリプション</h3>
+<p>購入はすべてApp Storeを通じてAppleが処理します。デベロッパがあなたの支払い情報を受け取ることはありません。</p>
+
+<h3>子ども</h3>
+<p>アプリは、子どもを含め、誰のデータも収集しません。</p>
+
+<h3>変更とお問い合わせ</h3>
+<p>このポリシーが変更された場合は、新しい日付とともにこのページで更新版を公開します。お問い合わせ：<a href="mailto:calemera@pm.me">calemera@pm.me</a>。英語とイタリア語で対応します。翻訳の間に違いがある場合は、イタリア語の文章が優先されます。</p>
 </section>
 
 <footer>© 2026 Calèmera</footer>
