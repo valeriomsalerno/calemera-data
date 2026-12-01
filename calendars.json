@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612011524,
- "generated": "2026-12-01T15:24:12Z",
+ "version": 202612011817,
+ "generated": "2026-12-01T18:17:09Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -66010,7 +66010,7 @@
       "Cincinnati Bengals",
       "Kansas City Chiefs"
      ],
-     "time": "22:25",
+     "time": "19:00",
      "broadcasters": {
       "US": [
        "Fox (regional)"
@@ -71323,7 +71323,8 @@
      "time": "01:00",
      "broadcasters": {
       "US": [
-       "DAZN MIN (Minnesota)"
+       "DAZN MIN (Minnesota)",
+       "ClipperVision (LA)"
       ]
      }
     },
@@ -71415,7 +71416,12 @@
       "New Orleans Pelicans",
       "Golden State Warriors"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "GCSEN (New Orleans)"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
@@ -71472,7 +71478,8 @@
      "time": "01:30",
      "broadcasters": {
       "US": [
-       "DAZN (YES) (Brooklyn)"
+       "DAZN (YES) (Brooklyn)",
+       "GCSEN (New Orleans)"
       ]
      }
     },
@@ -71581,7 +71588,12 @@
       "LA Clippers",
       "Houston Rockets"
      ],
-     "time": "04:30"
+     "time": "04:30",
+     "broadcasters": {
+      "US": [
+       "ClipperVision (LA)"
+      ]
+     }
     },
     {
      "date": "2027-01-01",
