@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612010620,
- "generated": "2026-12-01T06:20:33Z",
+ "version": 202612010632,
+ "generated": "2026-12-01T06:32:59Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -10420,6 +10420,1001 @@
      "title": {
       "it": "Natale",
       "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.NO",
+   "block": "national",
+   "title": {
+    "it": "Norvegia",
+    "en": "Norway"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-04-02",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-05",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2026-04-06",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-05-14",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2026-05-17",
+     "title": {
+      "it": "Festa della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2026-05-24",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Whit Sunday"
+     }
+    },
+    {
+     "date": "2026-05-25",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Boxing Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-28",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2027-03-29",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-06",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2027-05-16",
+     "title": {
+      "it": "Pentecoste",
+      "en": "Whit Sunday"
+     }
+    },
+    {
+     "date": "2027-05-17",
+     "title": {
+      "it": "Festa della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2027-05-17",
+     "title": {
+      "it": "Lunedì di Pentecoste",
+      "en": "Whit Monday"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-12-26",
+     "title": {
+      "it": "Santo Stefano",
+      "en": "Boxing Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.ZA",
+   "block": "national",
+   "title": {
+    "it": "Sudafrica",
+    "en": "South Africa"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-03-21",
+     "title": {
+      "it": "Giornata dei diritti umani",
+      "en": "Human Rights Day"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-06",
+     "title": {
+      "it": "Giornata della famiglia",
+      "en": "Family Day"
+     }
+    },
+    {
+     "date": "2026-04-27",
+     "title": {
+      "it": "Giornata della libertà",
+      "en": "Freedom Day"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Workers’ Day"
+     }
+    },
+    {
+     "date": "2026-06-16",
+     "title": {
+      "it": "Giornata della gioventù",
+      "en": "Youth Day"
+     }
+    },
+    {
+     "date": "2026-08-09",
+     "title": {
+      "it": "Giornata nazionale delle donne",
+      "en": "National Women’s Day"
+     }
+    },
+    {
+     "date": "2026-08-10",
+     "title": {
+      "it": "Giornata nazionale delle donne (giorno sostitutivo)",
+      "en": "National Women’s Day (observed)"
+     }
+    },
+    {
+     "date": "2026-09-24",
+     "title": {
+      "it": "Giornata del patrimonio",
+      "en": "Heritage Day"
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "title": {
+      "it": "Giornata della riconciliazione",
+      "en": "Day of Reconciliation"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Giornata della buona volontà",
+      "en": "Day of Goodwill"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-21",
+     "title": {
+      "it": "Giornata dei diritti umani",
+      "en": "Human Rights Day"
+     }
+    },
+    {
+     "date": "2027-03-22",
+     "title": {
+      "it": "Giornata dei diritti umani (giorno sostitutivo)",
+      "en": "Human Rights Day (observed)"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-29",
+     "title": {
+      "it": "Giornata della famiglia",
+      "en": "Family Day"
+     }
+    },
+    {
+     "date": "2027-04-27",
+     "title": {
+      "it": "Giornata della libertà",
+      "en": "Freedom Day"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Workers’ Day"
+     }
+    },
+    {
+     "date": "2027-06-16",
+     "title": {
+      "it": "Giornata della gioventù",
+      "en": "Youth Day"
+     }
+    },
+    {
+     "date": "2027-08-09",
+     "title": {
+      "it": "Giornata nazionale delle donne",
+      "en": "National Women’s Day"
+     }
+    },
+    {
+     "date": "2027-09-24",
+     "title": {
+      "it": "Giornata del patrimonio",
+      "en": "Heritage Day"
+     }
+    },
+    {
+     "date": "2027-12-16",
+     "title": {
+      "it": "Giornata della riconciliazione",
+      "en": "Day of Reconciliation"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-12-26",
+     "title": {
+      "it": "Giornata della buona volontà",
+      "en": "Day of Goodwill"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.SG",
+   "block": "national",
+   "title": {
+    "it": "Singapore",
+    "en": "Singapore"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "title": {
+      "it": "Capodanno cinese",
+      "en": "Chinese New Year"
+     }
+    },
+    {
+     "date": "2026-02-18",
+     "title": {
+      "it": "Capodanno cinese",
+      "en": "Chinese New Year"
+     }
+    },
+    {
+     "date": "2026-03-21",
+     "title": {
+      "it": "Hari Raya Puasa",
+      "en": "Hari Raya Puasa"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-05-27",
+     "title": {
+      "it": "Hari Raya Haji",
+      "en": "Hari Raya Haji"
+     }
+    },
+    {
+     "date": "2026-05-31",
+     "title": {
+      "it": "Vesak",
+      "en": "Vesak Day"
+     }
+    },
+    {
+     "date": "2026-06-01",
+     "title": {
+      "it": "Vesak (giorno sostitutivo)",
+      "en": "Vesak Day (observed)"
+     }
+    },
+    {
+     "date": "2026-08-09",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2026-08-10",
+     "title": {
+      "it": "Festa nazionale (giorno sostitutivo)",
+      "en": "National Day (observed)"
+     }
+    },
+    {
+     "date": "2026-11-08",
+     "title": {
+      "it": "Deepavali",
+      "en": "Deepavali"
+     }
+    },
+    {
+     "date": "2026-11-09",
+     "title": {
+      "it": "Deepavali (giorno sostitutivo)",
+      "en": "Deepavali (observed)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "title": {
+      "it": "Capodanno cinese",
+      "en": "Chinese New Year"
+     }
+    },
+    {
+     "date": "2027-02-07",
+     "title": {
+      "it": "Capodanno cinese",
+      "en": "Chinese New Year"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "title": {
+      "it": "Capodanno cinese (giorno sostitutivo)",
+      "en": "Chinese New Year (observed)"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "title": {
+      "it": "Hari Raya Puasa",
+      "en": "Hari Raya Puasa"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-17",
+     "title": {
+      "it": "Hari Raya Haji",
+      "en": "Hari Raya Haji"
+     }
+    },
+    {
+     "date": "2027-05-20",
+     "title": {
+      "it": "Vesak",
+      "en": "Vesak Day"
+     }
+    },
+    {
+     "date": "2027-08-09",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2027-10-28",
+     "title": {
+      "it": "Deepavali",
+      "en": "Deepavali"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.HK",
+   "block": "national",
+   "title": {
+    "it": "Hong Kong",
+    "en": "Hong Kong"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "The first day of January"
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "title": {
+      "it": "Capodanno lunare",
+      "en": "Lunar New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-02-18",
+     "title": {
+      "it": "Secondo giorno del Capodanno lunare",
+      "en": "The second day of Lunar New Year"
+     }
+    },
+    {
+     "date": "2026-02-19",
+     "title": {
+      "it": "Terzo giorno del Capodanno lunare",
+      "en": "The third day of Lunar New Year"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-04",
+     "title": {
+      "it": "Sabato Santo",
+      "en": "The day following Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-06",
+     "title": {
+      "it": "Giorno dopo la festa di Qingming",
+      "en": "The day following Ching Ming Festival"
+     }
+    },
+    {
+     "date": "2026-04-07",
+     "title": {
+      "it": "Giorno dopo il Lunedì di Pasqua",
+      "en": "The day following Easter Monday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-05-25",
+     "title": {
+      "it": "Giorno dopo il compleanno di Buddha",
+      "en": "The day following the Birthday of the Buddha"
+     }
+    },
+    {
+     "date": "2026-06-19",
+     "title": {
+      "it": "Festa delle barche drago",
+      "en": "Tuen Ng Festival"
+     }
+    },
+    {
+     "date": "2026-07-01",
+     "title": {
+      "it": "Festa della Regione amministrativa speciale",
+      "en": "HKSAR Establishment Day"
+     }
+    },
+    {
+     "date": "2026-09-26",
+     "title": {
+      "it": "Giorno dopo la festa di metà autunno",
+      "en": "The day following the Chinese Mid-Autumn Festival"
+     }
+    },
+    {
+     "date": "2026-10-01",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2026-10-19",
+     "title": {
+      "it": "Giorno dopo la festa del doppio nove",
+      "en": "The day following Chung Yeung Festival"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": {
+      "it": "Primo giorno feriale dopo Natale",
+      "en": "The first weekday after Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "The first day of January"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "title": {
+      "it": "Capodanno lunare",
+      "en": "Lunar New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "title": {
+      "it": "Terzo giorno del Capodanno lunare",
+      "en": "The third day of Lunar New Year"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "title": {
+      "it": "Quarto giorno del Capodanno lunare",
+      "en": "The fourth day of Lunar New Year"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-27",
+     "title": {
+      "it": "Sabato Santo",
+      "en": "The day following Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-29",
+     "title": {
+      "it": "Lunedì di Pasqua",
+      "en": "Easter Monday"
+     }
+    },
+    {
+     "date": "2027-04-05",
+     "title": {
+      "it": "Festa di Qingming",
+      "en": "Ching Ming Festival"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-13",
+     "title": {
+      "it": "Compleanno di Buddha",
+      "en": "The Birthday of the Buddha"
+     }
+    },
+    {
+     "date": "2027-06-09",
+     "title": {
+      "it": "Festa delle barche drago",
+      "en": "Tuen Ng Festival"
+     }
+    },
+    {
+     "date": "2027-07-01",
+     "title": {
+      "it": "Festa della Regione amministrativa speciale",
+      "en": "HKSAR Establishment Day"
+     }
+    },
+    {
+     "date": "2027-09-16",
+     "title": {
+      "it": "Giorno dopo la festa di metà autunno",
+      "en": "The day following the Chinese Mid-Autumn Festival"
+     }
+    },
+    {
+     "date": "2027-10-01",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2027-10-08",
+     "title": {
+      "it": "Festa del doppio nove",
+      "en": "Chung Yeung Festival"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-12-27",
+     "title": {
+      "it": "Primo giorno feriale dopo Natale",
+      "en": "The first weekday after Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.TW",
+   "block": "national",
+   "title": {
+    "it": "Taiwan",
+    "en": "Taiwan"
+   },
+   "events": [
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Festa della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Festa della fondazione della Repubblica",
+      "en": "Founding Day of the Republic of China"
+     }
+    },
+    {
+     "date": "2027-02-04",
+     "title": {
+      "it": "Capodanno lunare (vigilia)",
+      "en": "Lunar New Year’s Eve holiday"
+     }
+    },
+    {
+     "date": "2027-02-05",
+     "title": {
+      "it": "Capodanno lunare (vigilia)",
+      "en": "Lunar New Year’s Eve"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "title": {
+      "it": "Capodanno lunare",
+      "en": "Lunar New Year"
+     }
+    },
+    {
+     "date": "2027-02-07",
+     "title": {
+      "it": "Capodanno lunare",
+      "en": "Lunar New Year"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "title": {
+      "it": "Capodanno lunare",
+      "en": "Lunar New Year"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "title": {
+      "it": "Capodanno lunare (giorno sostitutivo)",
+      "en": "Lunar New Year (substitute holiday)"
+     }
+    },
+    {
+     "date": "2027-02-10",
+     "title": {
+      "it": "Capodanno lunare (giorno sostitutivo)",
+      "en": "Lunar New Year (substitute holiday)"
+     }
+    },
+    {
+     "date": "2027-02-28",
+     "title": {
+      "it": "Giornata della pace",
+      "en": "Peace Memorial Day"
+     }
+    },
+    {
+     "date": "2027-03-01",
+     "title": {
+      "it": "Giornata della pace (giorno sostitutivo)",
+      "en": "Peace Memorial Day (substitute holiday)"
+     }
+    },
+    {
+     "date": "2027-04-04",
+     "title": {
+      "it": "Festa dei bambini",
+      "en": "Children’s Day"
+     }
+    },
+    {
+     "date": "2027-04-05",
+     "title": {
+      "it": "Festa di Qingming",
+      "en": "Tomb Sweeping Day"
+     }
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "Festa dei bambini (giorno sostitutivo)",
+      "en": "Children’s Day (substitute holiday)"
+     }
+    },
+    {
+     "date": "2027-04-30",
+     "title": {
+      "it": "Festa del lavoro (giorno sostitutivo)",
+      "en": "Labour Day (substitute holiday)"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-06-09",
+     "title": {
+      "it": "Festa delle barche drago",
+      "en": "Dragon Boat Festival"
+     }
+    },
+    {
+     "date": "2027-09-15",
+     "title": {
+      "it": "Festa di metà autunno",
+      "en": "Mid-Autumn Festival"
+     }
+    },
+    {
+     "date": "2027-09-28",
+     "title": {
+      "it": "Compleanno di Confucio (Festa degli insegnanti)",
+      "en": "Teachers’ Day"
+     }
+    },
+    {
+     "date": "2027-10-10",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "National Day"
+     }
+    },
+    {
+     "date": "2027-10-11",
+     "title": {
+      "it": "Festa nazionale (giorno sostitutivo)",
+      "en": "National Day (substitute holiday)"
+     }
+    },
+    {
+     "date": "2027-10-25",
+     "title": {
+      "it": "Giornata della retrocessione di Taiwan e della vittoria di Guningtou",
+      "en": "Taiwan Retrocession Day"
+     }
+    },
+    {
+     "date": "2027-12-24",
+     "title": {
+      "it": "Festa della Costituzione (giorno sostitutivo)",
+      "en": "Constitution Day (substitute holiday)"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Festa della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2027-12-31",
+     "title": {
+      "it": "Festa della fondazione della Repubblica (giorno sostitutivo)",
+      "en": "Founding Day (substitute holiday)"
      }
     }
    ]
