@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612010703,
- "generated": "2026-12-01T07:03:19Z",
+ "version": 202612010731,
+ "generated": "2026-12-01T07:31:41Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -12208,6 +12208,1981 @@
      "title": {
       "it": "Natale",
       "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.MX",
+   "block": "national",
+   "title": {
+    "it": "Messico",
+    "en": "Mexico"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-02-02",
+     "title": {
+      "it": "Giorno della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2026-03-16",
+     "title": {
+      "it": "Anniversario di Benito Juárez",
+      "en": "Benito Juárez’s Birthday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-09-16",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-11-16",
+     "title": {
+      "it": "Anniversario della Rivoluzione",
+      "en": "Revolution Day"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-02-01",
+     "title": {
+      "it": "Giorno della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2027-03-15",
+     "title": {
+      "it": "Anniversario di Benito Juárez",
+      "en": "Benito Juárez’s Birthday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-09-16",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-11-15",
+     "title": {
+      "it": "Anniversario della Rivoluzione",
+      "en": "Revolution Day"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.CL",
+   "block": "national",
+   "title": {
+    "it": "Cile",
+    "en": "Chile"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-04",
+     "title": {
+      "it": "Sabato Santo",
+      "en": "Holy Saturday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-05-21",
+     "title": {
+      "it": "Giornata delle glorie navali",
+      "en": "Navy Day"
+     }
+    },
+    {
+     "date": "2026-06-21",
+     "title": {
+      "it": "Giornata dei popoli indigeni",
+      "en": "National Indigenous Peoples Day"
+     }
+    },
+    {
+     "date": "2026-06-29",
+     "title": {
+      "it": "Santi Pietro e Paolo",
+      "en": "Saint Peter and Saint Paul"
+     }
+    },
+    {
+     "date": "2026-07-16",
+     "title": {
+      "it": "Madonna del Carmine",
+      "en": "Our Lady of Mount Carmel"
+     }
+    },
+    {
+     "date": "2026-08-15",
+     "title": {
+      "it": "Assunzione",
+      "en": "Assumption Day"
+     }
+    },
+    {
+     "date": "2026-09-18",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-09-19",
+     "title": {
+      "it": "Giornata delle glorie dell'esercito",
+      "en": "Army Day"
+     }
+    },
+    {
+     "date": "2026-10-12",
+     "title": {
+      "it": "Incontro di due mondi",
+      "en": "Day of the Meeting of Two Worlds"
+     }
+    },
+    {
+     "date": "2026-10-31",
+     "title": {
+      "it": "Giornata delle chiese evangeliche e protestanti",
+      "en": "Reformation Day"
+     }
+    },
+    {
+     "date": "2026-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints’ Day"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-27",
+     "title": {
+      "it": "Sabato Santo",
+      "en": "Holy Saturday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-21",
+     "title": {
+      "it": "Giornata delle glorie navali",
+      "en": "Navy Day"
+     }
+    },
+    {
+     "date": "2027-06-21",
+     "title": {
+      "it": "Giornata dei popoli indigeni",
+      "en": "National Indigenous Peoples Day"
+     }
+    },
+    {
+     "date": "2027-06-28",
+     "title": {
+      "it": "Santi Pietro e Paolo",
+      "en": "Saint Peter and Saint Paul"
+     }
+    },
+    {
+     "date": "2027-07-16",
+     "title": {
+      "it": "Madonna del Carmine",
+      "en": "Our Lady of Mount Carmel"
+     }
+    },
+    {
+     "date": "2027-08-15",
+     "title": {
+      "it": "Assunzione",
+      "en": "Assumption Day"
+     }
+    },
+    {
+     "date": "2027-09-18",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-09-19",
+     "title": {
+      "it": "Giornata delle glorie dell'esercito",
+      "en": "Army Day"
+     }
+    },
+    {
+     "date": "2027-10-11",
+     "title": {
+      "it": "Incontro di due mondi",
+      "en": "Day of the Meeting of Two Worlds"
+     }
+    },
+    {
+     "date": "2027-10-31",
+     "title": {
+      "it": "Giornata delle chiese evangeliche e protestanti",
+      "en": "Reformation Day"
+     }
+    },
+    {
+     "date": "2027-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints’ Day"
+     }
+    },
+    {
+     "date": "2027-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.PH",
+   "block": "national",
+   "title": {
+    "it": "Filippine",
+    "en": "Philippines"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "title": {
+      "it": "Capodanno cinese",
+      "en": "Chinese New Year"
+     }
+    },
+    {
+     "date": "2026-04-02",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-04",
+     "title": {
+      "it": "Sabato Santo",
+      "en": "Black Saturday"
+     }
+    },
+    {
+     "date": "2026-04-09",
+     "title": {
+      "it": "Giornata del valore",
+      "en": "Day of Valor"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-06-12",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-08-21",
+     "title": {
+      "it": "Giornata di Ninoy Aquino",
+      "en": "Ninoy Aquino Day"
+     }
+    },
+    {
+     "date": "2026-08-31",
+     "title": {
+      "it": "Giornata degli eroi nazionali",
+      "en": "National Heroes Day"
+     }
+    },
+    {
+     "date": "2026-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints’ Day"
+     }
+    },
+    {
+     "date": "2026-11-02",
+     "title": {
+      "it": "Commemorazione dei defunti",
+      "en": "All Souls’ Day"
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "title": {
+      "it": "Giornata di Bonifacio",
+      "en": "Bonifacio Day"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2026-12-30",
+     "title": {
+      "it": "Giornata di Rizal",
+      "en": "Rizal Day"
+     }
+    },
+    {
+     "date": "2026-12-31",
+     "title": {
+      "it": "San Silvestro",
+      "en": "New Year’s Eve"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-27",
+     "title": {
+      "it": "Sabato Santo",
+      "en": "Black Saturday"
+     }
+    },
+    {
+     "date": "2027-04-09",
+     "title": {
+      "it": "Giornata del valore",
+      "en": "Day of Valor"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-06-12",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-08-21",
+     "title": {
+      "it": "Giornata di Ninoy Aquino",
+      "en": "Ninoy Aquino Day"
+     }
+    },
+    {
+     "date": "2027-08-30",
+     "title": {
+      "it": "Giornata degli eroi nazionali",
+      "en": "National Heroes Day"
+     }
+    },
+    {
+     "date": "2027-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints’ Day"
+     }
+    },
+    {
+     "date": "2027-11-02",
+     "title": {
+      "it": "Commemorazione dei defunti",
+      "en": "All Souls’ Day"
+     }
+    },
+    {
+     "date": "2027-11-30",
+     "title": {
+      "it": "Giornata di Bonifacio",
+      "en": "Bonifacio Day"
+     }
+    },
+    {
+     "date": "2027-12-08",
+     "title": {
+      "it": "Immacolata Concezione",
+      "en": "Immaculate Conception"
+     }
+    },
+    {
+     "date": "2027-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-12-30",
+     "title": {
+      "it": "Giornata di Rizal",
+      "en": "Rizal Day"
+     }
+    },
+    {
+     "date": "2027-12-31",
+     "title": {
+      "it": "San Silvestro",
+      "en": "New Year’s Eve"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.CH",
+   "block": "national",
+   "title": {
+    "it": "Svizzera",
+    "en": "Switzerland"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-05-14",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2026-08-01",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "Swiss National Day"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-05-06",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2027-08-01",
+     "title": {
+      "it": "Festa nazionale",
+      "en": "Swiss National Day"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.PA",
+   "block": "national",
+   "title": {
+    "it": "Panama",
+    "en": "Panama"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-01-09",
+     "title": {
+      "it": "Giornata dei martiri",
+      "en": "Martyrs’ Day"
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "title": {
+      "it": "Martedì di Carnevale",
+      "en": "Carnival Tuesday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-11-03",
+     "title": {
+      "it": "Separazione dalla Colombia",
+      "en": "Separation Day"
+     }
+    },
+    {
+     "date": "2026-11-05",
+     "title": {
+      "it": "Giornata di Colón",
+      "en": "Colón Day"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "title": {
+      "it": "Primo grido d'indipendenza",
+      "en": "First Cry of Independence"
+     }
+    },
+    {
+     "date": "2026-11-28",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "Festa della mamma",
+      "en": "Mother’s Day"
+     }
+    },
+    {
+     "date": "2026-12-20",
+     "title": {
+      "it": "Lutto nazionale",
+      "en": "National Mourning Day"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-01-09",
+     "title": {
+      "it": "Giornata dei martiri",
+      "en": "Martyrs’ Day"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "title": {
+      "it": "Martedì di Carnevale",
+      "en": "Carnival Tuesday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-11-03",
+     "title": {
+      "it": "Separazione dalla Colombia",
+      "en": "Separation Day"
+     }
+    },
+    {
+     "date": "2027-11-05",
+     "title": {
+      "it": "Giornata di Colón",
+      "en": "Colón Day"
+     }
+    },
+    {
+     "date": "2027-11-10",
+     "title": {
+      "it": "Primo grido d'indipendenza",
+      "en": "First Cry of Independence"
+     }
+    },
+    {
+     "date": "2027-11-28",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-12-08",
+     "title": {
+      "it": "Festa della mamma",
+      "en": "Mother’s Day"
+     }
+    },
+    {
+     "date": "2027-12-20",
+     "title": {
+      "it": "Lutto nazionale",
+      "en": "National Mourning Day"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.DO",
+   "block": "national",
+   "title": {
+    "it": "Repubblica Dominicana",
+    "en": "Dominican Republic"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2026-01-21",
+     "title": {
+      "it": "Nostra Signora dell'Altagracia",
+      "en": "Our Lady of High Grace"
+     }
+    },
+    {
+     "date": "2026-01-26",
+     "title": {
+      "it": "Anniversario di Duarte",
+      "en": "Duarte’s Birthday"
+     }
+    },
+    {
+     "date": "2026-02-27",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-06-04",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2026-08-16",
+     "title": {
+      "it": "Giornata della restaurazione",
+      "en": "Restoration Day"
+     }
+    },
+    {
+     "date": "2026-09-24",
+     "title": {
+      "it": "Nostra Signora della Mercede",
+      "en": "Our Lady of Mercy"
+     }
+    },
+    {
+     "date": "2026-11-06",
+     "title": {
+      "it": "Giornata della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-01-06",
+     "title": {
+      "it": "Epifania",
+      "en": "Epiphany"
+     }
+    },
+    {
+     "date": "2027-01-21",
+     "title": {
+      "it": "Nostra Signora dell'Altagracia",
+      "en": "Our Lady of High Grace"
+     }
+    },
+    {
+     "date": "2027-01-26",
+     "title": {
+      "it": "Anniversario di Duarte",
+      "en": "Duarte’s Birthday"
+     }
+    },
+    {
+     "date": "2027-02-27",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-27",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2027-08-16",
+     "title": {
+      "it": "Giornata della restaurazione",
+      "en": "Restoration Day"
+     }
+    },
+    {
+     "date": "2027-09-24",
+     "title": {
+      "it": "Nostra Signora della Mercede",
+      "en": "Our Lady of Mercy"
+     }
+    },
+    {
+     "date": "2027-11-06",
+     "title": {
+      "it": "Giornata della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.BO",
+   "block": "national",
+   "title": {
+    "it": "Bolivia",
+    "en": "Bolivia"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-01-22",
+     "title": {
+      "it": "Fondazione dello Stato plurinazionale",
+      "en": "Plurinational State Foundation Day"
+     }
+    },
+    {
+     "date": "2026-02-16",
+     "title": {
+      "it": "Lunedì di Carnevale",
+      "en": "Carnival Monday"
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "title": {
+      "it": "Martedì di Carnevale",
+      "en": "Carnival Tuesday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-06-04",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2026-06-21",
+     "title": {
+      "it": "Capodanno andino",
+      "en": "Aymara New Year"
+     }
+    },
+    {
+     "date": "2026-08-06",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-11-02",
+     "title": {
+      "it": "Commemorazione dei defunti",
+      "en": "All Souls’ Day"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-01-22",
+     "title": {
+      "it": "Fondazione dello Stato plurinazionale",
+      "en": "Plurinational State Foundation Day"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "title": {
+      "it": "Lunedì di Carnevale",
+      "en": "Carnival Monday"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "title": {
+      "it": "Martedì di Carnevale",
+      "en": "Carnival Tuesday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-27",
+     "title": {
+      "it": "Corpus Domini",
+      "en": "Corpus Christi"
+     }
+    },
+    {
+     "date": "2027-06-21",
+     "title": {
+      "it": "Capodanno andino",
+      "en": "Aymara New Year"
+     }
+    },
+    {
+     "date": "2027-08-06",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-11-02",
+     "title": {
+      "it": "Commemorazione dei defunti",
+      "en": "All Souls’ Day"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.UY",
+   "block": "national",
+   "title": {
+    "it": "Uruguay",
+    "en": "Uruguay"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "International Workers’ Day"
+     }
+    },
+    {
+     "date": "2026-07-18",
+     "title": {
+      "it": "Giuramento della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2026-08-25",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Giornata della famiglia",
+      "en": "Family Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "International Workers’ Day"
+     }
+    },
+    {
+     "date": "2027-07-18",
+     "title": {
+      "it": "Giuramento della Costituzione",
+      "en": "Constitution Day"
+     }
+    },
+    {
+     "date": "2027-08-25",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Giornata della famiglia",
+      "en": "Family Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.PY",
+   "block": "national",
+   "title": {
+    "it": "Paraguay",
+    "en": "Paraguay"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-03-01",
+     "title": {
+      "it": "Giornata degli eroi",
+      "en": "National Heroes’ Day"
+     }
+    },
+    {
+     "date": "2026-04-02",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-05-14",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-06-12",
+     "title": {
+      "it": "Pace del Chaco",
+      "en": "Chaco Armistice Day"
+     }
+    },
+    {
+     "date": "2026-08-15",
+     "title": {
+      "it": "Fondazione di Asunción",
+      "en": "Founding of Asunción"
+     }
+    },
+    {
+     "date": "2026-09-29",
+     "title": {
+      "it": "Battaglia di Boquerón",
+      "en": "Battle of Boquerón"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "Madonna di Caacupé",
+      "en": "Virgin of Caacupé"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-01",
+     "title": {
+      "it": "Giornata degli eroi",
+      "en": "National Heroes’ Day"
+     }
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-14",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-06-12",
+     "title": {
+      "it": "Pace del Chaco",
+      "en": "Chaco Armistice Day"
+     }
+    },
+    {
+     "date": "2027-08-15",
+     "title": {
+      "it": "Fondazione di Asunción",
+      "en": "Founding of Asunción"
+     }
+    },
+    {
+     "date": "2027-09-29",
+     "title": {
+      "it": "Battaglia di Boquerón",
+      "en": "Battle of Boquerón"
+     }
+    },
+    {
+     "date": "2027-12-08",
+     "title": {
+      "it": "Madonna di Caacupé",
+      "en": "Virgin of Caacupé"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.EC",
+   "block": "national",
+   "title": {
+    "it": "Ecuador",
+    "en": "Ecuador"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-02-16",
+     "title": {
+      "it": "Lunedì di Carnevale",
+      "en": "Carnival Monday"
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "title": {
+      "it": "Martedì di Carnevale",
+      "en": "Carnival Tuesday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-05-24",
+     "title": {
+      "it": "Battaglia di Pichincha",
+      "en": "Battle of Pichincha"
+     }
+    },
+    {
+     "date": "2026-08-10",
+     "title": {
+      "it": "Primo grido d'indipendenza",
+      "en": "Declaration of Independence"
+     }
+    },
+    {
+     "date": "2026-10-09",
+     "title": {
+      "it": "Indipendenza di Guayaquil",
+      "en": "Independence of Guayaquil"
+     }
+    },
+    {
+     "date": "2026-11-02",
+     "title": {
+      "it": "Commemorazione dei defunti",
+      "en": "All Souls’ Day"
+     }
+    },
+    {
+     "date": "2026-11-03",
+     "title": {
+      "it": "Indipendenza di Cuenca",
+      "en": "Independence of Cuenca"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "title": {
+      "it": "Lunedì di Carnevale",
+      "en": "Carnival Monday"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "title": {
+      "it": "Martedì di Carnevale",
+      "en": "Carnival Tuesday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-24",
+     "title": {
+      "it": "Battaglia di Pichincha",
+      "en": "Battle of Pichincha"
+     }
+    },
+    {
+     "date": "2027-08-10",
+     "title": {
+      "it": "Primo grido d'indipendenza",
+      "en": "Declaration of Independence"
+     }
+    },
+    {
+     "date": "2027-10-09",
+     "title": {
+      "it": "Indipendenza di Guayaquil",
+      "en": "Independence of Guayaquil"
+     }
+    },
+    {
+     "date": "2027-11-02",
+     "title": {
+      "it": "Commemorazione dei defunti",
+      "en": "All Souls’ Day"
+     }
+    },
+    {
+     "date": "2027-11-03",
+     "title": {
+      "it": "Indipendenza di Cuenca",
+      "en": "Independence of Cuenca"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.VE",
+   "block": "national",
+   "title": {
+    "it": "Venezuela",
+    "en": "Venezuela"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-02-16",
+     "title": {
+      "it": "Lunedì di Carnevale",
+      "en": "Carnival Monday"
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "title": {
+      "it": "Martedì di Carnevale",
+      "en": "Carnival Tuesday"
+     }
+    },
+    {
+     "date": "2026-04-02",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-19",
+     "title": {
+      "it": "Dichiarazione d'indipendenza",
+      "en": "Declaration of Independence"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-06-24",
+     "title": {
+      "it": "Battaglia di Carabobo",
+      "en": "Battle of Carabobo"
+     }
+    },
+    {
+     "date": "2026-07-05",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-07-24",
+     "title": {
+      "it": "Nascita del Libertador",
+      "en": "Simón Bolívar’s Birthday"
+     }
+    },
+    {
+     "date": "2026-10-12",
+     "title": {
+      "it": "Giornata della resistenza indigena",
+      "en": "Day of Indigenous Resistance"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2026-12-31",
+     "title": {
+      "it": "San Silvestro",
+      "en": "New Year’s Eve"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "title": {
+      "it": "Lunedì di Carnevale",
+      "en": "Carnival Monday"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "title": {
+      "it": "Martedì di Carnevale",
+      "en": "Carnival Tuesday"
+     }
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-04-19",
+     "title": {
+      "it": "Dichiarazione d'indipendenza",
+      "en": "Declaration of Independence"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-06-24",
+     "title": {
+      "it": "Battaglia di Carabobo",
+      "en": "Battle of Carabobo"
+     }
+    },
+    {
+     "date": "2027-07-05",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-07-24",
+     "title": {
+      "it": "Nascita del Libertador",
+      "en": "Simón Bolívar’s Birthday"
+     }
+    },
+    {
+     "date": "2027-10-12",
+     "title": {
+      "it": "Giornata della resistenza indigena",
+      "en": "Day of Indigenous Resistance"
+     }
+    },
+    {
+     "date": "2027-12-24",
+     "title": {
+      "it": "Vigilia di Natale",
+      "en": "Christmas Eve"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-12-31",
+     "title": {
+      "it": "San Silvestro",
+      "en": "New Year’s Eve"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.GT",
+   "block": "national",
+   "title": {
+    "it": "Guatemala",
+    "en": "Guatemala"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-04-02",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-04",
+     "title": {
+      "it": "Sabato Santo",
+      "en": "Holy Saturday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-06-30",
+     "title": {
+      "it": "Giornata dell'esercito",
+      "en": "Army Day"
+     }
+    },
+    {
+     "date": "2026-09-15",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-10-20",
+     "title": {
+      "it": "Giornata della rivoluzione",
+      "en": "Revolution Day"
+     }
+    },
+    {
+     "date": "2026-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints’ Day"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "title": {
+      "it": "Vigilia di Natale (dal pomeriggio)",
+      "en": "Christmas Eve (from noon)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2026-12-31",
+     "title": {
+      "it": "San Silvestro (dal pomeriggio)",
+      "en": "New Year’s Eve (from noon)"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-27",
+     "title": {
+      "it": "Sabato Santo",
+      "en": "Holy Saturday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-06-30",
+     "title": {
+      "it": "Giornata dell'esercito",
+      "en": "Army Day"
+     }
+    },
+    {
+     "date": "2027-09-15",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-10-20",
+     "title": {
+      "it": "Giornata della rivoluzione",
+      "en": "Revolution Day"
+     }
+    },
+    {
+     "date": "2027-11-01",
+     "title": {
+      "it": "Ognissanti",
+      "en": "All Saints’ Day"
+     }
+    },
+    {
+     "date": "2027-12-24",
+     "title": {
+      "it": "Vigilia di Natale (dal pomeriggio)",
+      "en": "Christmas Eve (from noon)"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-12-31",
+     "title": {
+      "it": "San Silvestro (dal pomeriggio)",
+      "en": "New Year’s Eve (from noon)"
      }
     }
    ]
