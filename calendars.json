@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612010632,
- "generated": "2026-12-01T06:32:59Z",
+ "version": 202612010703,
+ "generated": "2026-12-01T07:03:19Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -11415,6 +11415,799 @@
      "title": {
       "it": "Festa della fondazione della Repubblica (giorno sostitutivo)",
       "en": "Founding Day (substitute holiday)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.TR",
+   "block": "national",
+   "title": {
+    "it": "Turchia",
+    "en": "Turkey"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-03-19",
+     "title": {
+      "it": "Vigilia del Ramazan Bayramı (dalle 13)",
+      "en": "Eid al-Fitr Eve (from 1 pm)"
+     }
+    },
+    {
+     "date": "2026-03-20",
+     "title": {
+      "it": "Ramazan Bayramı",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-21",
+     "title": {
+      "it": "Ramazan Bayramı",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-22",
+     "title": {
+      "it": "Ramazan Bayramı",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-04-23",
+     "title": {
+      "it": "Festa della sovranità nazionale e dei bambini",
+      "en": "National Sovereignty and Children’s Day"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa del lavoro e della solidarietà",
+      "en": "Labour and Solidarity Day"
+     }
+    },
+    {
+     "date": "2026-05-19",
+     "title": {
+      "it": "Commemorazione di Atatürk, festa della gioventù e dello sport",
+      "en": "Commemoration of Atatürk, Youth and Sports Day"
+     }
+    },
+    {
+     "date": "2026-05-26",
+     "title": {
+      "it": "Vigilia del Kurban Bayramı (dalle 13)",
+      "en": "Eid al-Adha Eve (from 1 pm)"
+     }
+    },
+    {
+     "date": "2026-05-27",
+     "title": {
+      "it": "Kurban Bayramı",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-28",
+     "title": {
+      "it": "Kurban Bayramı",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-29",
+     "title": {
+      "it": "Kurban Bayramı",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-30",
+     "title": {
+      "it": "Kurban Bayramı",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-07-15",
+     "title": {
+      "it": "Giornata della democrazia e dell'unità nazionale",
+      "en": "Democracy and National Unity Day"
+     }
+    },
+    {
+     "date": "2026-08-30",
+     "title": {
+      "it": "Festa della vittoria",
+      "en": "Victory Day"
+     }
+    },
+    {
+     "date": "2026-10-28",
+     "title": {
+      "it": "Vigilia della Festa della Repubblica (dalle 13)",
+      "en": "Republic Day Eve (from 1 pm)"
+     }
+    },
+    {
+     "date": "2026-10-29",
+     "title": {
+      "it": "Festa della Repubblica",
+      "en": "Republic Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-08",
+     "title": {
+      "it": "Vigilia del Ramazan Bayramı (dalle 13)",
+      "en": "Eid al-Fitr Eve (from 1 pm)"
+     }
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Ramazan Bayramı",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "title": {
+      "it": "Ramazan Bayramı",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "Ramazan Bayramı",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-04-23",
+     "title": {
+      "it": "Festa della sovranità nazionale e dei bambini",
+      "en": "National Sovereignty and Children’s Day"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa del lavoro e della solidarietà",
+      "en": "Labour and Solidarity Day"
+     }
+    },
+    {
+     "date": "2027-05-15",
+     "title": {
+      "it": "Vigilia del Kurban Bayramı (dalle 13)",
+      "en": "Eid al-Adha Eve (from 1 pm)"
+     }
+    },
+    {
+     "date": "2027-05-16",
+     "title": {
+      "it": "Kurban Bayramı",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-17",
+     "title": {
+      "it": "Kurban Bayramı",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-18",
+     "title": {
+      "it": "Kurban Bayramı",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-19",
+     "title": {
+      "it": "Commemorazione di Atatürk, festa della gioventù e dello sport",
+      "en": "Commemoration of Atatürk, Youth and Sports Day"
+     }
+    },
+    {
+     "date": "2027-05-19",
+     "title": {
+      "it": "Kurban Bayramı",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-07-15",
+     "title": {
+      "it": "Giornata della democrazia e dell'unità nazionale",
+      "en": "Democracy and National Unity Day"
+     }
+    },
+    {
+     "date": "2027-08-30",
+     "title": {
+      "it": "Festa della vittoria",
+      "en": "Victory Day"
+     }
+    },
+    {
+     "date": "2027-10-28",
+     "title": {
+      "it": "Vigilia della Festa della Repubblica (dalle 13)",
+      "en": "Republic Day Eve (from 1 pm)"
+     }
+    },
+    {
+     "date": "2027-10-29",
+     "title": {
+      "it": "Festa della Repubblica",
+      "en": "Republic Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.ID",
+   "block": "national",
+   "title": {
+    "it": "Indonesia",
+    "en": "Indonesia"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-01-16",
+     "title": {
+      "it": "Isra e Mi'raj",
+      "en": "Isra and Mi'raj"
+     }
+    },
+    {
+     "date": "2026-02-16",
+     "title": {
+      "it": "Ferie collettive: Capodanno cinese",
+      "en": "Collective leave: Chinese New Year"
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "title": {
+      "it": "Capodanno cinese",
+      "en": "Chinese New Year"
+     }
+    },
+    {
+     "date": "2026-03-18",
+     "title": {
+      "it": "Ferie collettive: Nyepi (giorno del silenzio)",
+      "en": "Collective leave: Nyepi (Day of Silence)"
+     }
+    },
+    {
+     "date": "2026-03-19",
+     "title": {
+      "it": "Nyepi (giorno del silenzio)",
+      "en": "Nyepi (Day of Silence)"
+     }
+    },
+    {
+     "date": "2026-03-20",
+     "title": {
+      "it": "Ferie collettive: Id al-Fitr",
+      "en": "Collective leave: Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-21",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-22",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-23",
+     "title": {
+      "it": "Ferie collettive: Id al-Fitr",
+      "en": "Collective leave: Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-03-24",
+     "title": {
+      "it": "Ferie collettive: Id al-Fitr",
+      "en": "Collective leave: Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-05",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-05-14",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2026-05-15",
+     "title": {
+      "it": "Ferie collettive: Ascensione",
+      "en": "Collective leave: Ascension Day"
+     }
+    },
+    {
+     "date": "2026-05-27",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-28",
+     "title": {
+      "it": "Ferie collettive: Id al-Adha",
+      "en": "Collective leave: Eid al-Adha"
+     }
+    },
+    {
+     "date": "2026-05-31",
+     "title": {
+      "it": "Vesak",
+      "en": "Vesak Day"
+     }
+    },
+    {
+     "date": "2026-06-01",
+     "title": {
+      "it": "Giornata della Pancasila",
+      "en": "Pancasila Day"
+     }
+    },
+    {
+     "date": "2026-06-16",
+     "title": {
+      "it": "Capodanno islamico",
+      "en": "Islamic New Year"
+     }
+    },
+    {
+     "date": "2026-08-17",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-08-25",
+     "title": {
+      "it": "Nascita del Profeta",
+      "en": "Mawlid (Prophet's Birthday)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "title": {
+      "it": "Ferie collettive: Natale",
+      "en": "Collective leave: Christmas Day"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-01-05",
+     "title": {
+      "it": "Isra e Mi'raj",
+      "en": "Isra and Mi'raj"
+     }
+    },
+    {
+     "date": "2027-02-05",
+     "title": {
+      "it": "Ferie collettive: Capodanno cinese",
+      "en": "Collective leave: Chinese New Year"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "title": {
+      "it": "Capodanno cinese",
+      "en": "Chinese New Year"
+     }
+    },
+    {
+     "date": "2027-03-08",
+     "title": {
+      "it": "Nyepi (giorno del silenzio)",
+      "en": "Nyepi (Day of Silence)"
+     }
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Ferie collettive: Id al-Fitr",
+      "en": "Collective leave: Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "Id al-Fitr",
+      "en": "Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-12",
+     "title": {
+      "it": "Ferie collettive: Id al-Fitr",
+      "en": "Collective leave: Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-15",
+     "title": {
+      "it": "Ferie collettive: Id al-Fitr",
+      "en": "Collective leave: Eid al-Fitr"
+     }
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Ferie collettive: Venerdì Santo",
+      "en": "Collective leave: Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-03-28",
+     "title": {
+      "it": "Pasqua",
+      "en": "Easter Sunday"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-05-06",
+     "title": {
+      "it": "Ascensione",
+      "en": "Ascension Day"
+     }
+    },
+    {
+     "date": "2027-05-17",
+     "title": {
+      "it": "Id al-Adha",
+      "en": "Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-18",
+     "title": {
+      "it": "Ferie collettive: Id al-Adha",
+      "en": "Collective leave: Eid al-Adha"
+     }
+    },
+    {
+     "date": "2027-05-19",
+     "title": {
+      "it": "Ferie collettive: Vesak",
+      "en": "Collective leave: Vesak Day"
+     }
+    },
+    {
+     "date": "2027-05-20",
+     "title": {
+      "it": "Vesak",
+      "en": "Vesak Day"
+     }
+    },
+    {
+     "date": "2027-06-01",
+     "title": {
+      "it": "Giornata della Pancasila",
+      "en": "Pancasila Day"
+     }
+    },
+    {
+     "date": "2027-06-06",
+     "title": {
+      "it": "Capodanno islamico",
+      "en": "Islamic New Year"
+     }
+    },
+    {
+     "date": "2027-08-15",
+     "title": {
+      "it": "Nascita del Profeta",
+      "en": "Mawlid (Prophet's Birthday)"
+     }
+    },
+    {
+     "date": "2027-08-17",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-12-24",
+     "title": {
+      "it": "Ferie collettive: Natale",
+      "en": "Collective leave: Christmas Day"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-12-26",
+     "title": {
+      "it": "Isra e Mi'raj",
+      "en": "Isra and Mi'raj"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.CR",
+   "block": "national",
+   "title": {
+    "it": "Costa Rica",
+    "en": "Costa Rica"
+   },
+   "events": [
+    {
+     "date": "2026-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2026-04-02",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2026-04-03",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2026-04-11",
+     "title": {
+      "it": "Giornata di Juan Santamaría",
+      "en": "Juan Santamaría Day"
+     }
+    },
+    {
+     "date": "2026-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2026-07-25",
+     "title": {
+      "it": "Annessione del Partido de Nicoya",
+      "en": "Annexation of Nicoya Day"
+     }
+    },
+    {
+     "date": "2026-08-02",
+     "title": {
+      "it": "Nostra Signora degli Angeli",
+      "en": "Our Lady of the Angels Day"
+     }
+    },
+    {
+     "date": "2026-08-15",
+     "title": {
+      "it": "Festa della mamma",
+      "en": "Mother’s Day"
+     }
+    },
+    {
+     "date": "2026-08-31",
+     "title": {
+      "it": "Giornata della persona nera e della cultura afrocostaricana",
+      "en": "Day of the Black Person and Afro-Costa Rican Culture"
+     }
+    },
+    {
+     "date": "2026-09-15",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-12-01",
+     "title": {
+      "it": "Abolizione dell'esercito",
+      "en": "Army Abolition Day"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "title": {
+      "it": "Capodanno",
+      "en": "New Year’s Day"
+     }
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Giovedì Santo",
+      "en": "Maundy Thursday"
+     }
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Venerdì Santo",
+      "en": "Good Friday"
+     }
+    },
+    {
+     "date": "2027-04-11",
+     "title": {
+      "it": "Giornata di Juan Santamaría",
+      "en": "Juan Santamaría Day"
+     }
+    },
+    {
+     "date": "2027-05-01",
+     "title": {
+      "it": "Festa dei lavoratori",
+      "en": "Labour Day"
+     }
+    },
+    {
+     "date": "2027-07-25",
+     "title": {
+      "it": "Annessione del Partido de Nicoya",
+      "en": "Annexation of Nicoya Day"
+     }
+    },
+    {
+     "date": "2027-08-02",
+     "title": {
+      "it": "Nostra Signora degli Angeli",
+      "en": "Our Lady of the Angels Day"
+     }
+    },
+    {
+     "date": "2027-08-15",
+     "title": {
+      "it": "Festa della mamma",
+      "en": "Mother’s Day"
+     }
+    },
+    {
+     "date": "2027-08-31",
+     "title": {
+      "it": "Giornata della persona nera e della cultura afrocostaricana",
+      "en": "Day of the Black Person and Afro-Costa Rican Culture"
+     }
+    },
+    {
+     "date": "2027-09-15",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-12-01",
+     "title": {
+      "it": "Abolizione dell'esercito",
+      "en": "Army Abolition Day"
+     }
+    },
+    {
+     "date": "2027-12-25",
+     "title": {
+      "it": "Natale",
+      "en": "Christmas Day"
      }
     }
    ]
