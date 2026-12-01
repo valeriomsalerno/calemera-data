@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612010842,
- "generated": "2026-12-01T08:41:35Z",
+ "version": 202612010855,
+ "generated": "2026-12-01T08:55:47Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -14679,6 +14679,142 @@
      "title": {
       "it": "Festa nazionale",
       "en": "National Day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "national.IL",
+   "block": "national",
+   "title": {
+    "it": "Israele",
+    "en": "Israel"
+   },
+   "events": [
+    {
+     "date": "2026-04-02",
+     "title": {
+      "it": "Pesach",
+      "en": "Passover"
+     }
+    },
+    {
+     "date": "2026-04-08",
+     "title": {
+      "it": "Settimo giorno di Pesach",
+      "en": "Seventh Day of Passover"
+     }
+    },
+    {
+     "date": "2026-04-22",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2026-05-22",
+     "title": {
+      "it": "Shavuot",
+      "en": "Shavuot"
+     }
+    },
+    {
+     "date": "2026-09-12",
+     "title": {
+      "it": "Rosh Hashanah",
+      "en": "Rosh Hashanah"
+     }
+    },
+    {
+     "date": "2026-09-13",
+     "title": {
+      "it": "Rosh Hashanah",
+      "en": "Rosh Hashanah"
+     }
+    },
+    {
+     "date": "2026-09-21",
+     "title": {
+      "it": "Yom Kippur",
+      "en": "Yom Kippur"
+     }
+    },
+    {
+     "date": "2026-09-26",
+     "title": {
+      "it": "Sukkot",
+      "en": "Sukkot"
+     }
+    },
+    {
+     "date": "2026-10-03",
+     "title": {
+      "it": "Shemini Atzeret e Simchat Torah",
+      "en": "Shemini Atzeret / Simchat Torah"
+     }
+    },
+    {
+     "date": "2027-04-22",
+     "title": {
+      "it": "Pesach",
+      "en": "Passover"
+     }
+    },
+    {
+     "date": "2027-04-28",
+     "title": {
+      "it": "Settimo giorno di Pesach",
+      "en": "Seventh Day of Passover"
+     }
+    },
+    {
+     "date": "2027-05-12",
+     "title": {
+      "it": "Festa dell'indipendenza",
+      "en": "Independence Day"
+     }
+    },
+    {
+     "date": "2027-06-11",
+     "title": {
+      "it": "Shavuot",
+      "en": "Shavuot"
+     }
+    },
+    {
+     "date": "2027-10-02",
+     "title": {
+      "it": "Rosh Hashanah",
+      "en": "Rosh Hashanah"
+     }
+    },
+    {
+     "date": "2027-10-03",
+     "title": {
+      "it": "Rosh Hashanah",
+      "en": "Rosh Hashanah"
+     }
+    },
+    {
+     "date": "2027-10-11",
+     "title": {
+      "it": "Yom Kippur",
+      "en": "Yom Kippur"
+     }
+    },
+    {
+     "date": "2027-10-16",
+     "title": {
+      "it": "Sukkot",
+      "en": "Sukkot"
+     }
+    },
+    {
+     "date": "2027-10-23",
+     "title": {
+      "it": "Shemini Atzeret e Simchat Torah",
+      "en": "Shemini Atzeret / Simchat Torah"
      }
     }
    ]
