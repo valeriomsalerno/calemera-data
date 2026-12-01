@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612011817,
- "generated": "2026-12-01T18:17:09Z",
+ "version": 202612011902,
+ "generated": "2026-12-01T19:02:47Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -30561,7 +30561,8 @@
        "Go3"
       ],
       "MX": [
-       "FOX"
+       "FOX",
+       "Tubi TV"
       ],
       "NL": [
        "Viaplay"
@@ -36090,6 +36091,9 @@
        "Digi Sport",
        "Prima Sport"
       ],
+      "SI": [
+       "SportKlub"
+      ],
       "SK": [
        "Nova Sport",
        "Voyo"
@@ -36211,6 +36215,9 @@
       "RO": [
        "Digi Sport",
        "Prima Sport"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -36504,6 +36511,9 @@
      ],
      "time": "16:15",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AT": [
        "DAZN"
       ],
@@ -36574,6 +36584,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -36596,6 +36609,12 @@
       "US": [
        "ESPN"
       ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ],
       "ZA": [
        "SuperSport"
       ]
@@ -36613,6 +36632,9 @@
      ],
      "time": "18:30",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AT": [
        "DAZN"
       ],
@@ -36695,6 +36717,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -36717,6 +36742,12 @@
       "US": [
        "ESPN"
       ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ],
       "ZA": [
        "SuperSport"
       ]
@@ -36734,6 +36765,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AT": [
        "DAZN"
       ],
@@ -36814,6 +36848,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -36835,6 +36872,12 @@
       ],
       "US": [
        "ESPN"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ],
       "ZA": [
        "SuperSport"
@@ -37235,6 +37278,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AT": [
        "DAZN"
       ],
@@ -37317,6 +37363,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -37338,6 +37387,12 @@
       ],
       "US": [
        "ESPN"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ],
       "ZA": [
        "SuperSport"
