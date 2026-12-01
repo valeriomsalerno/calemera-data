@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612011421,
- "generated": "2026-12-01T14:21:02Z",
+ "version": 202612011524,
+ "generated": "2026-12-01T15:24:12Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -45731,6 +45731,9 @@
       "AT": [
        "DAZN"
       ],
+      "CA": [
+       "beIN Sports"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -45757,6 +45760,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "US": [
+       "beIN Sports"
       ],
       "UY": [
        "Disney+"
@@ -54201,6 +54207,12 @@
       "PT": [
        "Sport TV"
       ],
+      "RO": [
+       "Prima Sport"
+      ],
+      "TR": [
+       "HT Spor"
+      ],
       "US": [
        "FOX"
       ],
@@ -54256,6 +54268,7 @@
        "Sport TV"
       ],
       "TR": [
+       "HT Spor",
        "S Sport"
       ],
       "US": [
@@ -64784,7 +64797,8 @@
        "Sky Sports"
       ],
       "GR": [
-       "DAZN"
+       "DAZN",
+       "Magenta Sport"
       ],
       "HR": [
        "Arena Sport"
@@ -65322,7 +65336,8 @@
        "DAZN"
       ],
       "GR": [
-       "DAZN"
+       "DAZN",
+       "Magenta Sport"
       ],
       "HU": [
        "DAZN"
@@ -65698,7 +65713,8 @@
        "DAZN"
       ],
       "GR": [
-       "DAZN"
+       "DAZN",
+       "Magenta Sport"
       ],
       "HU": [
        "DAZN"
@@ -65778,7 +65794,8 @@
        "DAZN"
       ],
       "GR": [
-       "DAZN"
+       "DAZN",
+       "Magenta Sport"
       ],
       "HU": [
        "DAZN"
@@ -68589,6 +68606,22 @@
       "FR": [
        "beIN Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "SI": [
+       "SportKlub"
+      ],
+      "TR": [
+       "Prime Video",
+       "S Sport"
+      ],
       "US": [
        "Monumental Sports Network (Washington)"
       ]
@@ -68606,6 +68639,12 @@
      ],
      "time": "02:00",
      "broadcasters": {
+      "AU": [
+       "ESPN"
+      ],
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "NBA TV",
        "DAZN CLE (Cleveland)"
@@ -68636,6 +68675,9 @@
      ],
      "time": "04:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "KUNP 16 (Portland)",
        "BlazerVision (Portland)",
