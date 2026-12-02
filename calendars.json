@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612021437,
- "generated": "2026-12-02T14:37:03Z",
+ "version": 202612021841,
+ "generated": "2026-12-02T18:41:18Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -22618,6 +22618,10 @@
       "IT": [
        "Sky"
       ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -23097,6 +23101,10 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
       ],
       "NO": [
        "Viaplay"
@@ -25846,6 +25854,9 @@
       "LT": [
        "Go3"
       ],
+      "MX": [
+       "TNT Sports"
+      ],
       "NO": [
        "TV 2"
       ],
@@ -26259,6 +26270,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MX": [
+       "TNT Sports"
       ],
       "NO": [
        "TV 2"
@@ -26734,6 +26748,9 @@
       "IT": [
        "Sky"
       ],
+      "MX": [
+       "TNT Sports"
+      ],
       "PE": [
        "Disney+"
       ],
@@ -27115,6 +27132,9 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "MX": [
+       "TNT Sports"
       ],
       "PE": [
        "Disney+"
@@ -31491,7 +31511,8 @@
        "Voyo"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "TW": [
        "ELTA Sports"
@@ -32219,6 +32240,9 @@
       "MT": [
        "TSN"
       ],
+      "MX": [
+       "TNT Sports"
+      ],
       "NL": [
        "Viaplay"
       ],
@@ -32633,6 +32657,9 @@
       ],
       "MT": [
        "TSN"
+      ],
+      "MX": [
+       "TNT Sports"
       ],
       "NL": [
        "Viaplay"
@@ -38386,7 +38413,40 @@
       "Levante",
       "Alavés"
      ],
-     "time": "14:00"
+     "time": "14:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -38398,7 +38458,37 @@
       "Villarreal",
       "Rayo Vallecano"
      ],
-     "time": "16:15"
+     "time": "16:15",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -38410,7 +38500,37 @@
       "Málaga",
       "Barcelona"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -38422,7 +38542,37 @@
       "Real Betis",
       "Racing Santander"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -55572,7 +55722,12 @@
       "Al Qadsiah",
       "Al Fateh"
      ],
-     "time": "12:40"
+     "time": "12:40",
+     "broadcasters": {
+      "MX": [
+       "FOX"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
@@ -57999,7 +58154,27 @@
       "Gent",
       "Sint-Truiden"
      ],
-     "time": "19:15"
+     "time": "19:15",
+     "broadcasters": {
+      "AR": [
+       "DAZN"
+      ],
+      "BO": [
+       "DAZN"
+      ],
+      "EC": [
+       "DAZN"
+      ],
+      "PY": [
+       "DAZN"
+      ],
+      "UY": [
+       "DAZN"
+      ],
+      "VE": [
+       "DAZN"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -58083,7 +58258,27 @@
       "Anderlecht",
       "Charleroi"
      ],
-     "time": "13:30"
+     "time": "13:30",
+     "broadcasters": {
+      "AR": [
+       "DAZN"
+      ],
+      "BO": [
+       "DAZN"
+      ],
+      "EC": [
+       "DAZN"
+      ],
+      "PY": [
+       "DAZN"
+      ],
+      "UY": [
+       "DAZN"
+      ],
+      "VE": [
+       "DAZN"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -58191,7 +58386,27 @@
       "Club Brugge",
       "Westerlo"
      ],
-     "time": "16:00"
+     "time": "16:00",
+     "broadcasters": {
+      "AR": [
+       "DAZN"
+      ],
+      "BO": [
+       "DAZN"
+      ],
+      "EC": [
+       "DAZN"
+      ],
+      "PY": [
+       "DAZN"
+      ],
+      "UY": [
+       "DAZN"
+      ],
+      "VE": [
+       "DAZN"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
