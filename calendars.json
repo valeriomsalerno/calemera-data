@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612020830,
- "generated": "2026-12-02T08:30:18Z",
+ "version": 202612020931,
+ "generated": "2026-12-02T09:31:40Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -38364,6 +38364,9 @@
       ],
       "MX": [
        "Sky"
+      ],
+      "NO": [
+       "Viaplay"
       ],
       "PT": [
        "DAZN"
@@ -108238,6 +108241,9 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "AU": [
+       "9Go!"
+      ],
       "CA": [
        "TVA Sports"
       ],
@@ -108254,11 +108260,21 @@
       "FI": [
        "Viaplay"
       ],
+      "GB": [
+       "Premier Sports"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PL": [
-       "DAZN"
+       "DAZN",
+       "TVP Sport"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "SK": [
        "Nova Sport",
@@ -108282,6 +108298,9 @@
      ],
      "time": "02:00",
      "broadcasters": {
+      "BG": [
+       "HBO Max"
+      ],
       "DE": [
        "NHL.tv"
       ],
@@ -108290,6 +108309,15 @@
       ],
       "FI": [
        "Viaplay"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "NL": [
+       "ESPN"
       ],
       "NO": [
        "Viaplay"
@@ -108362,13 +108390,17 @@
      ],
      "time": "04:00",
      "broadcasters": {
+      "AU": [
+       "ESPN"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay",
        "Prima Sport"
       ],
       "DE": [
-       "NHL.tv"
+       "NHL.tv",
+       "Sky"
       ],
       "DK": [
        "Viaplay"
