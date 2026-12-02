@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612021841,
- "generated": "2026-12-02T18:41:18Z",
+ "version": 202612021943,
+ "generated": "2026-12-02T19:43:08Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -32322,6 +32322,9 @@
       "CO": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Canal+",
        "Oneplay"
@@ -32345,7 +32348,8 @@
        "Nova Sports"
       ],
       "HK": [
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
       ],
       "HR": [
        "Arena Sport"
@@ -32381,6 +32385,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -41785,11 +41792,17 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "beIN Sports"
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CH": [
+       "Sky"
       ],
       "DE": [
        "Sky"
@@ -41835,6 +41848,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -42165,11 +42181,17 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "beIN Sports"
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CH": [
+       "Sky"
       ],
       "CZ": [
        "Nova Sport",
@@ -42220,7 +42242,8 @@
        "Disney+"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -46114,6 +46137,7 @@
        "beIN Sports"
       ],
       "US": [
+       "beIN Sports",
        "Tubi TV"
       ],
       "UY": [
@@ -49801,6 +49825,9 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -49853,11 +49880,17 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "DAZN"
+      ],
       "BE": [
        "Play Sports"
       ],
       "CH": [
        "Sunrise TV"
+      ],
+      "CY": [
+       "Cablenet Sports"
       ],
       "CZ": [
        "Oneplay"
@@ -49884,14 +49917,23 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "SI": [
        "Sport TV"
       ],
       "SK": [
        "Kanal1"
+      ],
+      "US": [
+       "ESPN"
       ],
       "UY": [
        "Disney+"
@@ -55553,6 +55595,9 @@
       "ES": [
        "Movistar"
       ],
+      "FR": [
+       "DAZN"
+      ],
       "IN": [
        "FanCode"
       ],
@@ -55606,6 +55651,9 @@
       ],
       "EE": [
        "Go3"
+      ],
+      "FR": [
+       "DAZN"
       ],
       "IN": [
        "FanCode"
