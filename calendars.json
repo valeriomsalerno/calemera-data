@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612020021,
- "generated": "2026-12-02T00:21:38Z",
+ "version": 202612020122,
+ "generated": "2026-12-02T01:22:15Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -32456,7 +32456,8 @@
        "Stan Sport"
       ],
       "BE": [
-       "Play Sports"
+       "Play Sports",
+       "Proximus"
       ],
       "BG": [
        "Diema Sport"
@@ -32501,6 +32502,9 @@
       ],
       "GR": [
        "Nova Sports"
+      ],
+      "HK": [
+       "Sky"
       ],
       "IL": [
        "Sport 1"
