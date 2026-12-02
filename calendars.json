@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612020539,
- "generated": "2026-12-02T05:39:18Z",
+ "version": 202612020628,
+ "generated": "2026-12-02T06:28:11Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -16996,6 +16996,9 @@
        "Disney+",
        "ESPN"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -17062,7 +17065,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -36670,6 +36674,8 @@
      "time": "21:30",
      "broadcasters": {
       "AR": [
+       "Prime Video",
+       "Paramount+",
        "DSports"
       ],
       "AT": [
@@ -36697,6 +36703,10 @@
       "CZ": [
        "Nova Sport",
        "Oneplay"
+      ],
+      "EC": [
+       "Paramount+",
+       "DAZN"
       ],
       "EE": [
        "Go3"
@@ -36746,6 +36756,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Paramount+"
+      ],
       "PL": [
        "Canal+"
       ],
@@ -36773,9 +36786,12 @@
        "ESPN"
       ],
       "UY": [
+       "Paramount+",
+       "DAZN",
        "DSports"
       ],
       "VE": [
+       "DAZN",
        "DSports",
        "Inter"
       ],
@@ -36814,6 +36830,9 @@
       ],
       "CA": [
        "TSN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
@@ -36886,6 +36905,9 @@
       "PT": [
        "DAZN"
       ],
+      "RO": [
+       "Prima Sport"
+      ],
       "SE": [
        "Disney+"
       ],
@@ -36927,6 +36949,8 @@
      "time": "14:00",
      "broadcasters": {
       "AR": [
+       "Prime Video",
+       "Paramount+",
        "DSports"
       ],
       "AT": [
@@ -36950,6 +36974,10 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "Paramount+",
+       "DAZN"
       ],
       "ES": [
        "Movistar"
@@ -37005,6 +37033,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Paramount+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -37028,9 +37059,12 @@
        "ESPN"
       ],
       "UY": [
+       "Paramount+",
+       "DAZN",
        "DSports"
       ],
       "VE": [
+       "DAZN",
        "DSports",
        "Inter"
       ],
@@ -37437,6 +37471,8 @@
      "time": "14:00",
      "broadcasters": {
       "AR": [
+       "Prime Video",
+       "Paramount+",
        "DSports"
       ],
       "AT": [
@@ -37457,6 +37493,10 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "Paramount+",
+       "DAZN"
       ],
       "ES": [
        "Movistar"
@@ -37511,6 +37551,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Paramount+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -37534,9 +37577,12 @@
        "ESPN"
       ],
       "UY": [
+       "Paramount+",
+       "DAZN",
        "DSports"
       ],
       "VE": [
+       "DAZN",
        "DSports",
        "Inter"
       ],
@@ -37558,6 +37604,8 @@
      "time": "16:15",
      "broadcasters": {
       "AR": [
+       "Prime Video",
+       "Paramount+",
        "DSports"
       ],
       "AT": [
@@ -37583,6 +37631,10 @@
       "DK": [
        "Disney+"
       ],
+      "EC": [
+       "Paramount+",
+       "DAZN"
+      ],
       "EE": [
        "Go3"
       ],
@@ -37642,6 +37694,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Paramount+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -37665,9 +37720,12 @@
        "ESPN"
       ],
       "UY": [
+       "Paramount+",
+       "DAZN",
        "DSports"
       ],
       "VE": [
+       "DAZN",
        "DSports",
        "Inter"
       ],
@@ -37689,6 +37747,8 @@
      "time": "18:30",
      "broadcasters": {
       "AR": [
+       "Prime Video",
+       "Paramount+",
        "DSports"
       ],
       "AT": [
@@ -37711,6 +37771,8 @@
        "Disney+"
       ],
       "EC": [
+       "Paramount+",
+       "DAZN",
        "DSports"
       ],
       "EE": [
@@ -37772,6 +37834,9 @@
       "NZ": [
        "beIN Sports"
       ],
+      "PE": [
+       "Paramount+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -37795,9 +37860,12 @@
        "ESPN"
       ],
       "UY": [
+       "Paramount+",
+       "DAZN",
        "DSports"
       ],
       "VE": [
+       "DAZN",
        "DSports",
        "Inter"
       ],
@@ -41320,7 +41388,8 @@
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -45299,6 +45368,9 @@
       ],
       "CA": [
        "beIN Sports"
+      ],
+      "CY": [
+       "Cablenet Sports"
       ],
       "CZ": [
        "Nova Sport",
