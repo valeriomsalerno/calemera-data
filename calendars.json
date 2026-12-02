@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612022045,
- "generated": "2026-12-02T20:45:20Z",
+ "version": 202612022147,
+ "generated": "2026-12-02T21:47:44Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -61870,7 +61870,7 @@
       "Hearts",
       "Aberdeen"
      ],
-     "provisional": true
+     "time": "20:45"
     },
     {
      "date": "2026-12-30",
@@ -62002,7 +62002,7 @@
       "Rangers",
       "Dundee Utd"
      ],
-     "provisional": true
+     "time": "20:45"
     },
     {
      "date": "2026-12-30",
@@ -62302,7 +62302,7 @@
       "Dundee FC",
       "Celtic"
      ],
-     "provisional": true
+     "time": "20:45"
     },
     {
      "date": "2027-01-09",
@@ -62506,7 +62506,7 @@
       "Kilmarnock",
       "Hibernian"
      ],
-     "provisional": true
+     "time": "20:45"
     },
     {
      "date": "2026-12-30",
