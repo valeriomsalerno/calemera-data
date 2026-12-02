@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612020628,
- "generated": "2026-12-02T06:28:11Z",
+ "version": 202612020729,
+ "generated": "2026-12-02T07:29:23Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17251,6 +17251,9 @@
       "BR": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -17278,6 +17281,9 @@
        "beIN Sports",
        "M Plus Live",
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "HU": [
        "Match 4"
@@ -17315,7 +17321,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -17373,6 +17380,9 @@
       "BR": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -17398,6 +17408,9 @@
       "HK": [
        "beIN Sports",
        "M Plus Live"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "HU": [
        "Match 4"
@@ -17435,7 +17448,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -17502,6 +17516,9 @@
        "TLN",
        "VIVA"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -17528,6 +17545,9 @@
        "beIN Sports",
        "M Plus Live",
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IN": [
        "ZEE5"
@@ -17566,7 +17586,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -17620,6 +17641,9 @@
       "BR": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -17645,6 +17669,9 @@
       "HK": [
        "beIN Sports",
        "M Plus Live"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IN": [
        "ZEE5"
@@ -17679,7 +17706,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -17745,6 +17773,9 @@
        "TLN",
        "VIVA"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -17772,6 +17803,9 @@
        "beIN Sports",
        "M Plus Live",
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "HU": [
        "Match 4"
@@ -17812,7 +17846,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -17872,6 +17907,9 @@
       ],
       "BR": [
        "Disney+"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Oneplay",
@@ -17935,7 +17973,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -17993,6 +18032,9 @@
       "CA": [
        "TLN",
        "VIVA"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Oneplay",
@@ -18068,7 +18110,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -25642,6 +25685,10 @@
       "CY": [
        "Cytavision"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -25700,6 +25747,10 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "TR": [
        "Tabii"
       ],
@@ -25750,6 +25801,10 @@
       ],
       "CY": [
        "Cytavision"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
@@ -25805,6 +25860,10 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "Tabii"
@@ -26043,6 +26102,10 @@
       "CO": [
        "Disney+"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -26098,6 +26161,10 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "TR": [
        "Tabii"
       ],
@@ -26148,6 +26215,10 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
@@ -26204,6 +26275,10 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "TR": [
        "Tabii"
       ],
@@ -26251,6 +26326,10 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DE": [
        "Prime Video"
@@ -26310,6 +26389,10 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "TR": [
        "Tabii"
       ],
@@ -26354,6 +26437,10 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
@@ -26409,6 +26496,10 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "Tabii"
@@ -31876,6 +31967,9 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -31939,6 +32033,9 @@
       "CO": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Canal+",
        "Oneplay"
@@ -31965,7 +32062,8 @@
        "Nova Sports"
       ],
       "HK": [
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
       ],
       "HR": [
        "Arena Sport"
@@ -32001,6 +32099,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -32063,6 +32164,9 @@
       "CO": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Canal+",
        "Oneplay"
@@ -32123,6 +32227,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -32379,6 +32486,9 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -32491,6 +32601,9 @@
        "M Plus Live",
        "Sky"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "HU": [
        "Spiler 1",
        "TV 2"
@@ -32526,6 +32639,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -32640,6 +32756,9 @@
        "M Plus Live",
        "Sky"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "IE": [
        "Sky Sports"
       ],
@@ -32674,6 +32793,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -32744,6 +32866,9 @@
       "CO": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Canal+",
        "Oneplay"
@@ -32774,6 +32899,9 @@
       ],
       "HK": [
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "HU": [
        "Match 4"
@@ -32809,6 +32937,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -32876,6 +33007,9 @@
       "CO": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Canal+",
        "Oneplay"
@@ -32907,6 +33041,9 @@
       ],
       "HK": [
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IL": [
        "Sport 1"
@@ -32942,6 +33079,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -33091,6 +33231,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -36968,6 +37111,9 @@
       "CA": [
        "TSN"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -37036,11 +37182,15 @@
       "PE": [
        "Paramount+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -37099,6 +37249,9 @@
       ],
       "CA": [
        "TSN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
@@ -37161,11 +37314,15 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -37298,7 +37455,8 @@
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -37349,13 +37507,17 @@
        "beIN Sports"
       ],
       "BE": [
-       "DAZN"
+       "DAZN",
+       "Proximus"
       ],
       "BG": [
        "HBO Max"
       ],
       "CA": [
        "TSN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
@@ -37388,7 +37550,8 @@
        "Sky"
       ],
       "HU": [
-       "Spiler 2"
+       "Spiler 2",
+       "TV 2"
       ],
       "IN": [
        "FanCode"
@@ -37425,11 +37588,15 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -37486,6 +37653,9 @@
       ],
       "CA": [
        "TSN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
@@ -37554,11 +37724,15 @@
       "PE": [
        "Paramount+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -37624,6 +37798,9 @@
       "CA": [
        "TSN"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -37697,11 +37874,15 @@
       "PE": [
        "Paramount+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -37763,6 +37944,9 @@
       "CA": [
        "TSN"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -37837,11 +38021,15 @@
       "PE": [
        "Paramount+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -37905,6 +38093,9 @@
       "CA": [
        "TSN"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -37974,11 +38165,15 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -41581,6 +41776,9 @@
       "PE": [
        "Disney+"
       ],
+      "RO": [
+       "Prima Sport"
+      ],
       "SE": [
        "Viaplay"
       ],
@@ -41617,11 +41815,20 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "beIN Sports"
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CH": [
+       "Sky"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -41696,6 +41903,9 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "beIN Sports"
       ],
@@ -41704,6 +41914,9 @@
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CH": [
+       "Sky"
       ],
       "DE": [
        "Sky"
@@ -41757,6 +41970,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -41977,7 +42193,8 @@
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -42101,7 +42318,8 @@
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -42220,7 +42438,8 @@
        "DAZN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -45490,6 +45709,9 @@
       "CA": [
        "beIN Sports"
       ],
+      "CY": [
+       "Cablenet Sports"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -45770,6 +45992,9 @@
       "CA": [
        "beIN Sports"
       ],
+      "CY": [
+       "Cablenet Sports"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -45855,6 +46080,9 @@
       ],
       "CA": [
        "beIN Sports"
+      ],
+      "CY": [
+       "Cablenet Sports"
       ],
       "DK": [
        "Viaplay"
@@ -45947,6 +46175,9 @@
       "CA": [
        "beIN Sports"
       ],
+      "CY": [
+       "Cablenet Sports"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -45964,6 +46195,9 @@
       ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Ligue 1+"
@@ -46027,6 +46261,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CY": [
+       "Cablenet Sports"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -46044,6 +46281,9 @@
       ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Ligue 1+"
@@ -49563,6 +49803,9 @@
       "CH": [
        "Sunrise TV"
       ],
+      "CY": [
+       "Cablenet Sports"
+      ],
       "CZ": [
        "Oneplay"
       ],
@@ -49591,8 +49834,14 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "SI": [
        "Sport TV"
@@ -52300,6 +52549,9 @@
       ],
       "CA": [
        "beIN Sports"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Oneplay"
@@ -66780,6 +67032,8 @@
        "DAZN"
       ],
       "CZ": [
+       "Nova Sport",
+       "Oneplay",
        "DAZN"
       ],
       "DK": [
@@ -66829,6 +67083,10 @@
       ],
       "SI": [
        "DAZN"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "ESPN",
