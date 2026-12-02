@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612020931,
- "generated": "2026-12-02T09:31:40Z",
+ "version": 202612021437,
+ "generated": "2026-12-02T14:37:03Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -46575,6 +46575,9 @@
       "AT": [
        "DAZN"
       ],
+      "CA": [
+       "beIN Sports"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -46601,6 +46604,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "US": [
+       "beIN Sports"
       ],
       "UY": [
        "Disney+"
