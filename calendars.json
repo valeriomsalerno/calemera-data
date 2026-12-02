@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612020729,
- "generated": "2026-12-02T07:29:23Z",
+ "version": 202612020830,
+ "generated": "2026-12-02T08:30:18Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -25789,6 +25789,9 @@
       ],
       "BE": [
        "Proximus"
+      ],
+      "BG": [
+       "HBO Max"
       ],
       "BR": [
        "HBO Max"
