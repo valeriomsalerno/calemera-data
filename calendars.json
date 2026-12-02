@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612020525,
- "generated": "2026-12-02T05:25:57Z",
+ "version": 202612020539,
+ "generated": "2026-12-02T05:39:18Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -72206,7 +72206,8 @@
      "time": "23:00",
      "broadcasters": {
       "US": [
-       "KJZZ-TV (Utah)"
+       "KJZZ-TV (Utah)",
+       "MyMi (Milwaukee)"
       ]
      }
     },
@@ -72444,7 +72445,12 @@
       "Milwaukee Bucks",
       "Toronto Raptors"
      ],
-     "time": "02:00"
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "MyMi (Milwaukee)"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
