@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612022147,
- "generated": "2026-12-02T21:47:44Z",
+ "version": 202612022350,
+ "generated": "2026-12-02T23:50:06Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -25685,7 +25685,8 @@
        "HBO Max"
       ],
       "CH": [
-       "Canal+"
+       "Canal+",
+       "Sunrise TV"
       ],
       "CO": [
        "Disney+"
@@ -25714,6 +25715,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "HK": [
+       "beIN Sports"
       ],
       "HR": [
        "Arena Sport"
@@ -25807,6 +25811,9 @@
       "CA": [
        "OneSoccer"
       ],
+      "CH": [
+       "Sunrise TV"
+      ],
       "CO": [
        "Disney+"
       ],
@@ -25834,6 +25841,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "HK": [
+       "beIN Sports"
       ],
       "HR": [
        "Arena Sport"
@@ -25883,7 +25893,8 @@
        "Tabii"
       ],
       "US": [
-       "Paramount+"
+       "Paramount+",
+       "TUDN"
       ],
       "UY": [
        "Disney+"
@@ -25939,6 +25950,9 @@
       "GB": [
        "TNT Sports"
       ],
+      "HK": [
+       "beIN Sports"
+      ],
       "HR": [
        "Arena Sport"
       ],
@@ -25977,6 +25991,7 @@
        "Viaplay"
       ],
       "TR": [
+       "Digi Sport",
        "Tabii",
        "TRT 1"
       ],
@@ -26033,6 +26048,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "HK": [
+       "beIN Sports"
       ],
       "HR": [
        "Arena Sport"
@@ -26113,6 +26131,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CH": [
+       "Sunrise TV"
+      ],
       "CO": [
        "Disney+"
       ],
@@ -26137,6 +26158,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "HK": [
+       "beIN Sports"
       ],
       "HR": [
        "Arena Sport"
@@ -26225,7 +26249,8 @@
        "HBO Max"
       ],
       "CH": [
-       "Canal+"
+       "Canal+",
+       "Sunrise TV"
       ],
       "CO": [
        "Disney+"
@@ -26251,6 +26276,9 @@
       ],
       "GB": [
        "Prime Video"
+      ],
+      "HK": [
+       "beIN Sports"
       ],
       "HR": [
        "Arena Sport"
@@ -26300,7 +26328,9 @@
        "Tabii"
       ],
       "US": [
-       "Paramount+"
+       "Paramount+",
+       "TUDN",
+       "UniMas"
       ],
       "UY": [
        "Disney+"
@@ -26336,7 +26366,8 @@
        "Proximus"
       ],
       "BG": [
-       "BNT 1"
+       "BNT 1",
+       "BNT News App"
       ],
       "BR": [
        "HBO Max"
@@ -26365,6 +26396,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "HK": [
+       "beIN Sports"
       ],
       "HR": [
        "Arena Sport"
@@ -26474,6 +26508,9 @@
       "GB": [
        "TNT Sports"
       ],
+      "HK": [
+       "beIN Sports"
+      ],
       "HR": [
        "Arena Sport"
       ],
@@ -26580,6 +26617,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "HK": [
+       "beIN Sports"
       ],
       "HR": [
        "Arena Sport"
@@ -26855,6 +26895,10 @@
       "AU": [
        "Paramount+",
        "Stan Sport"
+      ],
+      "CH": [
+       "Play RTS",
+       "RTS 2"
       ],
       "CO": [
        "Disney+"
@@ -28506,6 +28550,10 @@
       ],
       "AU": [
        "Stan Sport"
+      ],
+      "CH": [
+       "Play RTS",
+       "RTS 2"
       ],
       "DK": [
        "Disney+"
@@ -55768,6 +55816,7 @@
        "Movistar"
       ],
       "FR": [
+       "DAZN",
        "New World TV"
       ],
       "HU": [
