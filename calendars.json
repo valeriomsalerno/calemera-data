@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612020311,
- "generated": "2026-12-02T03:11:52Z",
+ "version": 202612020325,
+ "generated": "2026-12-02T03:25:04Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -30570,6 +30570,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SI": [
+       "Arena Sport"
+      ],
       "SK": [
        "Voyo"
       ],
@@ -30604,6 +30607,9 @@
       ],
       "AU": [
        "Stan Sport"
+      ],
+      "BG": [
+       "Diema Sport"
       ],
       "BR": [
        "Disney+"
@@ -30734,6 +30740,9 @@
       ],
       "AU": [
        "Stan Sport"
+      ],
+      "BG": [
+       "Diema Sport"
       ],
       "BR": [
        "Disney+"
@@ -36168,7 +36177,8 @@
        "Go3"
       ],
       "ES": [
-       "Movistar"
+       "Movistar",
+       "Orange Futbol"
       ],
       "FR": [
        "DAZN"
@@ -36185,6 +36195,9 @@
       "HU": [
        "Spiler 2",
        "TV 2"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IT": [
        "DAZN"
@@ -36317,6 +36330,9 @@
       "HU": [
        "Spiler 2",
        "TV 2"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IT": [
        "DAZN"
