@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030408,
- "generated": "2026-12-03T04:08:31Z",
+ "version": 202612030457,
+ "generated": "2026-12-03T04:57:36Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -25844,6 +25844,9 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
       ],
@@ -25952,6 +25955,9 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
       ],
@@ -26050,6 +26056,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
       ],
       "HK": [
        "beIN Sports"
@@ -26160,6 +26169,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
       ],
       "HK": [
        "beIN Sports"
@@ -26278,6 +26290,9 @@
       ],
       "GB": [
        "Prime Video"
+      ],
+      "GR": [
+       "Magenta Sport"
       ],
       "HK": [
        "beIN Sports"
@@ -26399,6 +26414,9 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
       ],
@@ -26510,6 +26528,9 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
       ],
@@ -26518,6 +26539,9 @@
       ],
       "HU": [
        "RTL"
+      ],
+      "IL": [
+       "Sport 5 Max"
       ],
       "IN": [
        "JioTV app",
@@ -26699,11 +26723,24 @@
        "Paramount+",
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BG": [
+       "BTV",
+       "Voyo"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
       "CO": [
        "Disney+"
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -26720,21 +26757,43 @@
       "HU": [
        "RTL"
       ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
       ],
       "MX": [
        "FOX"
       ],
+      "NO": [
+       "TV 2"
+      ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN",
        "Live Mode"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -26744,6 +26803,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -26766,11 +26828,27 @@
        "Paramount+",
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BG": [
+       "Ring",
+       "Voyo"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
+      "CH": [
+       "Canal+"
+      ],
       "CO": [
        "Disney+"
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -26787,20 +26865,42 @@
       "HU": [
        "RTL"
       ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
       ],
       "MX": [
        "TNT Sports"
       ],
+      "NO": [
+       "TV 2"
+      ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -26810,6 +26910,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -26832,11 +26935,24 @@
        "Paramount+",
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BG": [
+       "BTV",
+       "Voyo"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
       "CO": [
        "Disney+"
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -26850,23 +26966,48 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "MEGA"
+      ],
       "HU": [
        "RTL"
+      ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
       ],
       "IT": [
        "Sky"
       ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
+      ],
       "MX": [
        "FOX"
+      ],
+      "NO": [
+       "TV 2"
       ],
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -26876,6 +27017,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -26898,6 +27042,15 @@
        "Paramount+",
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BG": [
+       "Voyo"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
       "CH": [
        "Play RTS",
        "RTS 2"
@@ -26907,6 +27060,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -26920,20 +27076,45 @@
       "HU": [
        "RTL"
       ],
+      "IL": [
+       "Sport 5 Max"
+      ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
+      ],
       "IT": [
        "Amazon Prime"
+      ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
       ],
       "MX": [
        "FOX"
       ],
+      "NO": [
+       "TV 2"
+      ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -26943,6 +27124,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -26964,6 +27148,12 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
       "CL": [
        "Disney+"
       ],
@@ -26972,6 +27162,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -26985,19 +27178,39 @@
       "HU": [
        "RTL"
       ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NO": [
+       "TV 2"
       ],
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Digi Sport"
       ],
       "SE": [
        "Viaplay"
       ],
       "TR": [
+       "Tabii",
        "TRT 1"
       ],
       "US": [
@@ -27008,6 +27221,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -27030,11 +27246,24 @@
        "Paramount+",
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BG": [
+       "Ring",
+       "Voyo"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
       "CO": [
        "Disney+"
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -27048,8 +27277,21 @@
       "HU": [
        "RTL"
       ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
+      ],
+      "NO": [
+       "TV 2"
       ],
       "PE": [
        "Disney+"
@@ -27057,8 +27299,14 @@
       "PT": [
        "Sport TV"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -27068,6 +27316,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -27089,6 +27340,12 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
       "CL": [
        "Disney+"
       ],
@@ -27097,6 +27354,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -27113,20 +27373,42 @@
       "HU": [
        "RTL"
       ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
       ],
       "MX": [
        "FOX"
       ],
+      "NO": [
+       "TV 2"
+      ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -27158,11 +27440,20 @@
        "Paramount+",
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
       "CO": [
        "Disney+"
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -27176,20 +27467,42 @@
       "HU": [
        "RTL"
       ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
       ],
       "MX": [
        "TNT Sports"
       ],
+      "NO": [
+       "TV 2"
+      ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -27220,6 +27533,12 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus"
+      ],
+      "BR": [
+       "HBO Max"
+      ],
       "CL": [
        "Disney+"
       ],
@@ -27228,6 +27547,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -27244,20 +27566,42 @@
       "HU": [
        "RTL"
       ],
+      "IN": [
+       "JioTV app",
+       "Sony LIV"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
+      ],
+      "LT": [
+       "Go3"
       ],
       "MX": [
        "FOX"
       ],
+      "NO": [
+       "TV 2"
+      ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -27267,6 +27611,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -37488,6 +37835,9 @@
       "HU": [
        "Spiler 2",
        "TV 2"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IN": [
        "FanCode"
