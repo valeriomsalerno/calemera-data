@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030305,
- "generated": "2026-12-03T03:05:10Z",
+ "version": 202612030322,
+ "generated": "2026-12-03T03:22:17Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -106228,6 +106228,195 @@
     },
     {
      "date": "2027-08-04",
+     "title": {
+      "it": "Detroit Tigers – Chicago White Sox",
+      "en": "Detroit Tigers – Chicago White Sox"
+     },
+     "teams": [
+      "Detroit Tigers",
+      "Chicago White Sox"
+     ]
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Philadelphia Phillies – St. Louis Cardinals",
+      "en": "Philadelphia Phillies – St. Louis Cardinals"
+     },
+     "teams": [
+      "Philadelphia Phillies",
+      "St. Louis Cardinals"
+     ],
+     "time": "00:05"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Baltimore Orioles – Toronto Blue Jays",
+      "en": "Baltimore Orioles – Toronto Blue Jays"
+     },
+     "teams": [
+      "Baltimore Orioles",
+      "Toronto Blue Jays"
+     ],
+     "time": "00:35"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Cincinnati Reds – New York Mets",
+      "en": "Cincinnati Reds – New York Mets"
+     },
+     "teams": [
+      "Cincinnati Reds",
+      "New York Mets"
+     ],
+     "time": "00:40"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Miami Marlins – Athletics",
+      "en": "Miami Marlins – Athletics"
+     },
+     "teams": [
+      "Miami Marlins",
+      "Athletics"
+     ],
+     "time": "00:40"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Washington Nationals – Pittsburgh Pirates",
+      "en": "Washington Nationals – Pittsburgh Pirates"
+     },
+     "teams": [
+      "Washington Nationals",
+      "Pittsburgh Pirates"
+     ],
+     "time": "00:45"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "New York Yankees – Minnesota Twins",
+      "en": "New York Yankees – Minnesota Twins"
+     },
+     "teams": [
+      "New York Yankees",
+      "Minnesota Twins"
+     ],
+     "time": "01:05"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Atlanta Braves – Seattle Mariners",
+      "en": "Atlanta Braves – Seattle Mariners"
+     },
+     "teams": [
+      "Atlanta Braves",
+      "Seattle Mariners"
+     ],
+     "time": "01:15"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Kansas City Royals – Colorado Rockies",
+      "en": "Kansas City Royals – Colorado Rockies"
+     },
+     "teams": [
+      "Kansas City Royals",
+      "Colorado Rockies"
+     ],
+     "time": "01:40"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Miami Marlins – Athletics",
+      "en": "Miami Marlins – Athletics"
+     },
+     "teams": [
+      "Miami Marlins",
+      "Athletics"
+     ],
+     "time": "18:10"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Baltimore Orioles – Toronto Blue Jays",
+      "en": "Baltimore Orioles – Toronto Blue Jays"
+     },
+     "teams": [
+      "Baltimore Orioles",
+      "Toronto Blue Jays"
+     ],
+     "time": "18:35"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Washington Nationals – Pittsburgh Pirates",
+      "en": "Washington Nationals – Pittsburgh Pirates"
+     },
+     "teams": [
+      "Washington Nationals",
+      "Pittsburgh Pirates"
+     ],
+     "time": "19:05"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "New York Yankees – Minnesota Twins",
+      "en": "New York Yankees – Minnesota Twins"
+     },
+     "teams": [
+      "New York Yankees",
+      "Minnesota Twins"
+     ],
+     "time": "19:35"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Kansas City Royals – Colorado Rockies",
+      "en": "Kansas City Royals – Colorado Rockies"
+     },
+     "teams": [
+      "Kansas City Royals",
+      "Colorado Rockies"
+     ],
+     "time": "20:10"
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Cleveland Guardians – Texas Rangers",
+      "en": "Cleveland Guardians – Texas Rangers"
+     },
+     "teams": [
+      "Cleveland Guardians",
+      "Texas Rangers"
+     ]
+    },
+    {
+     "date": "2027-08-05",
+     "title": {
+      "it": "Los Angeles Dodgers – Houston Astros",
+      "en": "Los Angeles Dodgers – Houston Astros"
+     },
+     "teams": [
+      "Los Angeles Dodgers",
+      "Houston Astros"
+     ]
+    },
+    {
+     "date": "2027-08-05",
      "title": {
       "it": "Detroit Tigers – Chicago White Sox",
       "en": "Detroit Tigers – Chicago White Sox"
