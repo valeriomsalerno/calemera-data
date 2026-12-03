@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030051,
- "generated": "2026-12-03T00:51:50Z",
+ "version": 202612030152,
+ "generated": "2026-12-03T01:52:38Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -73236,6 +73236,14 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "US": [
        "Peacock",
        "NBCSN",
