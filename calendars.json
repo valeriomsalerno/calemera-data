@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612031204,
- "generated": "2026-12-03T12:04:36Z",
+ "version": 202612031305,
+ "generated": "2026-12-03T13:05:48Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -38250,6 +38250,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "CA": [
        "TSN"
       ],
@@ -38318,7 +38321,8 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -50795,6 +50799,9 @@
       "CH": [
        "Sunrise TV"
       ],
+      "CO": [
+       "ESPN"
+      ],
       "CZ": [
        "Oneplay"
       ],
@@ -50825,7 +50832,8 @@
        "ESPN"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Polsat Sport"
