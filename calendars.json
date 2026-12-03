@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030322,
- "generated": "2026-12-03T03:22:17Z",
+ "version": 202612030356,
+ "generated": "2026-12-03T03:56:39Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -63932,6 +63932,18 @@
        "Apple TV"
       ]
      }
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "FC Dallas – St. Louis CITY SC",
+      "en": "FC Dallas – St. Louis CITY SC"
+     },
+     "teams": [
+      "FC Dallas",
+      "St. Louis CITY SC"
+     ],
+     "time": "21:30"
     }
    ],
    "sport": {
