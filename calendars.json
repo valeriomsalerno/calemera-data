@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030530,
- "generated": "2026-12-03T05:30:14Z",
+ "version": 202612030558,
+ "generated": "2026-12-03T05:58:31Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -16996,6 +16996,9 @@
        "Disney+",
        "ESPN"
       ],
+      "CH": [
+       "Sunrise TV"
+      ],
       "CY": [
        "Cytavision"
       ],
@@ -17031,6 +17034,9 @@
       ],
       "HU": [
        "Match 4"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IN": [
        "ZEE5"
@@ -17124,6 +17130,9 @@
       "BR": [
        "Disney+",
        "SportyNet"
+      ],
+      "CH": [
+       "Sunrise TV"
       ],
       "CY": [
        "Cytavision"
@@ -17288,6 +17297,9 @@
       ],
       "HU": [
        "Match 4"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IN": [
        "ZEE5"
@@ -17940,6 +17952,9 @@
       ],
       "HR": [
        "Arena Sport"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IN": [
        "ZEE5"
@@ -32540,7 +32555,8 @@
        "Voyo"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "US": [
        "NBC",
@@ -32936,7 +32952,8 @@
        "Voyo"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "TW": [
        "ELTA Sports"
@@ -33070,6 +33087,9 @@
       ],
       "NO": [
        "Viaplay"
+      ],
+      "NZ": [
+       "Sky"
       ],
       "PE": [
        "Disney+"
@@ -33224,6 +33244,9 @@
       ],
       "NO": [
        "Viaplay"
+      ],
+      "NZ": [
+       "Sky"
       ],
       "PE": [
        "Disney+"
@@ -37974,6 +37997,9 @@
        "Spiler 2",
        "TV 2"
       ],
+      "IL": [
+       "ONE Sport"
+      ],
       "IN": [
        "FanCode"
       ],
@@ -38104,6 +38130,9 @@
       "HU": [
        "Spiler 2",
        "TV 2"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IN": [
        "FanCode"
@@ -46499,7 +46528,8 @@
        "Voyo"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "US": [
        "beIN Sports"
@@ -46600,7 +46630,8 @@
        "Voyo"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "US": [
        "beIN Sports"
@@ -46694,7 +46725,8 @@
        "Voyo"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "US": [
        "beIN Sports"
@@ -46876,7 +46908,8 @@
        "Viaplay"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "US": [
        "beIN Sports"
@@ -50467,6 +50500,13 @@
       "GR": [
        "Nova Sports"
       ],
+      "IN": [
+       "Eurosport",
+       "JioTV app"
+      ],
+      "JP": [
+       "U-NEXT"
+      ],
       "MX": [
        "Disney+",
        "ESPN"
@@ -50558,6 +50598,13 @@
       ],
       "GR": [
        "Nova Sports"
+      ],
+      "IN": [
+       "Eurosport",
+       "JioTV app"
+      ],
+      "JP": [
+       "U-NEXT"
       ],
       "MX": [
        "Disney+",
@@ -53454,7 +53501,8 @@
        "Kanal1"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "US": [
        "beIN Sports"
@@ -56306,7 +56354,8 @@
        "Go3"
       ],
       "FR": [
-       "DAZN"
+       "DAZN",
+       "New World TV"
       ],
       "IN": [
        "FanCode"
