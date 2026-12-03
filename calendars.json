@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030659,
- "generated": "2026-12-03T06:59:18Z",
+ "version": 202612030900,
+ "generated": "2026-12-03T09:00:29Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -26763,6 +26763,10 @@
       "CO": [
        "Disney+"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -26819,6 +26823,10 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "TR": [
        "Tabii"
       ],
@@ -26870,6 +26878,10 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
@@ -26926,6 +26938,10 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "TR": [
        "Tabii"
       ],
@@ -26974,6 +26990,10 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
@@ -27033,6 +27053,10 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "TR": [
        "Tabii"
       ],
@@ -27084,6 +27108,10 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
@@ -27139,6 +27167,10 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "Tabii"
@@ -27286,6 +27318,10 @@
       "CO": [
        "Disney+"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -27331,6 +27367,10 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "Tabii"
@@ -27476,6 +27516,10 @@
       "CO": [
        "Disney+"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -27527,6 +27571,10 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "Tabii"
@@ -34129,6 +34177,9 @@
       "ES": [
        "DAZN"
       ],
+      "FI": [
+       "Viaplay"
+      ],
       "FR": [
        "Canal+"
       ],
@@ -34144,6 +34195,12 @@
       ],
       "MX": [
        "TNT Sports"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
       ],
       "PE": [
        "Disney+"
@@ -34195,8 +34252,14 @@
       "CZ": [
        "Canal+"
       ],
+      "DK": [
+       "Viaplay"
+      ],
       "ES": [
        "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
       ],
       "FR": [
        "Canal+"
@@ -34213,6 +34276,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "NO": [
+       "Viaplay"
       ],
       "PE": [
        "Disney+"
@@ -68021,6 +68087,8 @@
        "DAZN"
       ],
       "CZ": [
+       "Nova Sport",
+       "Oneplay",
        "DAZN"
       ],
       "DK": [
@@ -68068,6 +68136,10 @@
       ],
       "SI": [
        "DAZN"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "Fox (regional)"
@@ -68616,6 +68688,8 @@
        "DAZN"
       ],
       "CZ": [
+       "Nova Sport",
+       "Oneplay",
        "DAZN"
       ],
       "DK": [
@@ -68663,6 +68737,10 @@
       ],
       "SI": [
        "DAZN"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "CBS (regional)"
