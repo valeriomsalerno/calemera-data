@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612031305,
- "generated": "2026-12-03T13:05:48Z",
+ "version": 202612031509,
+ "generated": "2026-12-03T15:09:17Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -25884,6 +25884,10 @@
       "HU": [
        "RTL"
       ],
+      "IE": [
+       "Virgin Media Player",
+       "Virgin Media Two"
+      ],
       "IN": [
        "JioTV app",
        "Sony LIV"
@@ -26330,6 +26334,10 @@
       ],
       "HU": [
        "RTL"
+      ],
+      "IE": [
+       "Virgin Media Player",
+       "Virgin Media Two"
       ],
       "IN": [
        "JioTV app",
@@ -26788,6 +26796,10 @@
       ],
       "HU": [
        "RTL"
+      ],
+      "IE": [
+       "Virgin Media Player",
+       "Virgin Media Two"
       ],
       "IN": [
        "JioTV app",
@@ -27340,6 +27352,10 @@
       ],
       "HU": [
        "RTL"
+      ],
+      "IE": [
+       "Virgin Media Player",
+       "Virgin Media Two"
       ],
       "IN": [
        "JioTV app",
@@ -33345,7 +33361,8 @@
        "Sky"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -38462,7 +38479,11 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "PL": [
+       "Canal+"
       ],
       "PT": [
        "DAZN"
@@ -56530,6 +56551,9 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "BandSports"
+      ],
       "CZ": [
        "Oneplay",
        "Strike"
@@ -56543,6 +56567,9 @@
       "FR": [
        "DAZN",
        "New World TV"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "HU": [
        "Spiler 2",
