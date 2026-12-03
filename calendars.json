@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612031003,
- "generated": "2026-12-03T10:03:09Z",
+ "version": 202612031103,
+ "generated": "2026-12-03T11:03:57Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -38098,6 +38098,7 @@
        "HBO Max"
       ],
       "BR": [
+       "CazeTV",
        "SportyNet"
       ],
       "CA": [
@@ -39453,6 +39454,9 @@
       "MX": [
        "Sky"
       ],
+      "NO": [
+       "Viaplay"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -39495,6 +39499,9 @@
       "MX": [
        "Sky"
       ],
+      "NO": [
+       "Viaplay"
+      ],
       "PT": [
        "DAZN"
       ],
@@ -39536,6 +39543,9 @@
       ],
       "MX": [
        "Sky"
+      ],
+      "NO": [
+       "Viaplay"
       ],
       "PT": [
        "DAZN"
@@ -56775,6 +56785,9 @@
      "time": "12:40",
      "broadcasters": {
       "MX": [
+       "FOX"
+      ],
+      "US": [
        "FOX"
       ]
      }
