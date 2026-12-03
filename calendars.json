@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612031916,
- "generated": "2026-12-03T19:16:17Z",
+ "version": 202612032017,
+ "generated": "2026-12-03T20:17:48Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -34353,7 +34353,76 @@
       "Arsenal",
       "Bournemouth"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "CZ": [
+       "Canal+"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "IN": [
+       "JioStar",
+       "JioTV app"
+      ],
+      "JP": [
+       "U-NEXT"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "TR": [
+       "beIN Sports"
+      ],
+      "US": [
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -34365,7 +34434,76 @@
       "Sunderland",
       "Nottingham Forest"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "CZ": [
+       "Canal+"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "IN": [
+       "JioStar",
+       "JioTV app"
+      ],
+      "JP": [
+       "U-NEXT"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "TR": [
+       "beIN Sports"
+      ],
+      "US": [
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -34377,7 +34515,79 @@
       "Coventry",
       "Aston Villa"
      ],
-     "time": "17:30"
+     "time": "17:30",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "CZ": [
+       "Canal+"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "Sky Sports"
+      ],
+      "IN": [
+       "JioStar",
+       "JioTV app"
+      ],
+      "JP": [
+       "U-NEXT"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "TR": [
+       "beIN Sports"
+      ],
+      "US": [
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -34389,7 +34599,70 @@
       "Crystal Palace",
       "Manchester United"
      ],
-     "time": "20:00"
+     "time": "20:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "CZ": [
+       "Canal+"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
+      ],
+      "IN": [
+       "JioStar",
+       "JioTV app"
+      ],
+      "JP": [
+       "U-NEXT"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "TR": [
+       "beIN Sports"
+      ],
+      "US": [
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-14",
@@ -34773,7 +35046,76 @@
       "Brighton",
       "Everton"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "CZ": [
+       "Canal+"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "FR": [
+       "Canal+"
+      ],
+      "IN": [
+       "JioStar",
+       "JioTV app"
+      ],
+      "JP": [
+       "U-NEXT"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
+      "NL": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "RO": [
+       "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "TR": [
+       "beIN Sports"
+      ],
+      "US": [
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-01",
