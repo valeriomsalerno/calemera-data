@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030152,
- "generated": "2026-12-03T01:52:38Z",
+ "version": 202612030305,
+ "generated": "2026-12-03T03:05:10Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -63544,6 +63544,206 @@
       "FC Cincinnati"
      ],
      "time": "18:00",
+     "broadcasters": {
+      "US": [
+       "Apple TV"
+      ],
+      "GB": [
+       "Apple TV"
+      ],
+      "AT": [
+       "Apple TV"
+      ],
+      "BE": [
+       "Apple TV"
+      ],
+      "BG": [
+       "Apple TV"
+      ],
+      "HR": [
+       "Apple TV"
+      ],
+      "CY": [
+       "Apple TV"
+      ],
+      "CZ": [
+       "Apple TV"
+      ],
+      "DK": [
+       "Apple TV"
+      ],
+      "EE": [
+       "Apple TV"
+      ],
+      "FI": [
+       "Apple TV"
+      ],
+      "FR": [
+       "Apple TV"
+      ],
+      "DE": [
+       "Apple TV"
+      ],
+      "GR": [
+       "Apple TV"
+      ],
+      "HU": [
+       "Apple TV"
+      ],
+      "IE": [
+       "Apple TV"
+      ],
+      "IT": [
+       "Apple TV"
+      ],
+      "LV": [
+       "Apple TV"
+      ],
+      "LT": [
+       "Apple TV"
+      ],
+      "LU": [
+       "Apple TV"
+      ],
+      "MT": [
+       "Apple TV"
+      ],
+      "NL": [
+       "Apple TV"
+      ],
+      "PL": [
+       "Apple TV"
+      ],
+      "PT": [
+       "Apple TV"
+      ],
+      "RO": [
+       "Apple TV"
+      ],
+      "SK": [
+       "Apple TV"
+      ],
+      "SI": [
+       "Apple TV"
+      ],
+      "ES": [
+       "Apple TV"
+      ],
+      "SE": [
+       "Apple TV"
+      ],
+      "CA": [
+       "Apple TV"
+      ],
+      "MX": [
+       "Apple TV"
+      ],
+      "BR": [
+       "Apple TV"
+      ],
+      "AR": [
+       "Apple TV"
+      ],
+      "CO": [
+       "Apple TV"
+      ],
+      "CL": [
+       "Apple TV"
+      ],
+      "PE": [
+       "Apple TV"
+      ],
+      "BO": [
+       "Apple TV"
+      ],
+      "UY": [
+       "Apple TV"
+      ],
+      "PY": [
+       "Apple TV"
+      ],
+      "EC": [
+       "Apple TV"
+      ],
+      "VE": [
+       "Apple TV"
+      ],
+      "CR": [
+       "Apple TV"
+      ],
+      "PA": [
+       "Apple TV"
+      ],
+      "DO": [
+       "Apple TV"
+      ],
+      "GT": [
+       "Apple TV"
+      ],
+      "JP": [
+       "Apple TV"
+      ],
+      "KR": [
+       "Apple TV"
+      ],
+      "AU": [
+       "Apple TV"
+      ],
+      "NZ": [
+       "Apple TV"
+      ],
+      "IN": [
+       "Apple TV"
+      ],
+      "SG": [
+       "Apple TV"
+      ],
+      "HK": [
+       "Apple TV"
+      ],
+      "TW": [
+       "Apple TV"
+      ],
+      "ID": [
+       "Apple TV"
+      ],
+      "PH": [
+       "Apple TV"
+      ],
+      "TR": [
+       "Apple TV"
+      ],
+      "AE": [
+       "Apple TV"
+      ],
+      "SA": [
+       "Apple TV"
+      ],
+      "IL": [
+       "Apple TV"
+      ],
+      "ZA": [
+       "Apple TV"
+      ],
+      "CH": [
+       "Apple TV"
+      ],
+      "NO": [
+       "Apple TV"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "title": {
+      "it": "New England Revolution – Columbus Crew",
+      "en": "New England Revolution – Columbus Crew"
+     },
+     "teams": [
+      "New England Revolution",
+      "Columbus Crew"
+     ],
+     "time": "01:30",
      "broadcasters": {
       "US": [
        "Apple TV"
