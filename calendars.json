@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612032017,
- "generated": "2026-12-03T20:17:48Z",
+ "version": 202612032130,
+ "generated": "2026-12-03T21:30:57Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -78472,7 +78472,12 @@
       "Indiana Pacers",
       "Chicago Bulls"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND (Indiana)"
+      ]
+     }
     },
     {
      "date": "2027-01-27",
@@ -81543,8 +81548,7 @@
      "broadcasters": {
       "US": [
        "KUNP 16 (Portland)",
-       "BlazerVision (Portland)",
-       "DAZN IND (Indiana)"
+       "BlazerVision (Portland)"
       ]
      }
     },
@@ -81755,7 +81759,8 @@
      "time": "02:00",
      "broadcasters": {
       "US": [
-       "DAZN MIN (Minnesota)"
+       "DAZN MIN (Minnesota)",
+       "DAZN IND (Indiana)"
       ]
      }
     },
