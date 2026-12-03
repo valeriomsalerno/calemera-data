@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612031814,
- "generated": "2026-12-03T18:14:44Z",
+ "version": 202612031916,
+ "generated": "2026-12-03T19:16:17Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -33015,6 +33015,7 @@
       ],
       "CZ": [
        "Canal+",
+       "Nova",
        "Oneplay"
       ],
       "DK": [
@@ -38596,6 +38597,9 @@
        "Spiler 2",
        "TV 2"
       ],
+      "IL": [
+       "ONE Sport"
+      ],
       "IN": [
        "FanCode"
       ],
@@ -42869,6 +42873,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "RO": [
        "Prima Sport"
       ],
@@ -43062,6 +43069,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Viaplay"
@@ -43260,6 +43270,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "RO": [
        "Digi Sport",
@@ -56676,6 +56689,9 @@
       ],
       "FR": [
        "DAZN"
+      ],
+      "HK": [
+       "HOY TV"
       ],
       "IN": [
        "FanCode"
@@ -110440,6 +110456,7 @@
        "9Go!"
       ],
       "CA": [
+       "SN+",
        "TVA Sports"
       ],
       "CZ": [
