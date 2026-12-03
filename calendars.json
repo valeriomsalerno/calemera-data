@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612022350,
- "generated": "2026-12-02T23:50:06Z",
+ "version": 202612030051,
+ "generated": "2026-12-03T00:51:50Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17152,7 +17152,8 @@
       ],
       "HK": [
        "beIN Sports",
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
       ],
       "HR": [
        "Arena Sport"
@@ -18199,7 +18200,8 @@
       ],
       "HK": [
        "beIN Sports",
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
       ],
       "HR": [
        "Arena Sport"
@@ -73108,6 +73110,14 @@
      ],
      "time": "21:30",
      "broadcasters": {
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "US": [
        "Arizona's Family 3TV (Phoenix)",
        "Suns Live (Phoenix)"
