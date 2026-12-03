@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030610,
- "generated": "2026-12-03T06:10:06Z",
+ "version": 202612030659,
+ "generated": "2026-12-03T06:59:18Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17428,6 +17428,9 @@
       "HU": [
        "Match 4"
       ],
+      "IL": [
+       "ONE Sport"
+      ],
       "IN": [
        "ZEE5"
       ],
@@ -17561,6 +17564,9 @@
       ],
       "HR": [
        "Arena Sport"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IN": [
        "ZEE5"
@@ -18221,6 +18227,9 @@
       "HR": [
        "Arena Sport"
       ],
+      "IL": [
+       "Sport 3"
+      ],
       "IN": [
        "ZEE5"
       ],
@@ -18260,6 +18269,9 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "SK": [
        "Sport 1",
@@ -29764,6 +29776,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -29782,11 +29797,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -29802,6 +29826,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -29820,11 +29847,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -29840,6 +29876,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -29858,11 +29897,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -29878,6 +29926,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -29896,11 +29947,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -29916,6 +29976,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -29934,11 +29997,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -29954,6 +30026,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -29972,6 +30047,9 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
@@ -29980,6 +30058,12 @@
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -29995,6 +30079,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30013,11 +30100,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30033,6 +30129,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30051,11 +30150,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30071,6 +30179,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30089,11 +30200,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30109,6 +30229,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30127,11 +30250,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30147,6 +30279,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30165,11 +30300,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30197,6 +30341,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30215,11 +30362,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30235,6 +30391,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30253,11 +30412,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30285,6 +30453,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30303,11 +30474,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30323,6 +30503,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -30341,11 +30524,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -30361,6 +30553,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "AT": [
        "RTL"
       ],
@@ -30388,11 +30583,20 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "Disney+"
+      ],
       "SE": [
        "Disney+"
       ],
       "US": [
        "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     }
@@ -33392,6 +33596,9 @@
       "NO": [
        "Viaplay"
       ],
+      "NZ": [
+       "Sky"
+      ],
       "PE": [
        "Disney+"
       ],
@@ -33556,7 +33763,8 @@
        "Voyo"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "US": [
        "NBC"
@@ -47126,6 +47334,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "beIN Sports"
+      ],
       "CY": [
        "Cablenet Sports"
       ],
@@ -47221,6 +47432,9 @@
       "CA": [
        "beIN Sports"
       ],
+      "CY": [
+       "Cablenet Sports"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -47246,6 +47460,9 @@
       ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Ligue 1+"
@@ -47285,7 +47502,8 @@
        "Voyo"
       ],
       "TR": [
-       "beIN Sports"
+       "beIN Sports",
+       "Digi Sport"
       ],
       "US": [
        "beIN Sports"
@@ -50726,6 +50944,13 @@
       ],
       "IL": [
        "Sport 4"
+      ],
+      "IN": [
+       "Eurosport",
+       "JioTV app"
+      ],
+      "JP": [
+       "U-NEXT"
       ],
       "MX": [
        "Disney+",
