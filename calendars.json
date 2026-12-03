@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030900,
- "generated": "2026-12-03T09:00:29Z",
+ "version": 202612031003,
+ "generated": "2026-12-03T10:03:09Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -34174,6 +34174,9 @@
       "CZ": [
        "Canal+"
       ],
+      "DK": [
+       "Viaplay"
+      ],
       "ES": [
        "DAZN"
       ],
@@ -34276,6 +34279,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "NL": [
+       "Viaplay"
       ],
       "NO": [
        "Viaplay"
@@ -37953,6 +37959,9 @@
       ],
       "BO": [
        "ESPN"
+      ],
+      "BR": [
+       "CazeTV"
       ],
       "CA": [
        "TSN"
