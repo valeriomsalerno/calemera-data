@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612032130,
- "generated": "2026-12-03T21:30:57Z",
+ "version": 202612032233,
+ "generated": "2026-12-03T22:33:10Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -78737,8 +78737,7 @@
      "time": "01:00",
      "broadcasters": {
       "US": [
-       "Spectrum Sports Net (Los Angeles)",
-       "DAZN IND (Indiana)"
+       "Spectrum Sports Net (Los Angeles)"
       ]
      }
     },
@@ -82485,7 +82484,12 @@
       "Orlando Magic",
       "Indiana Pacers"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND (Indiana)"
+      ]
+     }
     },
     {
      "date": "2027-03-05",
@@ -83319,7 +83323,8 @@
      "time": "01:00",
      "broadcasters": {
       "US": [
-       "DAZN CHA (Charlotte)"
+       "DAZN CHA (Charlotte)",
+       "DAZN IND (Indiana)"
       ]
      }
     },
@@ -84220,7 +84225,12 @@
       "Indiana Pacers",
       "Toronto Raptors"
      ],
-     "time": "00:00"
+     "time": "00:00",
+     "broadcasters": {
+      "US": [
+       "DAZN IND (Indiana)"
+      ]
+     }
     },
     {
      "date": "2027-03-19",
@@ -84718,8 +84728,7 @@
      "time": "00:00",
      "broadcasters": {
       "US": [
-       "NBCSN",
-       "DAZN IND (Indiana)"
+       "NBCSN"
       ]
      }
     },
@@ -85139,7 +85148,8 @@
      "time": "00:00",
      "broadcasters": {
       "US": [
-       "DAZN SAS (San Antonio)"
+       "DAZN SAS (San Antonio)",
+       "DAZN IND (Indiana)"
       ]
      }
     },
