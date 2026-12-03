@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612031509,
- "generated": "2026-12-03T15:09:17Z",
+ "version": 202612031612,
+ "generated": "2026-12-03T16:12:27Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -110612,6 +110612,9 @@
       "DK": [
        "Viaplay"
       ],
+      "MX": [
+       "Sky"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -110651,6 +110654,9 @@
       ],
       "FI": [
        "Viaplay"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "NO": [
        "Viaplay"
