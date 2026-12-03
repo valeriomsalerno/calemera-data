@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612030457,
- "generated": "2026-12-03T04:57:36Z",
+ "version": 202612030530,
+ "generated": "2026-12-03T05:30:14Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -64482,6 +64482,18 @@
        "Apple TV"
       ]
      }
+    },
+    {
+     "date": "2026-12-07",
+     "title": {
+      "it": "Vancouver Whitecaps – San Jose Earthquakes",
+      "en": "Vancouver Whitecaps – San Jose Earthquakes"
+     },
+     "teams": [
+      "Vancouver Whitecaps",
+      "San Jose Earthquakes"
+     ],
+     "time": "00:30"
     }
    ],
    "sport": {
