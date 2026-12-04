@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040933,
- "generated": "2026-12-04T09:33:54Z",
+ "version": 202612041938,
+ "generated": "2026-12-04T19:38:18Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17116,7 +17116,8 @@
      "time": "20:45",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -17136,6 +17137,9 @@
       ],
       "CH": [
        "Sunrise TV"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -17409,7 +17413,8 @@
      "time": "12:30",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -17424,7 +17429,14 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "CL": [
+       "ESPN"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -17503,6 +17515,9 @@
       "PT": [
        "Sport TV"
       ],
+      "PY": [
+       "ESPN"
+      ],
       "RO": [
        "Digi Sport",
        "Prima Sport"
@@ -17550,7 +17565,8 @@
      "time": "18:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -17575,6 +17591,9 @@
       "CA": [
        "TLN",
        "VIVA"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -17710,7 +17729,8 @@
        "HBO Max"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -17838,7 +17858,8 @@
        "HBO Max"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CA": [
        "TLN",
@@ -18260,7 +18281,8 @@
      "time": "18:30",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -18276,6 +18298,9 @@
       ],
       "BR": [
        "Disney+"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -23925,6 +23950,10 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
       ],
       "NO": [
        "Viaplay"
@@ -29804,6 +29833,10 @@
       "LT": [
        "Go3"
       ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -34639,7 +34672,8 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CH": [
        "Sky",
@@ -34649,7 +34683,8 @@
        "Disney+"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -34694,6 +34729,9 @@
       "HU": [
        "Match 4"
       ],
+      "IE": [
+       "Sky Sports"
+      ],
       "IL": [
        "Sport 2"
       ],
@@ -34735,6 +34773,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Voyo"
@@ -34792,7 +34833,8 @@
        "Diema Sport"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CH": [
        "Sky",
@@ -34841,6 +34883,9 @@
       ],
       "HR": [
        "Arena Sport"
+      ],
+      "IE": [
+       "Sky Sports"
       ],
       "IL": [
        "Sport 1"
@@ -34946,7 +34991,8 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CH": [
        "Sky",
@@ -34956,7 +35002,8 @@
        "Disney+"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -35048,11 +35095,15 @@
       "PT": [
        "DAZN"
       ],
+      "PY": [
+       "ESPN"
+      ],
       "RO": [
        "Voyo"
       ],
       "SE": [
-       "Viaplay"
+       "Viaplay",
+       "V Ultra"
       ],
       "SI": [
        "Arena Sport"
@@ -39415,6 +39466,12 @@
       "CA": [
        "TSN"
       ],
+      "CL": [
+       "ESPN"
+      ],
+      "CO": [
+       "ESPN"
+      ],
       "CY": [
        "Cytavision"
       ],
@@ -39494,6 +39551,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Prima Sport"
@@ -40161,6 +40221,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "CA": [
        "TSN"
       ],
@@ -40305,6 +40368,9 @@
       ],
       "BG": [
        "HBO Max"
+      ],
+      "BR": [
+       "CazeTV"
       ],
       "CA": [
        "TSN"
@@ -40452,6 +40518,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "CA": [
        "TSN"
       ],
@@ -40586,7 +40655,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -40604,8 +40674,14 @@
       "BO": [
        "ESPN"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "CA": [
        "TSN"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -40736,6 +40812,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AR": [
+       "DSports"
+      ],
       "AT": [
        "DAZN"
       ],
@@ -40744,6 +40823,9 @@
       ],
       "BG": [
        "HBO Max"
+      ],
+      "BR": [
+       "CazeTV"
       ],
       "CA": [
        "TSN"
@@ -40832,6 +40914,12 @@
       ],
       "US": [
        "ESPN"
+      ],
+      "UY": [
+       "DSports"
+      ],
+      "VE": [
+       "DSports"
       ],
       "ZA": [
        "SuperSport"
@@ -41220,7 +41308,7 @@
       "Getafe",
       "Levante"
      ],
-     "time": "17:00"
+     "time": "18:30"
     },
     {
      "date": "2026-12-19",
@@ -44171,14 +44259,21 @@
        "ESPN"
       ],
       "BR": [
+       "Globoplay",
        "Jovem Pan Esportes",
-       "SporTV"
+       "RomarioTV"
       ],
       "CA": [
        "OneSoccer"
       ],
       "CH": [
        "Sky"
+      ],
+      "CL": [
+       "ESPN"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CZ": [
        "Nova Sport",
@@ -44260,6 +44355,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport",
@@ -44950,7 +45048,8 @@
      "time": "15:30",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -44969,10 +45068,18 @@
        "ESPN"
       ],
       "BR": [
-       "SportyNet"
+       "CazeTV",
+       "SportyNet",
+       "Xsports"
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CL": [
+       "ESPN"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CZ": [
        "Nova Sport",
@@ -45090,7 +45197,8 @@
      "time": "17:30",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -45101,8 +45209,15 @@
       "BG": [
        "Nova Sport"
       ],
+      "BR": [
+       "Canal GOAT",
+       "SportyNet"
+      ],
       "CA": [
        "OneSoccer"
+      ],
+      "CL": [
+       "ESPN"
       ],
       "CZ": [
        "Nova Sport",
@@ -48364,6 +48479,7 @@
        "Ligue 1+ 2"
       ],
       "GB": [
+       "Prime Video",
        "Ligue 1+"
       ],
       "HK": [
@@ -48371,6 +48487,9 @@
       ],
       "HR": [
        "Arena Sport"
+      ],
+      "IN": [
+       "Star Sports Select"
       ],
       "IT": [
        "Ligue 1+"
@@ -48380,6 +48499,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MT": [
+       "TVM Sport+"
       ],
       "MX": [
        "FOX"
@@ -48425,7 +48547,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ]
      }
     },
@@ -48931,6 +49054,9 @@
       "CA": [
        "beIN Sports"
       ],
+      "CO": [
+       "ESPN"
+      ],
       "CY": [
        "Cablenet Sports"
       ],
@@ -48950,6 +49076,7 @@
        "Ligue 1+ 3"
       ],
       "GB": [
+       "Prime Video",
        "Ligue 1+"
       ],
       "HK": [
@@ -49147,6 +49274,7 @@
        "Ligue 1+ 2"
       ],
       "GB": [
+       "Prime Video",
        "Ligue 1+"
       ],
       "HK": [
@@ -49165,7 +49293,8 @@
        "Go3"
       ],
       "MX": [
-       "FOX"
+       "FOX",
+       "Tubi TV"
       ],
       "NL": [
        "Viaplay"
@@ -52718,6 +52847,9 @@
      ],
      "time": "14:30",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
       "BR": [
        "Disney+"
       ],
@@ -52733,14 +52865,29 @@
       "GR": [
        "Nova Sports"
       ],
+      "HR": [
+       "SportKlub"
+      ],
+      "MX": [
+       "Disney+"
+      ],
       "NL": [
        "ESPN"
+      ],
+      "PE": [
+       "Disney+"
       ],
       "SK": [
        "Kanal1"
       ],
       "US": [
        "ESPN"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -52943,7 +53090,8 @@
        "Disney+"
       ],
       "MX": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "NL": [
        "ESPN"
@@ -58586,7 +58734,12 @@
       "Al Ahli",
       "Al Ettifaq"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "US": [
+       "FOX"
+      ]
+     }
     },
     {
      "date": "2026-12-16",
@@ -63767,6 +63920,9 @@
       ],
       "SI": [
        "Sport TV"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Paramount+"
@@ -91189,7 +91345,8 @@
      "teams": [
       "San Francisco Giants",
       "St. Louis Cardinals"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-04-10",
@@ -91367,8 +91524,7 @@
      "teams": [
       "San Francisco Giants",
       "St. Louis Cardinals"
-     ],
-     "time": "04:15"
+     ]
     },
     {
      "date": "2027-04-11",
@@ -96740,7 +96896,8 @@
      "teams": [
       "San Francisco Giants",
       "Kansas City Royals"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-05-15",
@@ -96917,8 +97074,7 @@
      "teams": [
       "San Francisco Giants",
       "Kansas City Royals"
-     ],
-     "time": "04:15"
+     ]
     },
     {
      "date": "2027-05-16",
@@ -98935,7 +99091,8 @@
      "teams": [
       "San Francisco Giants",
       "Cincinnati Reds"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-05-29",
@@ -99112,8 +99269,7 @@
      "teams": [
       "San Francisco Giants",
       "Cincinnati Reds"
-     ],
-     "time": "04:15"
+     ]
     },
     {
      "date": "2027-05-30",
@@ -101134,7 +101290,8 @@
      "teams": [
       "San Francisco Giants",
       "New York Mets"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-06-12",
@@ -101311,8 +101468,7 @@
      "teams": [
       "San Francisco Giants",
       "New York Mets"
-     ],
-     "time": "04:15"
+     ]
     },
     {
      "date": "2027-06-13",
@@ -106139,7 +106295,8 @@
      "teams": [
       "San Francisco Giants",
       "Athletics"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-07-17",
@@ -106315,8 +106472,7 @@
      "teams": [
       "San Francisco Giants",
       "Athletics"
-     ],
-     "time": "04:15"
+     ]
     },
     {
      "date": "2027-07-18",
@@ -107286,7 +107442,8 @@
      "teams": [
       "San Francisco Giants",
       "San Diego Padres"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-07-24",
@@ -107453,8 +107610,7 @@
      "teams": [
       "San Francisco Giants",
       "San Diego Padres"
-     ],
-     "time": "04:15"
+     ]
     },
     {
      "date": "2027-07-24",
@@ -112601,18 +112757,25 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "BR": [
+       "ESPN"
+      ],
       "CZ": [
        "Oneplay",
        "Prima Sport"
       ],
       "DE": [
-       "NHL.tv"
+       "NHL.tv",
+       "Sky"
       ],
       "DK": [
        "Viaplay"
       ],
       "FI": [
        "Viaplay"
+      ],
+      "GB": [
+       "Premier Sports"
       ],
       "NO": [
        "Viaplay"
@@ -112648,6 +112811,7 @@
        "NHL.tv"
       ],
       "DK": [
+       "TV3",
        "Viaplay"
       ],
       "FI": [
@@ -112692,6 +112856,9 @@
       ],
       "FI": [
        "Viaplay"
+      ],
+      "MX": [
+       "Sky"
       ],
       "NO": [
        "Viaplay"
@@ -112811,6 +112978,9 @@
       ],
       "FI": [
        "Viaplay"
+      ],
+      "GB": [
+       "Premier Sports"
       ],
       "NO": [
        "Viaplay"
@@ -113469,7 +113639,7 @@
      "time": "01:00",
      "broadcasters": {
       "CA": [
-       "Sportsnet"
+       "Sportsnet West"
       ],
       "US": [
        "MSG-B (Buffalo)"
@@ -119402,7 +119572,7 @@
      "time": "04:00",
      "broadcasters": {
       "CA": [
-       "SN+"
+       "Sportsnet 360"
       ],
       "US": [
        "ESPN+",
@@ -120844,7 +121014,7 @@
      "time": "03:00",
      "broadcasters": {
       "CA": [
-       "Sportsnet 360",
+       "Sportsnet One",
        "TVA Sports"
       ],
       "US": [
