@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040023,
- "generated": "2026-12-04T00:23:02Z",
+ "version": 202612040224,
+ "generated": "2026-12-04T02:24:47Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -38496,9 +38496,15 @@
        "M Plus Live",
        "Sky"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "HU": [
        "Spiler 2",
        "TV 2"
+      ],
+      "IL": [
+       "ONE Sport"
       ],
       "IN": [
        "FanCode"
@@ -38541,6 +38547,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -57126,11 +57135,20 @@
      ],
      "time": "13:55",
      "broadcasters": {
+      "BR": [
+       "BandSports"
+      ],
       "HK": [
        "HOY TV"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "IN": [
        "FanCode"
+      ],
+      "SI": [
+       "SportKlub"
       ]
      }
     },
@@ -57148,6 +57166,9 @@
      "broadcasters": {
       "AT": [
        "DAZN"
+      ],
+      "BR": [
+       "SporTV 2"
       ],
       "DE": [
        "Sportdigital"
@@ -57215,12 +57236,22 @@
       "EE": [
        "Go3"
       ],
+      "ES": [
+       "Movistar"
+      ],
       "FR": [
        "DAZN",
        "New World TV"
       ],
       "HK": [
        "HOY TV"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
+      "HU": [
+       "Spiler 1",
+       "TV 2"
       ],
       "IN": [
        "FanCode"
