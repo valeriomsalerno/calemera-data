@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612042019,
- "generated": "2026-12-04T20:19:34Z",
+ "version": 202612042053,
+ "generated": "2026-12-04T20:53:16Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18565,7 +18565,60 @@
       "Inter",
       "Torino"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "BR": [
+       "SportyNet"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN",
+       "BBC"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock",
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-14",
@@ -18595,7 +18648,57 @@
       "Lazio",
       "Roma"
      ],
-     "time": "12:30"
+     "time": "12:30",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN",
+       "TNT Sports"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock",
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -18667,7 +18770,56 @@
       "Napoli",
       "Milan"
      ],
-     "time": "20:45"
+     "time": "20:45",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN",
+       "TNT Sports"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -18681,9 +18833,54 @@
      ],
      "time": "18:00",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
       "IT": [
        "DAZN",
        "Sky"
+      ],
+      "MX": [
+       "Disney+"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -41188,7 +41385,40 @@
       "Atlético Madrid",
       "Valencia"
      ],
-     "time": "14:00"
+     "time": "14:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -41200,7 +41430,40 @@
       "Deportivo La Coruña",
       "Athletic Club"
      ],
-     "time": "16:15"
+     "time": "16:15",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -41212,7 +41475,40 @@
       "Real Sociedad",
       "Getafe"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -41224,7 +41520,40 @@
       "Real Madrid",
       "Osasuna"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-14",
