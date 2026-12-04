@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040832,
- "generated": "2026-12-04T08:32:58Z",
+ "version": 202612040933,
+ "generated": "2026-12-04T09:33:54Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -34580,7 +34580,8 @@
        "Voyo"
       ],
       "SE": [
-       "Viaplay"
+       "Viaplay",
+       "V Ultra"
       ],
       "SI": [
        "Arena Sport"
@@ -40007,6 +40008,9 @@
       ],
       "BO": [
        "ESPN"
+      ],
+      "BR": [
+       "CazeTV"
       ],
       "CA": [
        "TSN"
@@ -112414,6 +112418,9 @@
       "FI": [
        "Viaplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "HR": [
        "Arena Sport"
       ],
@@ -112471,6 +112478,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AU": [
+       "ESPN"
+      ],
       "CZ": [
        "Oneplay",
        "Prima Sport"
