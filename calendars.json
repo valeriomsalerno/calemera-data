@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612042319,
- "generated": "2026-12-04T23:19:11Z",
+ "version": 202612042357,
+ "generated": "2026-12-04T23:57:55Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -33816,7 +33816,7 @@
      }
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "title": {
       "it": "Chelsea – Liverpool",
       "en": "Chelsea – Liverpool"
@@ -33983,7 +33983,7 @@
      }
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "title": {
       "it": "Bournemouth – Hull City",
       "en": "Bournemouth – Hull City"
@@ -34111,7 +34111,7 @@
      }
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "title": {
       "it": "Aston Villa – Crystal Palace",
       "en": "Aston Villa – Crystal Palace"
@@ -34259,7 +34259,7 @@
      }
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "title": {
       "it": "Leeds – Ipswich",
       "en": "Leeds – Ipswich"
@@ -34395,7 +34395,7 @@
      }
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "title": {
       "it": "Manchester United – Coventry",
       "en": "Manchester United – Coventry"
@@ -34552,7 +34552,7 @@
      }
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "title": {
       "it": "Nottingham Forest – Brighton",
       "en": "Nottingham Forest – Brighton"
@@ -34725,7 +34725,7 @@
      }
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "title": {
       "it": "Brentford – Manchester City",
       "en": "Brentford – Manchester City"
@@ -70279,7 +70279,8 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
@@ -70342,6 +70343,9 @@
        "Oneplay",
        "DAZN"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "DAZN"
       ],
@@ -70356,12 +70360,17 @@
        "beIN Sports"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "HU": [
+       "Arena Sport",
        "DAZN"
       ],
       "IT": [
@@ -70386,11 +70395,15 @@
        "DAZN"
       ],
       "SI": [
+       "Arena Sport",
        "DAZN"
       ],
       "SK": [
        "Nova Sport",
        "Voyo"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Fox (regional)"
@@ -70409,11 +70422,18 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AR": [
+       "FOX"
+      ],
       "AT": [
        "DAZN"
       ],
       "BG": [
-       "DAZN"
+       "DAZN",
+       "HBO Max"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "DAZN"
@@ -70422,6 +70442,7 @@
        "DAZN"
       ],
       "DK": [
+       "TV 2",
        "DAZN"
       ],
       "ES": [
@@ -70434,7 +70455,8 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
@@ -70631,11 +70653,20 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AR": [
+       "FOX"
+      ],
       "AT": [
        "DAZN"
       ],
+      "AU": [
+       "ESPN"
+      ],
       "BG": [
        "DAZN"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "DAZN"
@@ -70657,7 +70688,8 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
@@ -70674,8 +70706,14 @@
       "LV": [
        "DAZN"
       ],
+      "NL": [
+       "ESPN"
+      ],
       "NO": [
        "DAZN"
+      ],
+      "PE": [
+       "ESPN"
       ],
       "PL": [
        "DAZN"
