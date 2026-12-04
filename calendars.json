@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040344,
- "generated": "2026-12-04T03:44:17Z",
+ "version": 202612040428,
+ "generated": "2026-12-04T04:28:14Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17400,6 +17400,9 @@
        "Oneplay",
        "Sport 1"
       ],
+      "DE": [
+       "DAZN"
+      ],
       "DK": [
        "TV 2"
       ],
@@ -22636,8 +22639,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -22651,6 +22660,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "MX": [
        "Disney+",
        "ESPN"
@@ -22663,6 +22675,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -22749,8 +22764,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -22764,6 +22785,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -22772,6 +22796,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -22802,8 +22829,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "HBO Max"
+      ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -22817,6 +22853,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -22825,6 +22864,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -22855,8 +22897,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -22870,6 +22918,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -22879,6 +22930,9 @@
       "SE": [
        "Disney+"
       ],
+      "TR": [
+       "Tabii"
+      ],
       "US": [
        "Paramount+"
       ],
@@ -22887,6 +22941,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -22908,8 +22965,21 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "BTV",
+       "Voyo"
+      ],
+      "BR": [
+       "CazeTV"
+      ],
+      "CZ": [
+       "Sport 2"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -22923,6 +22993,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -22932,6 +23005,9 @@
       "SE": [
        "Disney+"
       ],
+      "TR": [
+       "Tabii"
+      ],
       "US": [
        "Paramount+"
       ],
@@ -22940,6 +23016,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -22961,8 +23040,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -22976,6 +23061,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -22984,6 +23072,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -23014,8 +23105,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23029,6 +23126,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -23037,6 +23137,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -23120,8 +23223,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
+      "CZ": [
+       "Sport 1"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23135,6 +23247,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "MX": [
        "Disney+",
        "ESPN"
@@ -23147,6 +23262,12 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SK": [
+       "Sport 1"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -23212,8 +23333,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23224,8 +23351,14 @@
       "GB": [
        "TNT Sports"
       ],
+      "HU": [
+       "M4 Sport"
+      ],
       "IT": [
        "Sky"
+      ],
+      "LT": [
+       "Go3"
       ],
       "NO": [
        "Viaplay"
@@ -23235,6 +23368,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -23268,14 +23404,26 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "HBO Max"
+      ],
+      "BR": [
+       "CazeTV"
+      ],
       "CH": [
        "RTL"
+      ],
+      "CZ": [
+       "Sport 2"
       ],
       "DE": [
        "RTL"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23289,6 +23437,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -23299,6 +23450,7 @@
        "Disney+"
       ],
       "TR": [
+       "Tabii",
        "TRT 1"
       ],
       "US": [
@@ -23309,6 +23461,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -23330,8 +23485,18 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "BTV",
+       "Voyo"
+      ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23345,6 +23510,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -23353,6 +23521,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -23383,8 +23554,19 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Proximus",
+       "RTBF Auvio Direct",
+       "RTBF Tipik"
+      ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23398,6 +23580,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -23406,6 +23591,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -23436,8 +23624,18 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "Ring",
+       "Voyo"
+      ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23451,6 +23649,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -23460,6 +23661,13 @@
       "SE": [
        "Disney+"
       ],
+      "SK": [
+       "JOJ Play",
+       "JOJ Sport"
+      ],
+      "TR": [
+       "Tabii"
+      ],
       "US": [
        "Paramount+"
       ],
@@ -23468,6 +23676,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -23489,8 +23700,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23504,6 +23721,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -23512,6 +23732,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -23542,8 +23765,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -23557,6 +23786,9 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -23565,6 +23797,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "TR": [
+       "Tabii"
       ],
       "US": [
        "Paramount+"
@@ -27058,6 +27293,9 @@
        "Disney+",
        "FOX"
       ],
+      "AT": [
+       "DAZN"
+      ],
       "AU": [
        "Paramount+",
        "Stan Sport"
@@ -27079,6 +27317,9 @@
        "Nova Sport",
        "Oneplay"
       ],
+      "DE": [
+       "DAZN"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -27099,6 +27340,9 @@
       ],
       "GR": [
        "MEGA"
+      ],
+      "HK": [
+       "beIN Sports"
       ],
       "HU": [
        "RTL"
@@ -29012,8 +29256,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29027,11 +29277,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29065,11 +29321,19 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "Ring",
+       "Voyo"
+      ],
       "DE": [
-       "RTL"
+       "RTL",
+       "Sky"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29083,11 +29347,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29125,8 +29395,14 @@
        "Play RTS",
        "RTS 2"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29140,11 +29416,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29178,8 +29460,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29193,11 +29481,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29231,8 +29525,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "HBO Max"
+      ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29246,11 +29549,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29284,8 +29593,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29299,11 +29614,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29337,8 +29658,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29352,11 +29679,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29390,8 +29723,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29405,11 +29744,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29446,8 +29791,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29461,11 +29812,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29499,8 +29856,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29513,6 +29876,9 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "LT": [
+       "Go3"
       ],
       "NO": [
        "Viaplay"
@@ -29552,8 +29918,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "HBO Max"
+      ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29567,11 +29942,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29605,8 +29986,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29620,11 +30007,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29658,8 +30051,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29673,11 +30072,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29711,8 +30116,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29726,11 +30137,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29764,8 +30181,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29779,11 +30202,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29817,8 +30246,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29832,11 +30267,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29870,8 +30311,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29885,11 +30332,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -29923,8 +30376,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "Movistar"
@@ -29938,11 +30397,17 @@
       "IT": [
        "Sky"
       ],
+      "LT": [
+       "Go3"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -33705,6 +34170,9 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -33715,6 +34183,7 @@
        "Disney+"
       ],
       "CH": [
+       "Sky",
        "Sunrise TV"
       ],
       "CL": [
@@ -34080,6 +34549,10 @@
       ],
       "MT": [
        "TSN"
+      ],
+      "MX": [
+       "HBO Max",
+       "TNT Sports"
       ],
       "NL": [
        "Viaplay"
@@ -43156,6 +43629,7 @@
        "ESPN"
       ],
       "BR": [
+       "Jovem Pan Esportes",
        "SporTV"
       ],
       "CA": [
@@ -47275,10 +47749,14 @@
        "ESPN"
       ],
       "BR": [
-       "CazeTV"
+       "CazeTV",
+       "Xsports"
       ],
       "CA": [
        "beIN Sports"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "Cablenet Sports"
@@ -51541,7 +52019,8 @@
      "time": "14:30",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "BE": [
        "Play Sports"
@@ -54136,6 +54615,7 @@
        "DAZN"
       ],
       "BR": [
+       "Disney+",
        "ESPN"
       ],
       "CA": [
