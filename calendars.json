@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612041938,
- "generated": "2026-12-04T19:38:18Z",
+ "version": 202612042019,
+ "generated": "2026-12-04T20:19:34Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -66513,7 +66513,7 @@
       "FC Dallas",
       "St. Louis CITY SC"
      ],
-     "time": "21:30",
+     "time": "21:45",
      "broadcasters": {
       "AE": [
        "Apple TV"
