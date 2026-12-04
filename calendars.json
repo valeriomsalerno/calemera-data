@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612042053,
- "generated": "2026-12-04T20:53:16Z",
+ "version": 202612042105,
+ "generated": "2026-12-04T21:05:34Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -76756,7 +76756,6 @@
        "Voyo"
       ],
       "US": [
-       "Peacock",
        "NBCSN",
        "DAZN IND (Indiana)"
       ]
