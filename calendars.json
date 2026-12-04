@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040325,
- "generated": "2026-12-04T03:25:36Z",
+ "version": 202612040344,
+ "generated": "2026-12-04T03:44:17Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -87846,7 +87846,8 @@
      "teams": [
       "San Francisco Giants",
       "Colorado Rockies"
-     ]
+     ],
+     "time": "21:05"
     },
     {
      "date": "2027-03-25",
@@ -88235,7 +88236,8 @@
      "teams": [
       "San Francisco Giants",
       "Colorado Rockies"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-03-29",
@@ -88393,7 +88395,7 @@
      ]
     },
     {
-     "date": "2027-03-29",
+     "date": "2027-03-31",
      "title": {
       "it": "San Francisco Giants – Arizona Diamondbacks",
       "en": "San Francisco Giants – Arizona Diamondbacks"
@@ -88401,7 +88403,8 @@
      "teams": [
       "San Francisco Giants",
       "Arizona Diamondbacks"
-     ]
+     ],
+     "time": "21:45"
     },
     {
      "date": "2027-03-29",
@@ -88566,7 +88569,8 @@
      "teams": [
       "San Francisco Giants",
       "Arizona Diamondbacks"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-03-30",
@@ -88742,7 +88746,8 @@
      "teams": [
       "San Francisco Giants",
       "Arizona Diamondbacks"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-03-31",
@@ -90080,7 +90085,7 @@
      ]
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "San Francisco Giants – St. Louis Cardinals",
       "en": "San Francisco Giants – St. Louis Cardinals"
@@ -90266,7 +90271,8 @@
      "teams": [
       "San Francisco Giants",
       "St. Louis Cardinals"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-04-11",
@@ -90444,7 +90450,8 @@
      "teams": [
       "San Francisco Giants",
       "St. Louis Cardinals"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-04-12",
@@ -90660,7 +90667,7 @@
      ]
     },
     {
-     "date": "2027-04-13",
+     "date": "2027-04-15",
      "title": {
       "it": "San Francisco Giants – Baltimore Orioles",
       "en": "San Francisco Giants – Baltimore Orioles"
@@ -90668,7 +90675,8 @@
      "teams": [
       "San Francisco Giants",
       "Baltimore Orioles"
-     ]
+     ],
+     "time": "21:45"
     },
     {
      "date": "2027-04-15",
@@ -90844,7 +90852,8 @@
      "teams": [
       "San Francisco Giants",
       "Baltimore Orioles"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-04-15",
@@ -91020,7 +91029,8 @@
      "teams": [
       "San Francisco Giants",
       "Baltimore Orioles"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-04-17",
@@ -92762,7 +92772,7 @@
      ]
     },
     {
-     "date": "2027-04-26",
+     "date": "2027-04-28",
      "title": {
       "it": "San Francisco Giants – Seattle Mariners",
       "en": "San Francisco Giants – Seattle Mariners"
@@ -92770,7 +92780,8 @@
      "teams": [
       "San Francisco Giants",
       "Seattle Mariners"
-     ]
+     ],
+     "time": "21:45"
     },
     {
      "date": "2027-04-26",
@@ -92946,7 +92957,8 @@
      "teams": [
       "San Francisco Giants",
       "Seattle Mariners"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-04-27",
@@ -93122,7 +93134,8 @@
      "teams": [
       "San Francisco Giants",
       "Seattle Mariners"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-04-28",
@@ -93373,7 +93386,7 @@
      ]
     },
     {
-     "date": "2027-04-30",
+     "date": "2027-05-02",
      "title": {
       "it": "San Francisco Giants – Philadelphia Phillies",
       "en": "San Francisco Giants – Philadelphia Phillies"
@@ -93381,7 +93394,8 @@
      "teams": [
       "San Francisco Giants",
       "Philadelphia Phillies"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-05-01",
@@ -93557,7 +93571,8 @@
      "teams": [
       "San Francisco Giants",
       "Philadelphia Phillies"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-05-02",
@@ -93733,7 +93748,8 @@
      "teams": [
       "San Francisco Giants",
       "Philadelphia Phillies"
-     ]
+     ],
+     "time": "01:15"
     },
     {
      "date": "2027-05-04",
@@ -95122,7 +95138,7 @@
      ]
     },
     {
-     "date": "2027-05-11",
+     "date": "2027-05-13",
      "title": {
       "it": "San Francisco Giants – Texas Rangers",
       "en": "San Francisco Giants – Texas Rangers"
@@ -95130,7 +95146,8 @@
      "teams": [
       "San Francisco Giants",
       "Texas Rangers"
-     ]
+     ],
+     "time": "21:45"
     },
     {
      "date": "2027-05-12",
@@ -95307,7 +95324,8 @@
      "teams": [
       "San Francisco Giants",
       "Texas Rangers"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-05-13",
@@ -95448,7 +95466,8 @@
      "teams": [
       "San Francisco Giants",
       "Texas Rangers"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-05-15",
@@ -95617,7 +95636,7 @@
      ]
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "San Francisco Giants – Kansas City Royals",
       "en": "San Francisco Giants – Kansas City Royals"
@@ -95802,7 +95821,8 @@
      "teams": [
       "San Francisco Giants",
       "Kansas City Royals"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-05-16",
@@ -95979,7 +95999,8 @@
      "teams": [
       "San Francisco Giants",
       "Kansas City Royals"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-05-17",
@@ -97184,7 +97205,7 @@
      ]
     },
     {
-     "date": "2027-05-24",
+     "date": "2027-05-27",
      "title": {
       "it": "San Francisco Giants – San Diego Padres",
       "en": "San Francisco Giants – San Diego Padres"
@@ -97192,7 +97213,8 @@
      "teams": [
       "San Francisco Giants",
       "San Diego Padres"
-     ]
+     ],
+     "time": "21:45"
     },
     {
      "date": "2027-05-26",
@@ -97367,7 +97389,8 @@
      "teams": [
       "San Francisco Giants",
       "San Diego Padres"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-05-26",
@@ -97542,7 +97565,8 @@
      "teams": [
       "San Francisco Giants",
       "San Diego Padres"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-05-27",
@@ -97636,7 +97660,8 @@
      "teams": [
       "San Francisco Giants",
       "San Diego Padres"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-05-29",
@@ -97806,7 +97831,7 @@
      ]
     },
     {
-     "date": "2027-05-28",
+     "date": "2027-05-29",
      "title": {
       "it": "San Francisco Giants – Cincinnati Reds",
       "en": "San Francisco Giants – Cincinnati Reds"
@@ -97991,7 +98016,8 @@
      "teams": [
       "San Francisco Giants",
       "Cincinnati Reds"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-05-30",
@@ -98169,7 +98195,8 @@
      "teams": [
       "San Francisco Giants",
       "Cincinnati Reds"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-05-31",
@@ -98339,7 +98366,7 @@
      ]
     },
     {
-     "date": "2027-05-31",
+     "date": "2027-06-02",
      "title": {
       "it": "San Francisco Giants – Washington Nationals",
       "en": "San Francisco Giants – Washington Nationals"
@@ -98347,7 +98374,8 @@
      "teams": [
       "San Francisco Giants",
       "Washington Nationals"
-     ]
+     ],
+     "time": "21:45"
     },
     {
      "date": "2027-06-02",
@@ -98525,7 +98553,8 @@
      "teams": [
       "San Francisco Giants",
       "Washington Nationals"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-06-02",
@@ -98703,7 +98732,8 @@
      "teams": [
       "San Francisco Giants",
       "Washington Nationals"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-06-03",
@@ -100000,7 +100030,7 @@
      ]
     },
     {
-     "date": "2027-06-11",
+     "date": "2027-06-12",
      "title": {
       "it": "San Francisco Giants – New York Mets",
       "en": "San Francisco Giants – New York Mets"
@@ -100185,7 +100215,8 @@
      "teams": [
       "San Francisco Giants",
       "New York Mets"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-06-13",
@@ -100362,7 +100393,8 @@
      "teams": [
       "San Francisco Giants",
       "New York Mets"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-06-15",
@@ -100496,7 +100528,7 @@
      ]
     },
     {
-     "date": "2027-06-14",
+     "date": "2027-06-17",
      "title": {
       "it": "San Francisco Giants – Los Angeles Dodgers",
       "en": "San Francisco Giants – Los Angeles Dodgers"
@@ -100504,7 +100536,8 @@
      "teams": [
       "San Francisco Giants",
       "Los Angeles Dodgers"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-06-16",
@@ -100681,7 +100714,8 @@
      "teams": [
       "San Francisco Giants",
       "Los Angeles Dodgers"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-06-16",
@@ -100858,7 +100892,8 @@
      "teams": [
       "San Francisco Giants",
       "Los Angeles Dodgers"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-06-17",
@@ -102032,7 +102067,7 @@
      ]
     },
     {
-     "date": "2027-06-24",
+     "date": "2027-06-27",
      "title": {
       "it": "San Francisco Giants – Chicago Cubs",
       "en": "San Francisco Giants – Chicago Cubs"
@@ -102040,7 +102075,8 @@
      "teams": [
       "San Francisco Giants",
       "Chicago Cubs"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-06-26",
@@ -102217,7 +102253,8 @@
      "teams": [
       "San Francisco Giants",
       "Chicago Cubs"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-06-26",
@@ -102394,7 +102431,8 @@
      "teams": [
       "San Francisco Giants",
       "Chicago Cubs"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-06-27",
@@ -102571,7 +102609,8 @@
      "teams": [
       "San Francisco Giants",
       "Chicago Cubs"
-     ]
+     ],
+     "time": "01:15"
     },
     {
      "date": "2027-06-29",
@@ -102668,7 +102707,7 @@
      ]
     },
     {
-     "date": "2027-06-28",
+     "date": "2027-06-30",
      "title": {
       "it": "San Francisco Giants – Tampa Bay Rays",
       "en": "San Francisco Giants – Tampa Bay Rays"
@@ -102676,7 +102715,8 @@
      "teams": [
       "San Francisco Giants",
       "Tampa Bay Rays"
-     ]
+     ],
+     "time": "21:45"
     },
     {
      "date": "2027-06-30",
@@ -102852,7 +102892,8 @@
      "teams": [
       "San Francisco Giants",
       "Tampa Bay Rays"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-06-30",
@@ -103028,7 +103069,8 @@
      "teams": [
       "San Francisco Giants",
       "Tampa Bay Rays"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-07-01",
@@ -104993,7 +105035,7 @@
      ]
     },
     {
-     "date": "2027-07-16",
+     "date": "2027-07-17",
      "title": {
       "it": "San Francisco Giants – Athletics",
       "en": "San Francisco Giants – Athletics"
@@ -105177,7 +105219,8 @@
      "teams": [
       "San Francisco Giants",
       "Athletics"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-07-18",
@@ -105353,7 +105396,8 @@
      "teams": [
       "San Francisco Giants",
       "Athletics"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-07-20",
@@ -105521,7 +105565,7 @@
      ]
     },
     {
-     "date": "2027-07-19",
+     "date": "2027-07-22",
      "title": {
       "it": "San Francisco Giants – Colorado Rockies",
       "en": "San Francisco Giants – Colorado Rockies"
@@ -105529,7 +105573,8 @@
      "teams": [
       "San Francisco Giants",
       "Colorado Rockies"
-     ]
+     ],
+     "time": "21:45"
     },
     {
      "date": "2027-07-21",
@@ -105705,7 +105750,8 @@
      "teams": [
       "San Francisco Giants",
       "Colorado Rockies"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-07-21",
@@ -105881,7 +105927,8 @@
      "teams": [
       "San Francisco Giants",
       "Colorado Rockies"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-07-22",
@@ -105964,7 +106011,8 @@
      "teams": [
       "San Francisco Giants",
       "Colorado Rockies"
-     ]
+     ],
+     "time": "03:45"
     },
     {
      "date": "2027-07-24",
@@ -106134,7 +106182,7 @@
      ]
     },
     {
-     "date": "2027-07-23",
+     "date": "2027-07-24",
      "title": {
       "it": "San Francisco Giants – San Diego Padres",
       "en": "San Francisco Giants – San Diego Padres"
@@ -106309,7 +106357,8 @@
      "teams": [
       "San Francisco Giants",
       "San Diego Padres"
-     ]
+     ],
+     "time": "04:15"
     },
     {
      "date": "2027-07-24",
@@ -106498,7 +106547,8 @@
      "teams": [
       "San Francisco Giants",
       "San Diego Padres"
-     ]
+     ],
+     "time": "22:05"
     },
     {
      "date": "2027-07-27",
@@ -108172,6 +108222,40 @@
      "teams": [
       "Detroit Tigers",
       "Chicago White Sox"
+     ]
+    },
+    {
+     "date": "2027-08-06",
+     "title": {
+      "it": "Atlanta Braves – Seattle Mariners",
+      "en": "Atlanta Braves – Seattle Mariners"
+     },
+     "teams": [
+      "Atlanta Braves",
+      "Seattle Mariners"
+     ],
+     "time": "01:15"
+    },
+    {
+     "date": "2027-08-06",
+     "title": {
+      "it": "Boston Red Sox – New York Yankees",
+      "en": "Boston Red Sox – New York Yankees"
+     },
+     "teams": [
+      "Boston Red Sox",
+      "New York Yankees"
+     ]
+    },
+    {
+     "date": "2027-08-06",
+     "title": {
+      "it": "Chicago White Sox – Chicago Cubs",
+      "en": "Chicago White Sox – Chicago Cubs"
+     },
+     "teams": [
+      "Chicago White Sox",
+      "Chicago Cubs"
      ]
     }
    ],
