@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040530,
- "generated": "2026-12-04T05:30:23Z",
+ "version": 202612040631,
+ "generated": "2026-12-04T06:31:20Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17127,6 +17127,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "Disney+",
        "SportyNet"
@@ -17141,8 +17144,14 @@
        "Oneplay",
        "Sport 1"
       ],
+      "DE": [
+       "DAZN"
+      ],
       "DK": [
        "TV 2"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -17166,6 +17175,9 @@
       ],
       "HR": [
        "Arena Sport"
+      ],
+      "IL": [
+       "Sport 3"
       ],
       "IN": [
        "ZEE5"
@@ -17192,13 +17204,17 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Eleven Sports"
       ],
       "PT": [
        "Sport TV"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport",
@@ -17207,6 +17223,9 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "SK": [
        "Sport 1",
@@ -17227,7 +17246,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -17247,7 +17267,8 @@
      "time": "18:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -17257,6 +17278,9 @@
       ],
       "BG": [
        "HBO Max"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "Disney+"
@@ -17270,6 +17294,9 @@
       ],
       "DK": [
        "TV 2"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN",
@@ -17325,7 +17352,8 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Eleven Sports"
@@ -17359,7 +17387,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -17390,6 +17419,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "Disney+"
       ],
@@ -17405,6 +17437,9 @@
       ],
       "DK": [
        "TV 2"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -17458,7 +17493,8 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Eleven Sports"
@@ -17492,7 +17528,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -17527,6 +17564,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "Disney+",
        "SportyNet"
@@ -17544,6 +17584,9 @@
       ],
       "DK": [
        "TV 2"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -17599,13 +17642,17 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Eleven Sports"
       ],
       "PT": [
        "Sport TV"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport",
@@ -17629,7 +17676,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -17930,6 +17978,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "Disney+"
       ],
@@ -17942,6 +17993,9 @@
       ],
       "DK": [
        "TV 2"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -18001,6 +18055,9 @@
       "PT": [
        "Sport TV"
       ],
+      "PY": [
+       "ESPN"
+      ],
       "RO": [
        "Digi Sport",
        "Prima Sport"
@@ -18024,7 +18081,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -18058,6 +18116,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "Disney+"
       ],
@@ -18074,6 +18135,9 @@
       ],
       "DK": [
        "TV 2"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -18133,13 +18197,17 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Eleven Sports"
       ],
       "PT": [
        "Sport TV"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport",
@@ -18170,7 +18238,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -18201,6 +18270,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "Disney+"
       ],
@@ -18211,8 +18283,14 @@
        "Oneplay",
        "Sport 1"
       ],
+      "DE": [
+       "DAZN"
+      ],
       "DK": [
        "TV 2"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -18264,13 +18342,17 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Eleven Sports"
       ],
       "PT": [
        "Sport TV"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport",
@@ -18302,7 +18384,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -22637,16 +22720,23 @@
      "time": "18:45",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AU": [
        "Stan Sport"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "CazeTV"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -22674,7 +22764,11 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -22689,7 +22783,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -22711,11 +22806,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "DE": [
        "RTL"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "Movistar"
@@ -22745,7 +22846,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -22827,7 +22929,8 @@
      "time": "18:45",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AU": [
        "Stan Sport"
@@ -22835,11 +22938,17 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -22863,7 +22972,8 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -22878,7 +22988,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -22900,11 +23011,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -22928,7 +23045,11 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -22943,7 +23064,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -22972,6 +23094,9 @@
        "BTV",
        "Voyo"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
@@ -22980,6 +23105,9 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -23003,7 +23131,11 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -23018,7 +23150,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -23108,11 +23241,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -23136,7 +23275,8 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -23151,7 +23291,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -23173,8 +23314,14 @@
       "AU": [
        "Stan Sport"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "Movistar"
@@ -23192,7 +23339,11 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -23204,7 +23355,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -23226,6 +23378,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
@@ -23234,6 +23389,9 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -23279,7 +23437,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -23399,7 +23558,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "RTL"
@@ -23409,6 +23569,9 @@
       ],
       "BG": [
        "HBO Max"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "CazeTV"
@@ -23424,6 +23587,9 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -23447,7 +23613,11 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -23463,7 +23633,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -23562,11 +23733,17 @@
        "RTBF Auvio Direct",
        "RTBF Tipik"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -23590,7 +23767,8 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -23605,7 +23783,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -23622,7 +23801,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AU": [
        "Stan Sport"
@@ -23631,11 +23811,17 @@
        "Ring",
        "Voyo"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -23659,7 +23845,8 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -23678,7 +23865,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -23703,11 +23891,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -23731,7 +23925,11 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "SE": [
        "Disney+"
@@ -23746,7 +23944,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -25955,6 +26154,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -25977,6 +26179,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -26026,13 +26231,17 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -26054,7 +26263,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -26087,6 +26297,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -26108,6 +26321,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -26160,7 +26376,8 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -26189,7 +26406,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -26221,6 +26439,9 @@
       "BE": [
        "Proximus"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -26232,6 +26453,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -26274,13 +26498,17 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -26300,7 +26528,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -26329,6 +26558,9 @@
       "BE": [
        "Proximus"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -26340,6 +26572,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -26382,7 +26617,8 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -26406,7 +26642,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -26439,6 +26676,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -26457,6 +26697,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -26502,13 +26745,17 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -26530,7 +26777,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -26550,7 +26798,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -26564,6 +26813,9 @@
       ],
       "BG": [
        "HBO Max"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "HBO Max"
@@ -26584,6 +26836,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -26637,7 +26892,8 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -26667,7 +26923,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -26701,6 +26958,9 @@
        "BNT 1",
        "BNT News App"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -26716,6 +26976,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -26761,13 +27024,17 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -26789,7 +27056,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -26818,6 +27086,9 @@
       "BE": [
        "Proximus"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -26831,6 +27102,9 @@
       "DK": [
        "Viaplay"
       ],
+      "EC": [
+       "ESPN"
+      ],
       "EE": [
        "Go3"
       ],
@@ -26841,7 +27115,8 @@
        "MTV"
       ],
       "GB": [
-       "TNT Sports"
+       "TNT Sports",
+       "MUTV"
       ],
       "GR": [
        "Magenta Sport"
@@ -26907,7 +27182,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -26927,7 +27203,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -26938,6 +27215,9 @@
       ],
       "BE": [
        "Proximus"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "HBO Max"
@@ -26953,6 +27233,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -26998,13 +27281,17 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -27022,7 +27309,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -27042,7 +27330,8 @@
      "time": "18:45",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AU": [
        "Paramount+",
@@ -27054,6 +27343,9 @@
       "BG": [
        "BTV",
        "Voyo"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "HBO Max"
@@ -27070,6 +27362,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -27116,7 +27411,8 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -27147,7 +27443,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -27184,6 +27481,9 @@
        "Ring",
        "Voyo"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -27203,6 +27503,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -27245,13 +27548,17 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -27273,7 +27580,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -27310,6 +27618,9 @@
        "BTV",
        "Voyo"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -27325,6 +27636,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -27370,7 +27684,8 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -27398,7 +27713,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -27430,6 +27746,9 @@
       "BG": [
        "Voyo"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -27446,6 +27765,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -27488,7 +27810,8 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -27516,7 +27839,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -27547,6 +27871,9 @@
       "BE": [
        "Proximus"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -27561,6 +27888,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -27623,7 +27953,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -27660,6 +27991,9 @@
        "Ring",
        "Voyo"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -27675,6 +28009,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -27715,10 +28052,14 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PT": [
        "Sport TV"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -27742,7 +28083,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -27873,7 +28215,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -27884,6 +28227,9 @@
       ],
       "BE": [
        "Proximus"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "HBO Max"
@@ -27900,6 +28246,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -27939,13 +28288,17 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -27967,7 +28320,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -27995,6 +28349,9 @@
       "BE": [
        "Proximus"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "HBO Max"
       ],
@@ -28012,6 +28369,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -28054,13 +28414,17 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport"
@@ -28078,7 +28442,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -33166,7 +33531,8 @@
      "time": "13:30",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "Sky"
@@ -33180,6 +33546,9 @@
       ],
       "BG": [
        "Diema Sport"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "Disney+"
@@ -33206,6 +33575,9 @@
       ],
       "DK": [
        "Prime Video"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -33270,7 +33642,8 @@
        "Sky"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -33304,7 +33677,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -33736,7 +34110,8 @@
      "time": "16:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "Sky"
@@ -33750,6 +34125,9 @@
       ],
       "BG": [
        "Diema Sport"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "Disney+"
@@ -33773,6 +34151,9 @@
       "DK": [
        "Viaplay",
        "TV3"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -33829,7 +34210,8 @@
        "Sky"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -33863,7 +34245,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -33898,6 +34281,9 @@
       "BG": [
        "Diema Sport"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "Disney+"
       ],
@@ -33924,6 +34310,9 @@
       "DK": [
        "Viaplay",
        "TV3"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -34000,6 +34389,9 @@
       "PT": [
        "DAZN"
       ],
+      "PY": [
+       "ESPN"
+      ],
       "RO": [
        "Voyo"
       ],
@@ -34026,7 +34418,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -34203,7 +34596,8 @@
      "time": "15:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "Sky"
@@ -34213,6 +34607,9 @@
       ],
       "BE": [
        "Play Sports"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "Disney+"
@@ -34239,6 +34636,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -34300,7 +34700,8 @@
        "Sky"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -34330,7 +34731,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -34497,7 +34899,8 @@
      "time": "17:30",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "Sky"
@@ -34511,6 +34914,9 @@
       ],
       "BG": [
        "Diema Sport"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "Disney+"
@@ -34538,6 +34944,9 @@
       "DK": [
        "See",
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -34603,7 +35012,8 @@
        "Sky"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -34638,7 +35048,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -39266,6 +39677,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "CazeTV"
       ],
@@ -39284,6 +39698,9 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "Movistar"
@@ -39373,7 +39790,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -39404,6 +39822,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "SportyNet"
       ],
@@ -39419,6 +39840,9 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -39517,7 +39941,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -39537,7 +39962,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -39551,6 +39977,9 @@
       ],
       "BG": [
        "HBO Max"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "CA": [
        "TSN"
@@ -39567,6 +39996,9 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -39631,7 +40063,8 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -39663,7 +40096,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -40136,6 +40570,9 @@
       "BG": [
        "HBO Max"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "CA": [
        "TSN"
       ],
@@ -40148,6 +40585,9 @@
       ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "EE": [
        "Go3"
@@ -40209,13 +40649,17 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport",
@@ -40241,7 +40685,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SuperSport"
@@ -40392,8 +40837,14 @@
       "AU": [
        "beIN Sports"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "FI": [
        "Disney+"
@@ -40411,10 +40862,19 @@
       "NO": [
        "Viaplay"
       ],
+      "PE": [
+       "ESPN"
+      ],
       "PT": [
        "DAZN"
       ],
+      "PY": [
+       "ESPN"
+      ],
       "US": [
+       "ESPN"
+      ],
+      "VE": [
        "ESPN"
       ]
      }
@@ -44468,6 +44928,9 @@
       "BG": [
        "Nova Sport"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "SportyNet"
       ],
@@ -44480,6 +44943,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -44529,13 +44995,17 @@
        "beIN Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Eleven Sports"
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Digi Sport",
@@ -44565,7 +45035,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -44703,8 +45174,14 @@
       "AU": [
        "beIN Sports"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "FI": [
        "Viaplay"
@@ -44723,7 +45200,11 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "SE": [
        "Viaplay"
@@ -44735,7 +45216,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -48393,7 +48875,8 @@
      "time": "15:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -48401,6 +48884,9 @@
       "BE": [
        "DAZN",
        "Proximus"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "BR": [
        "CazeTV"
@@ -48413,6 +48899,9 @@
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -48448,10 +48937,14 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PT": [
        "Sport TV"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Voyo"
@@ -48469,7 +48962,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -51855,10 +52349,14 @@
      "time": "16:30",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "BE": [
        "Play Sports"
+      ],
+      "BO": [
+       "ESPN"
       ],
       "CH": [
        "Sunrise TV"
@@ -51871,6 +52369,9 @@
       ],
       "DE": [
        "Sportdigital"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -51905,6 +52406,9 @@
       "PT": [
        "DAZN"
       ],
+      "PY": [
+       "ESPN"
+      ],
       "SK": [
        "Kanal1"
       ],
@@ -51915,7 +52419,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SupeSport ESPN"
@@ -52083,6 +52588,9 @@
       "BE": [
        "Play Sports"
       ],
+      "BO": [
+       "ESPN"
+      ],
       "BR": [
        "Disney+"
       ],
@@ -52097,6 +52605,9 @@
       ],
       "DE": [
        "Sportdigital"
+      ],
+      "EC": [
+       "ESPN"
       ],
       "ES": [
        "DAZN"
@@ -52125,7 +52636,8 @@
        "ESPN"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Polsat Sport"
@@ -52149,7 +52661,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "ZA": [
        "SupeSport ESPN"
@@ -57873,7 +58386,12 @@
       "Abha",
       "Al Kholood"
      ],
-     "time": "14:40"
+     "time": "14:40",
+     "broadcasters": {
+      "HK": [
+       "HOY TV"
+      ]
+     }
     },
     {
      "date": "2026-12-10",
@@ -112287,7 +112805,8 @@
       ],
       "CZ": [
        "Nova Sport",
-       "Oneplay"
+       "Oneplay",
+       "Prima Sport"
       ],
       "DE": [
        "NHL.tv"
