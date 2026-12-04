@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040428,
- "generated": "2026-12-04T04:28:14Z",
+ "version": 202612040530,
+ "generated": "2026-12-04T05:30:23Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17802,6 +17802,9 @@
        "Oneplay",
        "Sport 1"
       ],
+      "DE": [
+       "DAZN"
+      ],
       "DK": [
        "TV 2"
       ],
@@ -33254,6 +33257,9 @@
       "MT": [
        "TSN"
       ],
+      "MX": [
+       "HBO Max"
+      ],
       "NL": [
        "Viaplay"
       ],
@@ -33448,6 +33454,9 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -33457,6 +33466,9 @@
       ],
       "BR": [
        "Disney+"
+      ],
+      "CH": [
+       "Sky"
       ],
       "CL": [
        "Disney+"
@@ -33470,6 +33482,9 @@
       "CZ": [
        "Canal+",
        "Oneplay"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -33517,6 +33532,7 @@
        "TSN"
       ],
       "MX": [
+       "HBO Max",
        "TNT Sports"
       ],
       "NL": [
@@ -33586,11 +33602,17 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
       "BR": [
        "Disney+"
+      ],
+      "CH": [
+       "Sky"
       ],
       "CL": [
        "Disney+"
@@ -33605,6 +33627,9 @@
        "Canal+",
        "Nova",
        "Oneplay"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -33713,6 +33738,9 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -33726,6 +33754,9 @@
       "BR": [
        "Disney+"
       ],
+      "CH": [
+       "Sky"
+      ],
       "CL": [
        "Disney+"
       ],
@@ -33735,6 +33766,9 @@
       "CZ": [
        "Canal+",
        "Oneplay"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Viaplay",
@@ -33944,6 +33978,7 @@
        "TSN"
       ],
       "MX": [
+       "HBO Max",
        "TNT Sports"
       ],
       "NL": [
@@ -34314,6 +34349,9 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -34328,6 +34366,7 @@
        "Disney+"
       ],
       "CH": [
+       "Sky",
        "Sunrise TV"
       ],
       "CL": [
@@ -39092,6 +39131,9 @@
        "Nova Sport",
        "Oneplay"
       ],
+      "DE": [
+       "DAZN"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -39237,6 +39279,9 @@
        "Nova Sport",
        "Oneplay"
       ],
+      "DE": [
+       "DAZN"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -39368,6 +39413,9 @@
       "CZ": [
        "Nova Sport",
        "Oneplay"
+      ],
+      "DE": [
+       "DAZN"
       ],
       "DK": [
        "Disney+"
@@ -39513,6 +39561,9 @@
       "CZ": [
        "Nova Sport",
        "Oneplay"
+      ],
+      "DE": [
+       "DAZN"
       ],
       "DK": [
        "Disney+"
@@ -43929,6 +43980,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "RO": [
        "Prima Sport"
       ],
@@ -44545,6 +44599,9 @@
       "CZ": [
        "Nova Sport",
        "Oneplay"
+      ],
+      "DE": [
+       "DAZN"
       ],
       "DK": [
        "Viaplay",
@@ -48197,7 +48254,8 @@
        "Coupang Play"
       ],
       "MX": [
-       "FOX"
+       "FOX",
+       "Tubi TV"
       ],
       "NL": [
        "Viaplay"
@@ -52110,6 +52168,9 @@
      ],
      "time": "14:30",
      "broadcasters": {
+      "BR": [
+       "Disney+"
+      ],
       "CZ": [
        "Oneplay"
       ],
