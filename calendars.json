@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612042256,
- "generated": "2026-12-04T22:56:49Z",
+ "version": 202612042313,
+ "generated": "2026-12-04T23:13:30Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -33816,7 +33816,7 @@
      }
     },
     {
-     "date": "2026-12-05",
+     "date": "2026-12-06",
      "title": {
       "it": "Chelsea – Liverpool",
       "en": "Chelsea – Liverpool"
@@ -33983,7 +33983,7 @@
      }
     },
     {
-     "date": "2026-12-05",
+     "date": "2026-12-06",
      "title": {
       "it": "Bournemouth – Hull City",
       "en": "Bournemouth – Hull City"
@@ -34111,7 +34111,7 @@
      }
     },
     {
-     "date": "2026-12-05",
+     "date": "2026-12-06",
      "title": {
       "it": "Aston Villa – Crystal Palace",
       "en": "Aston Villa – Crystal Palace"
@@ -34259,7 +34259,7 @@
      }
     },
     {
-     "date": "2026-12-05",
+     "date": "2026-12-06",
      "title": {
       "it": "Leeds – Ipswich",
       "en": "Leeds – Ipswich"
@@ -34395,7 +34395,7 @@
      }
     },
     {
-     "date": "2026-12-05",
+     "date": "2026-12-06",
      "title": {
       "it": "Manchester United – Coventry",
       "en": "Manchester United – Coventry"
@@ -34552,7 +34552,7 @@
      }
     },
     {
-     "date": "2026-12-05",
+     "date": "2026-12-06",
      "title": {
       "it": "Nottingham Forest – Brighton",
       "en": "Nottingham Forest – Brighton"
@@ -34725,7 +34725,7 @@
      }
     },
     {
-     "date": "2026-12-05",
+     "date": "2026-12-06",
      "title": {
       "it": "Brentford – Manchester City",
       "en": "Brentford – Manchester City"
