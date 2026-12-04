@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612042105,
- "generated": "2026-12-04T21:05:34Z",
+ "version": 202612042256,
+ "generated": "2026-12-04T22:56:49Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -27621,7 +27621,8 @@
        "TNT Sports"
       ],
       "HK": [
-       "beIN Sports"
+       "beIN Sports",
+       "Sky"
       ],
       "HU": [
        "RTL"
@@ -27645,6 +27646,9 @@
       ],
       "MX": [
        "FOX"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
@@ -27782,6 +27786,9 @@
       ],
       "MX": [
        "TNT Sports"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
@@ -27973,7 +27980,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AU": [
        "Paramount+",
@@ -27993,7 +28001,8 @@
       ],
       "CH": [
        "Play RTS",
-       "RTS 2"
+       "RSI La",
+       "RSI Play"
       ],
       "CO": [
        "Disney+"
@@ -28017,11 +28026,15 @@
       "FI": [
        "MTV"
       ],
+      "FR": [
+       "Canal+"
+      ],
       "GB": [
        "TNT Sports"
       ],
       "HK": [
-       "beIN Sports"
+       "beIN Sports",
+       "Sky"
       ],
       "HU": [
        "RTL"
@@ -28044,6 +28057,9 @@
       ],
       "MX": [
        "FOX"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
@@ -28099,7 +28115,8 @@
      "time": "21:00",
      "broadcasters": {
       "AR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "AT": [
        "DAZN"
@@ -28140,6 +28157,9 @@
       "FI": [
        "MTV"
       ],
+      "FR": [
+       "Canal+"
+      ],
       "GB": [
        "TNT Sports"
       ],
@@ -28161,6 +28181,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
@@ -28261,6 +28284,9 @@
       "FI": [
        "MTV"
       ],
+      "FR": [
+       "Canal+"
+      ],
       "GB": [
        "TNT Sports"
       ],
@@ -28286,6 +28312,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
@@ -28358,6 +28387,7 @@
        "HBO Max"
       ],
       "CH": [
+       "Canal+",
        "Sunrise TV"
       ],
       "CL": [
@@ -28408,6 +28438,9 @@
       ],
       "MX": [
        "FOX"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
@@ -28498,6 +28531,9 @@
       "FI": [
        "MTV"
       ],
+      "FR": [
+       "Canal+"
+      ],
       "GB": [
        "TNT Sports"
       ],
@@ -28522,6 +28558,9 @@
       ],
       "MX": [
        "TNT Sports"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
@@ -28648,6 +28687,9 @@
       ],
       "MX": [
        "FOX"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
