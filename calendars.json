@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040731,
- "generated": "2026-12-04T07:31:56Z",
+ "version": 202612040832,
+ "generated": "2026-12-04T08:32:58Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17283,7 +17283,8 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "CazeTV"
       ],
       "CY": [
        "Cytavision"
@@ -34154,7 +34155,8 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "CazeTV"
       ],
       "CH": [
        "Sky"
@@ -39850,6 +39852,7 @@
        "ESPN"
       ],
       "BR": [
+       "CazeTV",
        "SportyNet"
       ],
       "CA": [
@@ -44340,6 +44343,9 @@
        "beIN Sports",
        "M Plus Live"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "IN": [
        "ZEE5"
       ],
@@ -44818,6 +44824,9 @@
       ],
       "BG": [
        "Nova Sport"
+      ],
+      "BR": [
+       "CazeTV"
       ],
       "CA": [
        "OneSoccer"
