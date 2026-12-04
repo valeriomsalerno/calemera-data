@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040224,
- "generated": "2026-12-04T02:24:47Z",
+ "version": 202612040325,
+ "generated": "2026-12-04T03:25:36Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18045,6 +18045,9 @@
       ],
       "AU": [
        "beIN Sports"
+      ],
+      "BE": [
+       "DAZN"
       ],
       "BG": [
        "HBO Max"
@@ -43152,6 +43155,9 @@
       "BO": [
        "ESPN"
       ],
+      "BR": [
+       "SporTV"
+      ],
       "CA": [
        "OneSoccer"
       ],
@@ -43194,6 +43200,9 @@
        "beIN Sports",
        "M Plus Live",
        "Sky"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "HU": [
        "Arena Sport"
@@ -54125,6 +54134,9 @@
       ],
       "AT": [
        "DAZN"
+      ],
+      "BR": [
+       "ESPN"
       ],
       "CA": [
        "beIN Sports"
@@ -111743,6 +111755,27 @@
        "TVA Sports",
        "TSN2 (Montréal)",
        "TSN5 (Ottawa)"
+      ],
+      "CZ": [
+       "Prima Sport"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
       ]
      }
     },
@@ -111760,6 +111793,24 @@
      "broadcasters": {
       "CA": [
        "Sportsnet"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
       ],
       "US": [
        "CHSN (Chicago)"
@@ -111781,6 +111832,24 @@
       "CA": [
        "TSN3 (Winnipeg)"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "Prime Video (Anaheim)"
       ]
@@ -111800,6 +111869,24 @@
      "broadcasters": {
       "CA": [
        "SN+"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
       ],
       "US": [
        "NHL Network",
@@ -111823,6 +111910,28 @@
      "broadcasters": {
       "CA": [
        "SN+"
+      ],
+      "CZ": [
+       "Nova Action",
+       "Oneplay"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "NHL Network",
