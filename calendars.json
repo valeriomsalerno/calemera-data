@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612040631,
- "generated": "2026-12-04T06:31:20Z",
+ "version": 202612040731,
+ "generated": "2026-12-04T07:31:56Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23101,6 +23101,7 @@
        "CazeTV"
       ],
       "CZ": [
+       "Oneplay",
        "Sport 2"
       ],
       "DK": [
@@ -23385,6 +23386,7 @@
        "CazeTV"
       ],
       "CZ": [
+       "Oneplay",
        "Sport 1"
       ],
       "DK": [
@@ -23425,7 +23427,8 @@
        "Disney+"
       ],
       "SK": [
-       "Sport 1"
+       "Sport 1",
+       "Voyo"
       ],
       "TR": [
        "Tabii"
@@ -23580,6 +23583,7 @@
        "RTL"
       ],
       "CZ": [
+       "Oneplay",
        "Sport 2"
       ],
       "DE": [
@@ -23970,6 +23974,10 @@
       "BR": [
        "CazeTV"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -23999,6 +24007,10 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "Tabii"
@@ -29624,6 +29636,10 @@
       "AU": [
        "Stan Sport"
       ],
+      "CZ": [
+       "Oneplay",
+       "Sport 2"
+      ],
       "DE": [
        "Sky"
       ],
@@ -30091,6 +30107,10 @@
       "AU": [
        "Stan Sport"
       ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
       "DE": [
        "Sky"
       ],
@@ -30126,6 +30146,10 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
       ],
       "TR": [
        "TRT 1"
