@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612032322,
- "generated": "2026-12-03T23:22:08Z",
+ "version": 202612040023,
+ "generated": "2026-12-04T00:23:02Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -54143,6 +54143,9 @@
       "ES": [
        "DAZN"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "GR": [
        "Magenta Sport"
       ],
@@ -54158,6 +54161,9 @@
       ],
       "MX": [
        "Claro Sports"
+      ],
+      "NO": [
+       "VG+"
       ],
       "PE": [
        "Paramount+"
@@ -75250,6 +75256,9 @@
      ],
      "time": "01:30",
      "broadcasters": {
+      "FR": [
+       "beIN Sports"
+      ],
       "US": [
        "DAZN CLE (Cleveland)"
       ]
@@ -111328,6 +111337,24 @@
        "Sportsnet One",
        "TVA Sports"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "The Spot (Tampa Bay)"
       ]
@@ -111345,6 +111372,28 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "CZ": [
+       "Oneplay",
+       "Prima Sport"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "Altitude Sports (Colorado)",
        "MSG Networks (New York)"
@@ -111365,6 +111414,24 @@
      "broadcasters": {
       "CA": [
        "Sportsnet"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
       ],
       "US": [
        "HHN (Carolina)",
@@ -111388,6 +111455,24 @@
       "CA": [
        "Sportsnet West"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "NHL Network",
        "SCRIPPS (Vegas)"
@@ -111406,6 +111491,24 @@
      ],
      "time": "02:00",
      "broadcasters": {
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "Wild+ (Minnesota)",
        "NBC Sports Philadelphia (Philadelphia)",
@@ -111425,6 +111528,24 @@
      ],
      "time": "04:00",
      "broadcasters": {
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "ABTV (Los Angeles)",
        "Mammoth+ (Utah)",
@@ -111448,6 +111569,33 @@
        "Sportsnet",
        "TVA Sports"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay",
+       "Prima Sport"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "US": [
        "Prime Video (Dallas)"
       ]
@@ -111468,6 +111616,32 @@
       "CA": [
        "Sportsnet One",
        "TVA Sports"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "NHL Network",
@@ -111490,6 +111664,30 @@
      "broadcasters": {
       "CA": [
        "SN+"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay",
+       "Prima Sport"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "BN+ (St. Louis)",
