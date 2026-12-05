@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612051616,
- "generated": "2026-12-05T16:16:29Z",
+ "version": 202612051719,
+ "generated": "2026-12-05T17:19:58Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17555,7 +17555,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ],
       "ZA": [
        "SuperSport"
@@ -17707,7 +17708,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ],
       "ZA": [
        "SuperSport"
@@ -27380,7 +27382,8 @@
       ],
       "BG": [
        "BNT 1",
-       "BNT News App"
+       "BNT News App",
+       "HBO Max"
       ],
       "BO": [
        "ESPN"
@@ -35354,7 +35357,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ]
      }
     },
@@ -35681,7 +35685,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ],
       "ZA": [
        "SuperSport"
@@ -41760,7 +41765,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ],
       "ZA": [
        "SuperSport"
@@ -46344,7 +46350,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ]
      }
     },
@@ -50634,7 +50641,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ]
      }
     },
@@ -54391,7 +54399,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ],
       "ZA": [
        "SupeSport ESPN"
