@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612050404,
- "generated": "2026-12-05T04:04:52Z",
+ "version": 202612050506,
+ "generated": "2026-12-05T05:06:41Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -28025,6 +28025,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CH": [
+       "Sunrise TV"
+      ],
       "CO": [
        "Disney+"
       ],
@@ -28060,7 +28063,8 @@
        "MEGA"
       ],
       "HK": [
-       "beIN Sports"
+       "beIN Sports",
+       "Sky"
       ],
       "HU": [
        "RTL"
@@ -28080,6 +28084,9 @@
       ],
       "MX": [
        "FOX"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "TV 2"
@@ -53632,6 +53639,12 @@
       "CH": [
        "Sunrise TV"
       ],
+      "CL": [
+       "ESPN"
+      ],
+      "CO": [
+       "ESPN"
+      ],
       "CY": [
        "Cablenet Sports"
       ],
@@ -53679,6 +53692,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "PY": [
+       "ESPN"
       ],
       "RO": [
        "Prima Sport"
@@ -59430,7 +59446,12 @@
       "Al Fayha",
       "Al Fateh"
      ],
-     "time": "13:15"
+     "time": "13:15",
+     "broadcasters": {
+      "BR": [
+       "Canal GOAT"
+      ]
+     }
     },
     {
      "date": "2026-12-05",
@@ -64211,6 +64232,9 @@
      ],
      "time": "20:30",
      "broadcasters": {
+      "BR": [
+       "Canal Gol"
+      ],
       "CH": [
        "Blue Sport 1",
        "Blue Sport",
