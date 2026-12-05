@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612051821,
- "generated": "2026-12-05T18:21:53Z",
+ "version": 202612052026,
+ "generated": "2026-12-05T20:26:11Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18455,7 +18455,58 @@
       "Atalanta",
       "Genoa"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "BR": [
+       "SportyNet"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -18659,9 +18710,54 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
       "IT": [
        "DAZN",
        "Sky"
+      ],
+      "MX": [
+       "Disney+"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -42390,7 +42486,40 @@
       "Espanyol",
       "Celta"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -42426,7 +42555,19 @@
       "Barcelona",
       "Real Sociedad"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "MX": [
+       "Sky"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -42474,7 +42615,37 @@
       "Osasuna",
       "Villarreal"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -42498,7 +42669,37 @@
       "Sevilla",
       "Racing Santander"
      ],
-     "time": "14:00"
+     "time": "14:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -42510,7 +42711,34 @@
       "Valencia",
       "Espanyol"
      ],
-     "time": "16:15"
+     "time": "16:15",
+     "broadcasters": {
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2027-01-03",
@@ -51410,6 +51638,12 @@
      ],
      "time": "17:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
       "FR": [
        "Ligue 1+ 2"
       ]
@@ -51444,6 +51678,12 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
       "FR": [
        "Ligue 1+ 3"
       ]
@@ -51461,6 +51701,12 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
       "FR": [
        "Ligue 1+ 5"
       ]
@@ -51478,6 +51724,12 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
       "FR": [
        "Ligue 1+ 4"
       ]
@@ -115479,6 +115731,24 @@
        "SN+",
        "TVA Sports"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "WWHO (Columbus)",
        "The Spot (Tampa Bay)",
@@ -115499,6 +115769,27 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "CZ": [
+       "Prima Sport"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "NHL Network",
        "MSG Sportsnet (New Jersey)",
@@ -115521,6 +115812,32 @@
       "CA": [
        "SN+",
        "TVA Sports"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "Monumental Sports Network (Washington)"
