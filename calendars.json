@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612052127,
- "generated": "2026-12-05T21:27:08Z",
+ "version": 202612052225,
+ "generated": "2026-12-05T22:25:57Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23126,6 +23126,9 @@
        "Disney+",
        "ESPN"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "PY": [
        "ESPN"
       ],
@@ -23215,6 +23218,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "SE": [
        "Disney+"
       ],
@@ -23286,6 +23292,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -23372,6 +23381,9 @@
        "Disney+",
        "ESPN"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "SE": [
        "Disney+"
       ],
@@ -23433,7 +23445,8 @@
        "TNT Sports"
       ],
       "HK": [
-       "beIN Sports"
+       "beIN Sports",
+       "Sky"
       ],
       "IT": [
        "Sky"
@@ -23447,6 +23460,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "PY": [
        "ESPN"
@@ -23500,6 +23516,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CH": [
+       "Sunrise TV"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 2"
@@ -23526,7 +23545,8 @@
        "TNT Sports"
       ],
       "HK": [
-       "beIN Sports"
+       "beIN Sports",
+       "Sky"
       ],
       "IT": [
        "Sky"
@@ -23540,6 +23560,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "PY": [
        "ESPN"
@@ -23614,6 +23637,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "SE": [
        "Disney+"
       ],
@@ -23656,7 +23682,8 @@
        "CazeTV"
       ],
       "CH": [
-       "Canal+"
+       "Canal+",
+       "Sunrise TV"
       ],
       "DK": [
        "Disney+"
@@ -23694,6 +23721,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -23848,7 +23878,8 @@
        "TNT Sports"
       ],
       "HK": [
-       "beIN Sports"
+       "beIN Sports",
+       "Sky"
       ],
       "IT": [
        "Sky"
@@ -23861,10 +23892,14 @@
        "ESPN"
       ],
       "NO": [
-       "Viaplay"
+       "Viaplay",
+       "TV3"
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -23977,6 +24012,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "SE": [
        "Disney+"
       ],
@@ -24072,6 +24110,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "PY": [
        "ESPN"
@@ -24200,6 +24241,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CH": [
+       "Sunrise TV"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -24236,6 +24280,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -24303,7 +24350,8 @@
        "TNT Sports"
       ],
       "HK": [
-       "beIN Sports"
+       "beIN Sports",
+       "Sky"
       ],
       "IT": [
        "Sky"
@@ -24317,6 +24365,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -24485,6 +24536,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "SE": [
        "Disney+"
@@ -30273,7 +30327,8 @@
        "TNT Sports"
       ],
       "HK": [
-       "beIN Sports"
+       "beIN Sports",
+       "Sky"
       ],
       "IT": [
        "Sky"
@@ -30969,6 +31024,9 @@
       ],
       "BG": [
        "HBO Max"
+      ],
+      "CH": [
+       "Sunrise TV"
       ],
       "DE": [
        "Sky"
