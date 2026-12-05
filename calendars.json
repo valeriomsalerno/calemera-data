@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612051515,
- "generated": "2026-12-05T15:15:12Z",
+ "version": 202612051616,
+ "generated": "2026-12-05T16:16:29Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -34706,7 +34706,7 @@
       "Manchester United",
       "Coventry"
      ],
-     "time": "16:00",
+     "time": "17:35",
      "broadcasters": {
       "AR": [
        "Disney+",
@@ -54680,7 +54680,12 @@
       "Telstar",
       "Willem II"
      ],
-     "time": "20:00"
+     "time": "20:00",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -54692,7 +54697,27 @@
       "Excelsior",
       "AZ Alkmaar"
      ],
-     "time": "16:30"
+     "time": "16:30",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "MX": [
+       "Disney+"
+      ],
+      "NL": [
+       "ESPN"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -54704,7 +54729,12 @@
       "Fortuna Sittard",
       "Sparta Rotterdam"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -54716,7 +54746,12 @@
       "Utrecht",
       "Heerenveen"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "NL": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
