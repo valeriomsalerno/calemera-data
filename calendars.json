@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612051719,
- "generated": "2026-12-05T17:19:58Z",
+ "version": 202612051821,
+ "generated": "2026-12-05T18:21:53Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17251,7 +17251,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ],
       "ZA": [
        "SuperSport"
@@ -18436,7 +18437,8 @@
       ],
       "VE": [
        "Disney+",
-       "ESPN"
+       "ESPN",
+       "Inter"
       ],
       "ZA": [
        "SuperSport"
@@ -57538,7 +57540,36 @@
       "Benfica",
       "Braga"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "AR": [
+       "Prime Video",
+       "Paramount+"
+      ],
+      "CA": [
+       "beIN Sports"
+      ],
+      "EC": [
+       "Paramount+",
+       "DAZN"
+      ],
+      "MX": [
+       "Claro Sports"
+      ],
+      "PE": [
+       "Paramount+"
+      ],
+      "US": [
+       "beIN Sports"
+      ],
+      "UY": [
+       "Paramount+",
+       "DAZN"
+      ],
+      "VE": [
+       "DAZN"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -57550,7 +57581,12 @@
       "Alverca",
       "Gil Vicente"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -57562,7 +57598,12 @@
       "Arouca",
       "Casa Pia"
      ],
-     "time": "21:30"
+     "time": "21:30",
+     "broadcasters": {
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
