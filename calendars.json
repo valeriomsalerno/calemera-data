@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612050059,
- "generated": "2026-12-05T00:59:48Z",
+ "version": 202612050143,
+ "generated": "2026-12-05T01:43:25Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -109992,6 +109992,231 @@
      "teams": [
       "Chicago White Sox",
       "Chicago Cubs"
+     ]
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Tampa Bay Rays – Seattle Mariners",
+      "en": "Tampa Bay Rays – Seattle Mariners"
+     },
+     "teams": [
+      "Tampa Bay Rays",
+      "Seattle Mariners"
+     ],
+     "time": "00:40"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Philadelphia Phillies – Kansas City Royals",
+      "en": "Philadelphia Phillies – Kansas City Royals"
+     },
+     "teams": [
+      "Philadelphia Phillies",
+      "Kansas City Royals"
+     ],
+     "time": "00:40"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Baltimore Orioles – Pittsburgh Pirates",
+      "en": "Baltimore Orioles – Pittsburgh Pirates"
+     },
+     "teams": [
+      "Baltimore Orioles",
+      "Pittsburgh Pirates"
+     ],
+     "time": "01:05"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Toronto Blue Jays – Atlanta Braves",
+      "en": "Toronto Blue Jays – Atlanta Braves"
+     },
+     "teams": [
+      "Toronto Blue Jays",
+      "Atlanta Braves"
+     ],
+     "time": "01:07"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "New York Mets – Washington Nationals",
+      "en": "New York Mets – Washington Nationals"
+     },
+     "teams": [
+      "New York Mets",
+      "Washington Nationals"
+     ],
+     "time": "01:10"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Milwaukee Brewers – Cincinnati Reds",
+      "en": "Milwaukee Brewers – Cincinnati Reds"
+     },
+     "teams": [
+      "Milwaukee Brewers",
+      "Cincinnati Reds"
+     ],
+     "time": "01:40"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Texas Rangers – Athletics",
+      "en": "Texas Rangers – Athletics"
+     },
+     "teams": [
+      "Texas Rangers",
+      "Athletics"
+     ],
+     "time": "02:10"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Minnesota Twins – Cleveland Guardians",
+      "en": "Minnesota Twins – Cleveland Guardians"
+     },
+     "teams": [
+      "Minnesota Twins",
+      "Cleveland Guardians"
+     ],
+     "time": "02:10"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "St. Louis Cardinals – Colorado Rockies",
+      "en": "St. Louis Cardinals – Colorado Rockies"
+     },
+     "teams": [
+      "St. Louis Cardinals",
+      "Colorado Rockies"
+     ],
+     "time": "02:15"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Los Angeles Angels – Detroit Tigers",
+      "en": "Los Angeles Angels – Detroit Tigers"
+     },
+     "teams": [
+      "Los Angeles Angels",
+      "Detroit Tigers"
+     ],
+     "time": "03:38"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Arizona Diamondbacks – Houston Astros",
+      "en": "Arizona Diamondbacks – Houston Astros"
+     },
+     "teams": [
+      "Arizona Diamondbacks",
+      "Houston Astros"
+     ],
+     "time": "03:40"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "San Diego Padres – Miami Marlins",
+      "en": "San Diego Padres – Miami Marlins"
+     },
+     "teams": [
+      "San Diego Padres",
+      "Miami Marlins"
+     ],
+     "time": "03:40"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "San Francisco Giants – Los Angeles Dodgers",
+      "en": "San Francisco Giants – Los Angeles Dodgers"
+     },
+     "teams": [
+      "San Francisco Giants",
+      "Los Angeles Dodgers"
+     ],
+     "time": "04:15"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Toronto Blue Jays – Atlanta Braves",
+      "en": "Toronto Blue Jays – Atlanta Braves"
+     },
+     "teams": [
+      "Toronto Blue Jays",
+      "Atlanta Braves"
+     ],
+     "time": "21:07"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "New York Mets – Washington Nationals",
+      "en": "New York Mets – Washington Nationals"
+     },
+     "teams": [
+      "New York Mets",
+      "Washington Nationals"
+     ],
+     "time": "22:10"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Tampa Bay Rays – Seattle Mariners",
+      "en": "Tampa Bay Rays – Seattle Mariners"
+     },
+     "teams": [
+      "Tampa Bay Rays",
+      "Seattle Mariners"
+     ],
+     "time": "22:10"
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Chicago White Sox – Chicago Cubs",
+      "en": "Chicago White Sox – Chicago Cubs"
+     },
+     "teams": [
+      "Chicago White Sox",
+      "Chicago Cubs"
+     ]
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "San Francisco Giants – Los Angeles Dodgers",
+      "en": "San Francisco Giants – Los Angeles Dodgers"
+     },
+     "teams": [
+      "San Francisco Giants",
+      "Los Angeles Dodgers"
+     ]
+    },
+    {
+     "date": "2027-08-07",
+     "title": {
+      "it": "Boston Red Sox – New York Yankees",
+      "en": "Boston Red Sox – New York Yankees"
+     },
+     "teams": [
+      "Boston Red Sox",
+      "New York Yankees"
      ]
     }
    ],
