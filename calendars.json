@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612052026,
- "generated": "2026-12-05T20:26:11Z",
+ "version": 202612052127,
+ "generated": "2026-12-05T21:27:08Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -26654,6 +26654,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CH": [
        "Canal+",
        "Sunrise TV"
@@ -26947,6 +26950,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CO": [
        "Disney+"
       ],
@@ -27073,6 +27079,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CO": [
        "Disney+"
       ],
@@ -27197,6 +27206,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CH": [
        "Sunrise TV"
@@ -27339,6 +27351,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CH": [
        "Canal+",
@@ -27489,6 +27504,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CO": [
        "Disney+"
       ],
@@ -27624,6 +27642,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CO": [
        "Disney+"
@@ -27761,6 +27782,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CO": [
        "Disney+"
@@ -28177,6 +28201,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CH": [
        "Sunrise TV"
@@ -28820,6 +28847,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CO": [
        "Disney+"
@@ -47007,6 +47037,9 @@
       "AU": [
        "beIN Sports"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -47063,6 +47096,9 @@
       ],
       "AU": [
        "beIN Sports"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "DK": [
        "Viaplay"
@@ -47183,6 +47219,9 @@
       ],
       "BR": [
        "SportyNet"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "DK": [
        "Viaplay"
