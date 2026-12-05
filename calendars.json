@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612050607,
- "generated": "2026-12-05T06:07:16Z",
+ "version": 202612050708,
+ "generated": "2026-12-05T07:08:05Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23101,6 +23101,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "NL": [
+       "Ziggo Sport"
       ],
       "NO": [
        "Viaplay"
