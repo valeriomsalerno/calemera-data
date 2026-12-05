@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612051313,
- "generated": "2026-12-05T13:13:14Z",
+ "version": 202612051414,
+ "generated": "2026-12-05T14:14:11Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -70969,6 +70969,9 @@
       "BG": [
        "DAZN"
       ],
+      "BR": [
+       "ESPN"
+      ],
       "CY": [
        "DAZN"
       ],
@@ -71066,6 +71069,9 @@
        "DAZN",
        "HBO Max"
       ],
+      "BR": [
+       "SporTV 3"
+      ],
       "CO": [
        "ESPN"
       ],
@@ -71109,6 +71115,9 @@
       ],
       "NO": [
        "DAZN"
+      ],
+      "PE": [
+       "ESPN"
       ],
       "PL": [
        "DAZN"
@@ -71509,6 +71518,9 @@
       "NO": [
        "DAZN"
       ],
+      "PE": [
+       "ESPN"
+      ],
       "PL": [
        "DAZN"
       ],
@@ -71622,6 +71634,9 @@
       "BG": [
        "DAZN",
        "HBO Max"
+      ],
+      "BR": [
+       "ESPN"
       ],
       "CY": [
        "DAZN"
@@ -77501,6 +77516,9 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "DAZN MIN (Minnesota)",
        "ClipperVision (LA)"
@@ -77519,6 +77537,12 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "AU": [
+       "ESPN"
+      ],
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "KSBI (Oklahoma City)",
        "Spectrum Sports Net (Los Angeles)"
@@ -114538,6 +114562,7 @@
        "NHL.tv"
       ],
       "DK": [
+       "TV3",
        "Viaplay"
       ],
       "FI": [
@@ -114580,6 +114605,9 @@
       ],
       "FI": [
        "Viaplay"
+      ],
+      "GB": [
+       "Premier Sports"
       ],
       "NO": [
        "Viaplay"
