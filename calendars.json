@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612051112,
- "generated": "2026-12-05T11:12:09Z",
+ "version": 202612051139,
+ "generated": "2026-12-05T11:39:49Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -42150,7 +42150,7 @@
       "Málaga",
       "Elche"
      ],
-     "provisional": true
+     "time": "18:30"
     },
     {
      "date": "2027-01-10",
@@ -42621,7 +42621,7 @@
      "provisional": true
     },
     {
-     "date": "2027-01-03",
+     "date": "2027-01-02",
      "title": {
       "it": "Rayo Vallecano – Atlético Madrid",
       "en": "Rayo Vallecano – Atlético Madrid"
@@ -42630,7 +42630,7 @@
       "Rayo Vallecano",
       "Atlético Madrid"
      ],
-     "provisional": true
+     "time": "14:00"
     },
     {
      "date": "2027-01-10",
@@ -42858,7 +42858,7 @@
       "Celta",
       "Deportivo La Coruña"
      ],
-     "provisional": true
+     "time": "21:00"
     },
     {
      "date": "2027-01-10",
@@ -43065,7 +43065,7 @@
      "provisional": true
     },
     {
-     "date": "2027-01-03",
+     "date": "2027-01-02",
      "title": {
       "it": "Levante – Valencia",
       "en": "Levante – Valencia"
@@ -43074,7 +43074,7 @@
       "Levante",
       "Valencia"
      ],
-     "provisional": true
+     "time": "16:15"
     },
     {
      "date": "2027-01-24",
@@ -44166,7 +44166,7 @@
       "Real Madrid",
       "Getafe"
      ],
-     "provisional": true
+     "time": "16:15"
     },
     {
      "date": "2027-01-24",
@@ -44346,7 +44346,7 @@
       "Villarreal",
       "Sevilla"
      ],
-     "provisional": true
+     "time": "14:00"
     },
     {
      "date": "2027-02-07",
