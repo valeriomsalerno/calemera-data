@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612050143,
- "generated": "2026-12-05T01:43:25Z",
+ "version": 202612050201,
+ "generated": "2026-12-05T02:01:57Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -76803,6 +76803,9 @@
      ],
      "time": "23:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "KJZZ-TV (Utah)",
        "MyMi (Milwaukee)"
@@ -76821,6 +76824,9 @@
      ],
      "time": "00:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "DAZN CLE (Cleveland)"
       ]
@@ -76838,6 +76844,9 @@
      ],
      "time": "00:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "Monumental Sports Network (Washington)"
       ]
@@ -113808,11 +113817,20 @@
       "FI": [
        "Viaplay"
       ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "MX": [
+       "Sky"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PL": [
        "DAZN"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "SK": [
        "Nova Sport",
