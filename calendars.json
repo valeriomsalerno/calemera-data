@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612050201,
- "generated": "2026-12-05T02:01:57Z",
+ "version": 202612050303,
+ "generated": "2026-12-05T03:03:20Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -17305,7 +17305,8 @@
       ],
       "ES": [
        "DAZN",
-       "Movistar"
+       "Movistar",
+       "Orange Futbol"
       ],
       "FI": [
        "MTV"
@@ -18004,7 +18005,8 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -18088,6 +18090,9 @@
        "TV4",
        "DAZN"
       ],
+      "SI": [
+       "Arena Sport"
+      ],
       "SK": [
        "Sport 1",
        "Voyo"
@@ -18142,7 +18147,8 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CA": [
        "TLN",
@@ -18901,6 +18907,9 @@
       ],
       "AT": [
        "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
       ],
       "DK": [
        "TV 2",
@@ -23185,6 +23194,9 @@
       "GB": [
        "TNT Sports"
       ],
+      "IL": [
+       "Sport 1"
+      ],
       "IT": [
        "Sky"
       ],
@@ -26493,6 +26505,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -26635,6 +26648,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -26872,6 +26886,7 @@
        "Viaplay"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -27007,6 +27022,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -27151,6 +27167,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -27286,6 +27303,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -27412,6 +27430,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -27539,6 +27558,7 @@
        "Viaplay"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -33848,7 +33868,8 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CH": [
        "Sky",
@@ -33913,6 +33934,9 @@
        "Disney+",
        "JioStar",
        "JioTV app"
+      ],
+      "IT": [
+       "Sky"
       ],
       "JP": [
        "U-NEXT"
@@ -34001,7 +34025,8 @@
        "Stan Sport"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CL": [
        "Disney+"
@@ -34439,6 +34464,9 @@
       "CO": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Canal+",
        "Oneplay"
@@ -34583,7 +34611,8 @@
        "ESPN"
       ],
       "BR": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CH": [
        "Sky",
@@ -34651,6 +34680,9 @@
        "Disney+",
        "JioStar",
        "JioTV app"
+      ],
+      "IT": [
+       "Sky"
       ],
       "JP": [
        "U-NEXT"
@@ -39899,6 +39931,9 @@
        "M Plus Live",
        "Sky"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "HU": [
        "Spiler 2",
        "TV 2"
@@ -39950,6 +39985,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -40049,6 +40087,9 @@
        "M Plus Live",
        "Sky"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "HU": [
        "Spiler 2",
        "TV 2"
@@ -40098,6 +40139,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -40158,6 +40202,9 @@
       "CA": [
        "TSN"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -40194,6 +40241,9 @@
       "HK": [
        "M Plus Live",
        "Sky"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "HU": [
        "Spiler 2",
@@ -40250,6 +40300,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -40334,7 +40387,8 @@
        "Go3"
       ],
       "ES": [
-       "Movistar"
+       "Movistar",
+       "Orange Futbol"
       ],
       "FI": [
        "Disney+"
@@ -40352,6 +40406,9 @@
       "HK": [
        "M Plus Live",
        "Sky"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "HU": [
        "Spiler 2",
@@ -40408,6 +40465,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -44921,6 +44981,9 @@
        "M Plus Live",
        "Sky"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "IN": [
        "ZEE5"
       ],
@@ -45018,6 +45081,9 @@
       "HK": [
        "beIN Sports",
        "M Plus Live"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "IN": [
        "ZEE5"
@@ -45220,6 +45286,9 @@
        "beIN Sports",
        "M Plus Live"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "IN": [
        "ZEE5"
       ],
@@ -45299,7 +45368,8 @@
        "Nova Sport"
       ],
       "BR": [
-       "CazeTV"
+       "CazeTV",
+       "SporTV"
       ],
       "CA": [
        "OneSoccer"
@@ -45337,6 +45407,9 @@
        "beIN Sports",
        "M Plus Live",
        "Sky"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "HU": [
        "Arena Sport"
@@ -45463,7 +45536,8 @@
        "ESPN"
       ],
       "ES": [
-       "DAZN"
+       "DAZN",
+       "Orange Futbol"
       ],
       "FI": [
        "Viaplay"
@@ -45661,6 +45735,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SI": [
+       "Sport TV"
+      ],
       "SK": [
        "Nova Sport",
        "Voyo"
@@ -45732,6 +45809,9 @@
       "SE": [
        "Viaplay"
       ],
+      "TR": [
+       "S Sport"
+      ],
       "US": [
        "Peacock"
       ],
@@ -45771,6 +45851,9 @@
       "FI": [
        "Viaplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "MX": [
        "FOX",
        "Tubi TV"
@@ -45786,6 +45869,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Peacock"
@@ -45838,6 +45924,9 @@
       "SE": [
        "Viaplay"
       ],
+      "TR": [
+       "S Sport"
+      ],
       "US": [
        "Peacock"
       ],
@@ -45873,6 +45962,9 @@
       "FI": [
        "Viaplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "MX": [
        "FOX",
        "Tubi TV"
@@ -45888,6 +45980,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Peacock"
@@ -45924,6 +46019,9 @@
       "FI": [
        "Viaplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "MX": [
        "FOX",
        "Tubi TV"
@@ -45939,6 +46037,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Peacock"
@@ -45975,6 +46076,9 @@
       "FI": [
        "Viaplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "GB": [
        "BBC"
       ],
@@ -45993,6 +46097,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Peacock"
@@ -46047,6 +46154,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Peacock"
@@ -46105,6 +46215,9 @@
       "SE": [
        "Viaplay"
       ],
+      "TR": [
+       "S Sport"
+      ],
       "US": [
        "Peacock",
        "NBC"
@@ -46159,6 +46272,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Peacock"
@@ -52901,6 +53017,9 @@
       "CO": [
        "ESPN"
       ],
+      "CY": [
+       "Cablenet Sports"
+      ],
       "CZ": [
        "Oneplay"
       ],
@@ -52918,6 +53037,9 @@
       ],
       "GR": [
        "Nova Sports"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "IN": [
        "Eurosport",
@@ -53023,6 +53145,9 @@
       "GR": [
        "Nova Sports"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "IN": [
        "Eurosport",
        "JioTV app"
@@ -53054,6 +53179,9 @@
       ],
       "SK": [
        "Kanal1"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -53190,6 +53318,9 @@
       ],
       "SK": [
        "Kanal1"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -55850,6 +55981,9 @@
        "Paramount+",
        "DSports"
       ],
+      "BR": [
+       "ESPN"
+      ],
       "CA": [
        "beIN Sports"
       ],
@@ -55925,6 +56059,9 @@
        "Prime Video",
        "Paramount+",
        "DSports"
+      ],
+      "BR": [
+       "ESPN"
       ],
       "CA": [
        "beIN Sports"
@@ -56178,6 +56315,9 @@
       "EC": [
        "Paramount+",
        "DAZN"
+      ],
+      "FR": [
+       "beIN Sports"
       ],
       "MX": [
        "Claro Sports"
@@ -63676,6 +63816,12 @@
        "Blue Sport 1",
        "Blue Sport",
        "Blue Sport D1"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
+      "SI": [
+       "SportKlub"
       ]
      }
     },
@@ -64577,6 +64723,9 @@
       "GR": [
        "Magenta Sport"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "KR": [
        "SPOTV Now",
        "SPOTV Prime"
@@ -64585,6 +64734,9 @@
        "beIN Sports"
       ],
       "PT": [
+       "Sport TV"
+      ],
+      "SI": [
        "Sport TV"
       ],
       "US": [
@@ -76755,6 +76907,9 @@
      "broadcasters": {
       "BG": [
        "Diema Sport"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
