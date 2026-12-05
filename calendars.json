@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612051139,
- "generated": "2026-12-05T11:39:49Z",
+ "version": 202612051212,
+ "generated": "2026-12-05T12:12:40Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18927,6 +18927,10 @@
       ],
       "AU": [
        "beIN Sports"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
       ],
       "DK": [
        "TV 2",
@@ -41629,7 +41633,8 @@
        "Disney+"
       ],
       "SK": [
-       "Nova Sport"
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -46199,7 +46204,8 @@
        "Viaplay"
       ],
       "SK": [
-       "Nova Sport"
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -50285,7 +50291,8 @@
        "Viaplay"
       ],
       "SK": [
-       "Nova Sport"
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "beIN Sports"
