@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612042357,
- "generated": "2026-12-04T23:57:55Z",
+ "version": 202612050059,
+ "generated": "2026-12-05T00:59:48Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -70530,7 +70530,8 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
@@ -70604,7 +70605,8 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
@@ -70692,7 +70694,8 @@
        "Sky Sports"
       ],
       "GR": [
-       "DAZN"
+       "DAZN",
+       "ERT 2"
       ],
       "HU": [
        "DAZN"
@@ -70769,7 +70772,8 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN",
@@ -70819,11 +70823,17 @@
      ],
      "time": "22:05",
      "broadcasters": {
+      "AR": [
+       "FOX"
+      ],
       "AT": [
        "DAZN"
       ],
       "BG": [
        "DAZN"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "DAZN"
@@ -70844,7 +70854,8 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
@@ -70896,6 +70907,9 @@
       "AT": [
        "DAZN"
       ],
+      "AU": [
+       "ESPN"
+      ],
       "BG": [
        "DAZN"
       ],
@@ -70918,7 +70932,8 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
@@ -70971,7 +70986,8 @@
        "DAZN"
       ],
       "BG": [
-       "DAZN"
+       "DAZN",
+       "HBO Max"
       ],
       "CY": [
        "DAZN"
@@ -70981,7 +70997,11 @@
        "Oneplay",
        "DAZN"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
+       "TV 2",
        "DAZN"
       ],
       "ES": [
@@ -70995,10 +71015,14 @@
        "DAZN"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "HU": [
        "DAZN"
@@ -71018,6 +71042,9 @@
       "PL": [
        "DAZN"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "RO": [
        "DAZN"
       ],
@@ -71025,11 +71052,15 @@
        "DAZN"
       ],
       "SI": [
+       "Arena Sport",
        "DAZN"
       ],
       "SK": [
        "Nova Sport",
        "Voyo"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "CBS (regional)"
@@ -71048,11 +71079,23 @@
      ],
      "time": "22:25",
      "broadcasters": {
+      "AR": [
+       "FOX"
+      ],
       "AT": [
        "DAZN"
       ],
+      "AU": [
+       "ESPN"
+      ],
       "BG": [
        "DAZN"
+      ],
+      "BR": [
+       "SporTV 2"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "DAZN"
@@ -71074,7 +71117,9 @@
        "beIN Sports"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Channel",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN"
@@ -71091,8 +71136,14 @@
       "LV": [
        "DAZN"
       ],
+      "NL": [
+       "ESPN"
+      ],
       "NO": [
        "DAZN"
+      ],
+      "PE": [
+       "ESPN"
       ],
       "PL": [
        "DAZN"
@@ -76702,13 +76753,37 @@
      ],
      "time": "21:30",
      "broadcasters": {
+      "BG": [
+       "Diema Sport"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
+      "HU": [
+       "Sport 1"
+      ],
+      "PL": [
+       "TVP Sport"
+      ],
+      "SI": [
+       "SportKlub"
+      ],
       "SK": [
        "Nova Sport",
        "Voyo"
+      ],
+      "TR": [
+       "Prime Video"
       ],
       "US": [
        "Arizona's Family 3TV (Phoenix)",
@@ -113421,6 +113496,12 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
       "CA": [
        "Sportsnet One",
        "TVA Sports"
@@ -113431,13 +113512,27 @@
        "Prima Sport"
       ],
       "DE": [
-       "NHL.tv"
+       "NHL.tv",
+       "Sky"
       ],
       "DK": [
        "Viaplay"
       ],
       "FI": [
+       "MTV",
        "Viaplay"
+      ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "HR": [
+       "Arena Sport"
+      ],
+      "HU": [
+       "Spiler 1"
+      ],
+      "NL": [
+       "ESPN"
       ],
       "NO": [
        "Viaplay"
