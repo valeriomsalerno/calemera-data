@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612052225,
- "generated": "2026-12-05T22:25:57Z",
+ "version": 202612052327,
+ "generated": "2026-12-05T23:27:55Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23761,6 +23761,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Play Sports"
+      ],
       "BO": [
        "ESPN"
       ],
@@ -24320,6 +24323,9 @@
       ],
       "AU": [
        "Stan Sport"
+      ],
+      "BE": [
+       "Play Sports"
       ],
       "BG": [
        "Ring",
@@ -26697,6 +26703,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -26847,6 +26855,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -26996,6 +27006,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BO": [
@@ -27125,6 +27137,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BO": [
@@ -27250,6 +27264,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -27395,6 +27411,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -27545,6 +27563,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -27689,6 +27709,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BO": [
@@ -27829,7 +27851,9 @@
        "Stan Sport"
       ],
       "BE": [
-       "Proximus"
+       "Pickx+ Sports",
+       "Proximus",
+       "RTL"
       ],
       "BO": [
        "ESPN"
@@ -27963,6 +27987,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -28104,6 +28130,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -28244,7 +28272,9 @@
        "Stan Sport"
       ],
       "BE": [
-       "Proximus"
+       "Pickx+ Sports",
+       "Proximus",
+       "RTL"
       ],
       "BG": [
        "BTV",
@@ -28384,6 +28414,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -28521,6 +28553,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BO": [
@@ -28643,6 +28677,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BG": [
@@ -28777,6 +28813,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BR": [
@@ -28894,6 +28932,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BO": [
@@ -29024,6 +29064,8 @@
        "Stan Sport"
       ],
       "BE": [
+       "Pickx+ Sports",
+       "Play Sports",
        "Proximus"
       ],
       "BO": [
@@ -30530,6 +30572,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Play Sports"
+      ],
       "DE": [
        "Sky"
       ],
@@ -30889,6 +30934,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Play Sports"
+      ],
       "DE": [
        "Sky"
       ],
@@ -31022,6 +31070,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Play Sports"
+      ],
       "BG": [
        "HBO Max"
       ],
@@ -31098,6 +31149,9 @@
       ],
       "AU": [
        "Stan Sport"
+      ],
+      "BE": [
+       "Play Sports"
       ],
       "DE": [
        "Sky"
@@ -31376,6 +31430,9 @@
       ],
       "AU": [
        "Stan Sport"
+      ],
+      "BE": [
+       "Play Sports"
       ],
       "DE": [
        "Sky"
@@ -46952,6 +47009,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "S Sport"
       ],
@@ -47186,6 +47246,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "S Sport"
       ],
@@ -47242,6 +47305,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -47306,6 +47372,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "S Sport"
       ],
@@ -47363,6 +47432,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "S Sport"
