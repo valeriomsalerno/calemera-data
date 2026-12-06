@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612061826,
- "generated": "2026-12-06T18:26:49Z",
+ "version": 202612061927,
+ "generated": "2026-12-06T19:27:00Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -75226,6 +75226,9 @@
       "SI": [
        "DAZN"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "Fox (regional)"
       ]
@@ -75300,6 +75303,9 @@
       ],
       "SI": [
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "Fox (regional)"
