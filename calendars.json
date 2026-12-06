@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612061414,
- "generated": "2026-12-06T14:14:39Z",
+ "version": 202612061519,
+ "generated": "2026-12-06T15:19:34Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -43076,6 +43076,9 @@
       ],
       "MX": [
        "Sky"
+      ],
+      "US": [
+       "ESPN"
       ]
      }
     },
