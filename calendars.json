@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612060347,
- "generated": "2026-12-06T03:47:15Z",
+ "version": 202612060358,
+ "generated": "2026-12-06T03:58:41Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -91877,6 +91877,34 @@
        "Arizona's Family 3TV (Phoenix)"
       ]
      }
+    },
+    {
+     "date": "2026-12-08",
+     "title": {
+      "it": "Atlanta Hawks – Boston Celtics",
+      "en": "Atlanta Hawks – Boston Celtics"
+     },
+     "teams": [
+      "Atlanta Hawks",
+      "Boston Celtics"
+     ],
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Philadelphia 76ers – Detroit Pistons",
+      "en": "Philadelphia 76ers – Detroit Pistons"
+     },
+     "teams": [
+      "Philadelphia 76ers",
+      "Detroit Pistons"
+     ],
+     "time": "01:00"
     }
    ],
    "sport": {
