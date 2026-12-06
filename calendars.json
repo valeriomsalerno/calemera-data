@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612052327,
- "generated": "2026-12-05T23:27:55Z",
+ "version": 202612060032,
+ "generated": "2026-12-06T00:32:29Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18553,6 +18553,9 @@
        "TV4",
        "DAZN"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "S Sport"
       ],
@@ -18616,6 +18619,9 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -18681,6 +18687,9 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -18807,6 +18816,9 @@
        "TV4",
        "DAZN"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "S Sport"
       ],
@@ -18868,6 +18880,9 @@
        "TV4",
        "DAZN"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "S Sport"
       ],
@@ -18928,6 +18943,9 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -18991,6 +19009,9 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -42301,6 +42322,9 @@
       "PT": [
        "DAZN"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "ESPN"
       ]
@@ -42345,6 +42369,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "ESPN"
@@ -42391,6 +42418,9 @@
       "PT": [
        "DAZN"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "ESPN"
       ]
@@ -42435,6 +42465,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "ESPN"
@@ -42481,6 +42514,9 @@
       "PT": [
        "DAZN"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "ESPN"
       ]
@@ -42525,6 +42561,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "ESPN"
@@ -42571,6 +42610,9 @@
       "PT": [
        "DAZN"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "ESPN"
       ]
@@ -42615,6 +42657,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "ESPN"
@@ -51383,6 +51428,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "beIN Sports"
       ],
@@ -51441,6 +51489,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "beIN Sports"
@@ -51607,6 +51658,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "beIN Sports"
       ],
@@ -51665,6 +51719,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "beIN Sports"
@@ -51725,6 +51782,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "beIN Sports"
       ],
@@ -51783,6 +51843,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "beIN Sports"
@@ -116029,6 +116092,21 @@
        "TSN2 (Montréal)",
        "RDS (Montréal)"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "SCRIPPS (Vegas)"
       ]
@@ -116050,6 +116128,24 @@
        "TSN5 (Ottawa)",
        "RDS2 (Ottawa)"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "Prime Video (Anaheim)"
       ]
@@ -116070,6 +116166,24 @@
       "CA": [
        "Sportsnet"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "NESN (Boston)",
        "SCRIPPS (Florida)"
@@ -116088,6 +116202,24 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "HHN (Carolina)",
        "MSG Networks (New York)",
@@ -116110,6 +116242,24 @@
       "CA": [
        "TSN3 (Winnipeg)"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "NBC Sports Philadelphia (Philadelphia)"
       ]
@@ -116131,6 +116281,24 @@
        "SN+",
        "TVA Sports"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "CHSN (Chicago)",
        "SportsNet Pittsburgh (Pittsburgh)"
@@ -116149,6 +116317,32 @@
      ],
      "time": "02:00",
      "broadcasters": {
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "US": [
        "ESPN+",
        "HULU",
@@ -116171,6 +116365,24 @@
       "CA": [
        "Sportsnet West (Calgary)"
       ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
       "US": [
        "SCRIPPS (Nashville)"
       ]
@@ -116190,6 +116402,24 @@
      "broadcasters": {
       "CA": [
        "Sportsnet One"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
       ],
       "US": [
        "TNT",
@@ -116211,6 +116441,32 @@
      "broadcasters": {
       "CA": [
        "Sportsnet"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
+      "DE": [
+       "NHL.tv"
+      ],
+      "DK": [
+       "Viaplay"
+      ],
+      "FI": [
+       "Viaplay"
+      ],
+      "NO": [
+       "Viaplay"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "SE": [
+       "Viaplay"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "Prime Video (Seattle)",
