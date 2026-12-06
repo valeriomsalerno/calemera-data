@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612062027,
- "generated": "2026-12-06T20:27:32Z",
+ "version": 202612062128,
+ "generated": "2026-12-06T21:28:19Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -29104,6 +29104,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CH": [
        "Canal+",
        "Sunrise TV"
@@ -47830,7 +47833,8 @@
        "S Sport"
       ],
       "US": [
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -48209,7 +48213,8 @@
        "S Sport"
       ],
       "US": [
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -48399,7 +48404,8 @@
        "S Sport"
       ],
       "US": [
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -48453,7 +48459,8 @@
        "S Sport"
       ],
       "US": [
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -48732,7 +48739,8 @@
        "S Sport"
       ],
       "US": [
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -48789,7 +48797,8 @@
        "S Sport"
       ],
       "US": [
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -59317,7 +59326,12 @@
       "Nacional",
       "Moreirense"
      ],
-     "time": "16:30"
+     "time": "16:30",
+     "broadcasters": {
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -59329,7 +59343,12 @@
       "Estrela da Amadora",
       "Marítimo"
      ],
-     "time": "19:00"
+     "time": "19:00",
+     "broadcasters": {
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-21",
@@ -59365,7 +59384,12 @@
       "Santa Clara",
       "Vitória Guimarães"
      ],
-     "time": "21:30"
+     "time": "21:30",
+     "broadcasters": {
+      "US": [
+       "beIN Sports"
+      ]
+     }
     },
     {
      "date": "2026-12-22",
@@ -78515,6 +78539,12 @@
      ],
      "time": "02:30",
      "broadcasters": {
+      "FR": [
+       "beIN Sports"
+      ],
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "ABC"
       ]
@@ -78603,6 +78633,9 @@
      ],
      "time": "21:30",
      "broadcasters": {
+      "SK": [
+       "Voyo"
+      ],
       "US": [
        "KSBI (Oklahoma City)"
       ]
