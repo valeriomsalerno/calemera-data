@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612060158,
- "generated": "2026-12-06T01:58:45Z",
+ "version": 202612060242,
+ "generated": "2026-12-06T02:42:17Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18526,8 +18526,14 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "Disney+"
+      ],
       "DK": [
        "TV 2",
+       "DAZN"
+      ],
+      "ES": [
        "DAZN"
       ],
       "FI": [
@@ -18539,12 +18545,21 @@
       "GB": [
        "DAZN"
       ],
+      "HK": [
+       "M Plus Live"
+      ],
+      "IN": [
+       "ZEE5"
+      ],
       "MX": [
        "Disney+",
        "ESPN"
       ],
       "NO": [
        "VG+"
+      ],
+      "NZ": [
+       "beIN Sports"
       ],
       "PE": [
        "Disney+"
@@ -18568,6 +18583,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -18589,8 +18607,14 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "Disney+"
+      ],
       "DK": [
        "TV 2",
+       "DAZN"
+      ],
+      "ES": [
        "DAZN"
       ],
       "FI": [
@@ -18602,6 +18626,12 @@
       "GB": [
        "DAZN"
       ],
+      "HK": [
+       "M Plus Live"
+      ],
+      "IN": [
+       "ZEE5"
+      ],
       "IT": [
        "DAZN",
        "Sky"
@@ -18612,6 +18642,9 @@
       ],
       "NO": [
        "VG+"
+      ],
+      "NZ": [
+       "beIN Sports"
       ],
       "PE": [
        "Disney+"
@@ -18636,6 +18669,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -18853,8 +18889,14 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "Disney+"
+      ],
       "DK": [
        "TV 2",
+       "DAZN"
+      ],
+      "ES": [
        "DAZN"
       ],
       "FI": [
@@ -18866,12 +18908,21 @@
       "GB": [
        "DAZN"
       ],
+      "HK": [
+       "M Plus Live"
+      ],
+      "IN": [
+       "ZEE5"
+      ],
       "MX": [
        "Disney+",
        "ESPN"
       ],
       "NO": [
        "VG+"
+      ],
+      "NZ": [
+       "beIN Sports"
       ],
       "PE": [
        "Disney+"
@@ -18895,6 +18946,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -35975,6 +36029,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "Disney+"
+      ],
       "CL": [
        "Disney+"
       ],
@@ -35982,10 +36039,14 @@
        "Disney+"
       ],
       "CZ": [
-       "Canal+"
+       "Canal+",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "DAZN"
@@ -35996,7 +36057,11 @@
       "FR": [
        "Canal+"
       ],
+      "HK": [
+       "M Plus Live"
+      ],
       "IN": [
+       "Disney+",
        "JioStar",
        "JioTV app"
       ],
@@ -36005,6 +36070,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "LT": [
+       "Go3"
       ],
       "MX": [
        "FOX"
@@ -36059,6 +36127,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "Disney+"
+      ],
       "CL": [
        "Disney+"
       ],
@@ -36066,10 +36137,14 @@
        "Disney+"
       ],
       "CZ": [
-       "Canal+"
+       "Canal+",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "DAZN"
@@ -36080,7 +36155,11 @@
       "FR": [
        "Canal+"
       ],
+      "HK": [
+       "M Plus Live"
+      ],
       "IN": [
+       "Disney+",
        "JioStar",
        "JioTV app"
       ],
@@ -36089,6 +36168,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "LT": [
+       "Go3"
       ],
       "NL": [
        "Viaplay"
@@ -36119,6 +36201,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -36140,6 +36225,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "Disney+"
+      ],
       "CL": [
        "Disney+"
       ],
@@ -36147,10 +36235,14 @@
        "Disney+"
       ],
       "CZ": [
-       "Canal+"
+       "Canal+",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
+      ],
+      "EE": [
+       "Go3"
       ],
       "ES": [
        "DAZN"
@@ -36161,7 +36253,11 @@
       "FR": [
        "Canal+"
       ],
+      "HK": [
+       "M Plus Live"
+      ],
       "IN": [
+       "Disney+",
        "JioStar",
        "JioTV app"
       ],
@@ -36170,6 +36266,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "LT": [
+       "Go3"
       ],
       "MX": [
        "TNT Sports"
@@ -36203,6 +36302,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -36224,6 +36326,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BR": [
+       "Disney+"
+      ],
       "CL": [
        "Disney+"
       ],
@@ -36231,13 +36336,18 @@
        "Disney+"
       ],
       "CZ": [
-       "Canal+"
+       "Canal+",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
       ],
+      "EE": [
+       "Go3"
+      ],
       "ES": [
-       "DAZN"
+       "DAZN",
+       "Movistar"
       ],
       "FI": [
        "Viaplay"
@@ -36248,7 +36358,14 @@
       "GB": [
        "Sky Sports"
       ],
+      "HK": [
+       "M Plus Live"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
       "IN": [
+       "Disney+",
        "JioStar",
        "JioTV app"
       ],
@@ -36257,6 +36374,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "LT": [
+       "Go3"
       ],
       "NL": [
        "Viaplay"
@@ -36287,6 +36407,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -36409,6 +36532,9 @@
       ],
       "FR": [
        "Canal+"
+      ],
+      "GB": [
+       "TNT Sports"
       ],
       "IN": [
        "JioStar",
@@ -42396,8 +42522,17 @@
       "AU": [
        "beIN Sports"
       ],
+      "CA": [
+       "TSN"
+      ],
+      "DE": [
+       "DAZN"
+      ],
       "DK": [
        "Disney+"
+      ],
+      "ES": [
+       "Movistar"
       ],
       "FI": [
        "Disney+"
@@ -42406,23 +42541,53 @@
        "DAZN",
        "Disney+"
       ],
+      "GB": [
+       "LaLigaTV",
+       "Premier Sports"
+      ],
+      "HK": [
+       "M Plus Live"
+      ],
       "IN": [
        "FanCode"
       ],
+      "JP": [
+       "U-NEXT"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
       "MX": [
+       "Izzi TV",
        "Sky"
       ],
       "NO": [
-       "Viaplay"
+       "Viaplay",
+       "TV 2"
+      ],
+      "NZ": [
+       "beIN Sports"
       ],
       "PT": [
        "DAZN"
       ],
+      "SE": [
+       "Disney+"
+      ],
       "SK": [
        "Voyo"
       ],
+      "TR": [
+       "S Sport"
+      ],
+      "TW": [
+       "DAZN"
+      ],
       "US": [
        "ESPN"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -47089,11 +47254,26 @@
       "AU": [
        "beIN Sports"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DK": [
        "Viaplay"
       ],
+      "ES": [
+       "DAZN"
+      ],
       "FI": [
        "Viaplay"
+      ],
+      "HK": [
+       "M Plus Live"
+      ],
+      "IN": [
+       "ZEE5"
+      ],
+      "KR": [
+       "Coupang Play"
       ],
       "MX": [
        "FOX",
@@ -47104,6 +47284,9 @@
       ],
       "NO": [
        "Viaplay"
+      ],
+      "NZ": [
+       "beIN Sports"
       ],
       "PE": [
        "Disney+"
@@ -47146,11 +47329,17 @@
       "DK": [
        "Viaplay"
       ],
+      "ES": [
+       "DAZN"
+      ],
       "FI": [
        "Viaplay"
       ],
       "FR": [
        "beIN Sports"
+      ],
+      "IN": [
+       "ZEE5"
       ],
       "MX": [
        "FOX",
@@ -47257,14 +47446,26 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "beIN Sports"
       ],
       "CA": [
        "OneSoccer"
       ],
+      "CH": [
+       "Sky"
+      ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
       ],
       "FI": [
        "Viaplay"
@@ -47273,7 +47474,20 @@
        "beIN Sports"
       ],
       "GB": [
-       "BBC"
+       "BBC",
+       "Sky Sports"
+      ],
+      "HK": [
+       "M Plus Live"
+      ],
+      "IE": [
+       "Sky Sports"
+      ],
+      "IN": [
+       "ZEE5"
+      ],
+      "KR": [
+       "Coupang Play"
       ],
       "MX": [
        "FOX",
@@ -47284,6 +47498,9 @@
       ],
       "NO": [
        "Viaplay"
+      ],
+      "NZ": [
+       "beIN Sports"
       ],
       "PE": [
        "Disney+"
@@ -51398,6 +51615,9 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "CA": [
        "beIN Sports"
       ],
@@ -51413,6 +51633,15 @@
       "FR": [
        "Ligue 1+ 2"
       ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
       "MX": [
        "FOX"
       ],
@@ -51425,11 +51654,17 @@
       "PE": [
        "Disney+"
       ],
+      "RO": [
+       "Voyo"
+      ],
       "SE": [
        "Viaplay"
       ],
       "SK": [
        "Voyo"
+      ],
+      "TR": [
+       "beIN Sports"
       ],
       "US": [
        "beIN Sports"
@@ -51439,6 +51674,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -51460,6 +51698,9 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "CA": [
        "beIN Sports"
       ],
@@ -51475,6 +51716,15 @@
       "FR": [
        "Ligue 1+ 4"
       ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
       "MX": [
        "FOX"
       ],
@@ -51487,11 +51737,17 @@
       "PE": [
        "Disney+"
       ],
+      "RO": [
+       "Voyo"
+      ],
       "SE": [
        "Viaplay"
       ],
       "SK": [
        "Voyo"
+      ],
+      "TR": [
+       "beIN Sports"
       ],
       "US": [
        "beIN Sports"
@@ -51519,14 +51775,32 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "DAZN"
+      ],
+      "BR": [
+       "CazeTV"
+      ],
       "DK": [
        "Viaplay"
+      ],
+      "ES": [
+       "DAZN"
       ],
       "FI": [
        "Viaplay"
       ],
       "FR": [
        "Ligue 1+ 5"
+      ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "KR": [
+       "Coupang Play"
       ],
       "MX": [
        "FOX"
@@ -51540,8 +51814,14 @@
       "PE": [
        "Disney+"
       ],
+      "RO": [
+       "Voyo"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "beIN Sports"
       ],
       "UY": [
        "Disney+"
@@ -51569,6 +51849,9 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "CA": [
        "beIN Sports"
       ],
@@ -51584,6 +51867,15 @@
       "FR": [
        "Ligue 1+ 6"
       ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
       "MX": [
        "FOX"
       ],
@@ -51596,8 +51888,14 @@
       "PE": [
        "Disney+"
       ],
+      "RO": [
+       "Voyo"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "TR": [
+       "beIN Sports"
       ],
       "US": [
        "beIN Sports"
@@ -51628,6 +51926,9 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "CazeTV"
+      ],
       "CA": [
        "beIN Sports"
       ],
@@ -51643,6 +51944,18 @@
       "FR": [
        "Ligue 1+ 3"
       ],
+      "GB": [
+       "Ligue 1+"
+      ],
+      "IL": [
+       "Sport 5 Max"
+      ],
+      "IT": [
+       "Ligue 1+"
+      ],
+      "KR": [
+       "Coupang Play"
+      ],
       "MX": [
        "FOX"
       ],
@@ -51655,11 +51968,17 @@
       "PE": [
        "Disney+"
       ],
+      "RO": [
+       "Voyo"
+      ],
       "SE": [
        "Viaplay"
       ],
       "SK": [
        "Voyo"
+      ],
+      "TR": [
+       "beIN Sports"
       ],
       "US": [
        "beIN Sports"
@@ -51669,6 +51988,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
