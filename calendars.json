@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612060657,
- "generated": "2026-12-06T06:57:47Z",
+ "version": 202612061113,
+ "generated": "2026-12-06T11:13:25Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18367,6 +18367,9 @@
       ],
       "HR": [
        "Arena Sport"
+      ],
+      "HU": [
+       "Match 4"
       ],
       "IL": [
        "Sport 3"
@@ -58370,6 +58373,9 @@
      ],
      "time": "21:15",
      "broadcasters": {
+      "GR": [
+       "Magenta Sport"
+      ],
       "PT": [
        "Sport TV"
       ],
@@ -66716,12 +66722,21 @@
       "GB": [
        "Sky Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HU": [
+       "Match 4"
+      ],
       "IE": [
        "Sky Sports"
       ],
       "KR": [
        "SPOTV Now",
        "SPOTV Prime"
+      ],
+      "PL": [
+       "Polsat Sport"
       ],
       "PT": [
        "Sport TV"
@@ -116877,6 +116892,12 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "Sky"
+      ],
+      "BR": [
+       "ESPN"
+      ],
       "CA": [
        "SN+"
       ],
@@ -116885,16 +116906,33 @@
        "Oneplay"
       ],
       "DE": [
-       "NHL.tv"
+       "NHL.tv",
+       "Sky"
       ],
       "DK": [
+       "TV3",
        "Viaplay"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GB": [
+       "ITV"
+      ],
+      "HU": [
+       "Spiler 1"
+      ],
+      "MX": [
+       "Sky"
       ],
       "NO": [
        "Viaplay"
       ],
       "PL": [
        "DAZN"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "SE": [
        "Viaplay"
