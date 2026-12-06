@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612061726,
- "generated": "2026-12-06T17:26:10Z",
+ "version": 202612061826,
+ "generated": "2026-12-06T18:26:49Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -29081,6 +29081,9 @@
       "PT": [
        "DAZN"
       ],
+      "PY": [
+       "ESPN"
+      ],
       "RO": [
        "Digi Sport"
       ],
@@ -29097,7 +29100,8 @@
        "Disney+"
       ],
       "VE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ]
      }
     },
@@ -36527,6 +36531,9 @@
       "LT": [
        "Go3"
       ],
+      "MX": [
+       "FOX"
+      ],
       "NL": [
        "Viaplay"
       ],
@@ -37896,6 +37903,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "MX": [
+       "FOX"
       ],
       "NL": [
        "Viaplay"
@@ -74410,6 +74420,71 @@
      ],
      "time": "02:15",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay",
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN",
+       "Ruutu+"
+      ],
+      "FR": [
+       "DAZN",
+       "beIN Sports"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
+      ],
       "US": [
        "Prime Video"
       ]
@@ -74427,6 +74502,63 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "CBS (regional)"
       ]
@@ -74444,6 +74576,63 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "Fox (regional)"
       ]
@@ -74461,6 +74650,63 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "CBS (regional)"
       ]
@@ -74478,6 +74724,63 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "CBS (regional)"
       ]
@@ -74495,6 +74798,63 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "Fox (regional)"
       ]
@@ -74512,6 +74872,63 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "CBS (regional)"
       ]
@@ -74529,6 +74946,63 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "CBS (regional)"
       ]
@@ -74546,6 +75020,63 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "Fox (regional)"
       ]
@@ -74563,6 +75094,63 @@
      ],
      "time": "22:05",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "CBS (regional)"
       ]
@@ -74580,6 +75168,64 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN",
+       "Ruutu+"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "Fox (regional)"
       ]
@@ -74597,6 +75243,64 @@
      ],
      "time": "22:25",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN",
+       "Ruutu+"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "Fox (regional)"
       ]
@@ -74614,6 +75318,63 @@
      ],
      "time": "22:25",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "Fox (regional)"
       ]
@@ -74631,6 +75392,64 @@
      ],
      "time": "02:20",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN",
+       "Ruutu+"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "NBC"
       ]
@@ -74648,6 +75467,64 @@
      ],
      "time": "02:15",
      "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "BG": [
+       "DAZN"
+      ],
+      "CY": [
+       "DAZN"
+      ],
+      "CZ": [
+       "DAZN"
+      ],
+      "DK": [
+       "DAZN"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "DAZN",
+       "Ruutu+"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "GR": [
+       "DAZN"
+      ],
+      "HU": [
+       "DAZN"
+      ],
+      "IT": [
+       "DAZN"
+      ],
+      "LT": [
+       "DAZN"
+      ],
+      "LV": [
+       "DAZN"
+      ],
+      "NO": [
+       "DAZN"
+      ],
+      "PL": [
+       "DAZN"
+      ],
+      "RO": [
+       "DAZN"
+      ],
+      "SE": [
+       "DAZN"
+      ],
+      "SI": [
+       "DAZN"
+      ],
       "US": [
        "ESPN"
       ]
