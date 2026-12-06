@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612060448,
- "generated": "2026-12-06T04:48:06Z",
+ "version": 202612060604,
+ "generated": "2026-12-06T06:04:17Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -91887,7 +91887,7 @@
      }
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "title": {
       "it": "Atlanta Hawks – Boston Celtics",
       "en": "Atlanta Hawks – Boston Celtics"
@@ -91896,6 +91896,7 @@
       "Atlanta Hawks",
       "Boston Celtics"
      ],
+     "time": "01:00",
      "broadcasters": {
       "US": [
        "Prime Video"
@@ -91913,6 +91914,35 @@
       "Detroit Pistons"
      ],
      "time": "01:00"
+    },
+    {
+     "date": "2026-12-09",
+     "title": {
+      "it": "Memphis Grizzlies – San Antonio Spurs",
+      "en": "Memphis Grizzlies – San Antonio Spurs"
+     },
+     "teams": [
+      "Memphis Grizzlies",
+      "San Antonio Spurs"
+     ],
+     "time": "03:30",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Dallas Mavericks – Portland Trail Blazers",
+      "en": "Dallas Mavericks – Portland Trail Blazers"
+     },
+     "teams": [
+      "Dallas Mavericks",
+      "Portland Trail Blazers"
+     ],
+     "time": "02:00"
     }
    ],
    "sport": {
