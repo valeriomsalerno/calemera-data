@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612061938,
- "generated": "2026-12-06T19:38:43Z",
+ "version": 202612061959,
+ "generated": "2026-12-06T19:59:56Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -70507,6 +70507,18 @@
        "Apple TV"
       ]
      }
+    },
+    {
+     "date": "2026-12-14",
+     "title": {
+      "it": "Charlotte FC – New England Revolution",
+      "en": "Charlotte FC – New England Revolution"
+     },
+     "teams": [
+      "Charlotte FC",
+      "New England Revolution"
+     ],
+     "time": "00:30"
     }
    ],
    "sport": {
