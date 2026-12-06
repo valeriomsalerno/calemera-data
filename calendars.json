@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612061959,
- "generated": "2026-12-06T19:59:56Z",
+ "version": 202612062027,
+ "generated": "2026-12-06T20:27:32Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -19194,9 +19194,55 @@
      ],
      "time": "18:30",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
       "IT": [
        "DAZN",
        "Sky"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -19210,7 +19256,56 @@
       "Lecce",
       "Inter"
      ],
-     "time": "20:45"
+     "time": "20:45",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN",
+       "TNT Sports"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
