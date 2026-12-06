@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612062128,
- "generated": "2026-12-06T21:28:19Z",
+ "version": 202612062228,
+ "generated": "2026-12-06T22:28:19Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23406,6 +23406,9 @@
       "HK": [
        "beIN Sports"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "IT": [
        "Sky"
       ],
@@ -23420,6 +23423,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Polsat Sport"
       ],
       "PT": [
        "DAZN"
@@ -23544,6 +23550,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -23562,8 +23571,14 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IL": [
        "Sport 1"
@@ -23584,8 +23599,15 @@
        "Disney+",
        "ESPN"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -23623,11 +23645,17 @@
       "AU": [
        "Stan Sport"
       ],
+      "BG": [
+       "BTV"
+      ],
       "BO": [
        "ESPN"
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "DK": [
        "Disney+"
@@ -23647,9 +23675,15 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports",
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -23663,6 +23697,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PL": [
+       "Polsat Sport"
       ],
       "PT": [
        "DAZN"
@@ -23722,6 +23759,9 @@
       "CH": [
        "Sunrise TV"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 2"
@@ -23747,9 +23787,15 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports",
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -23764,11 +23810,18 @@
        "Disney+",
        "ESPN"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
       ],
       "PY": [
        "ESPN"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -23828,6 +23881,9 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "IT": [
        "Sky"
       ],
@@ -23843,6 +23899,9 @@
       "PT": [
        "DAZN"
       ],
+      "RO": [
+       "Prima Sport"
+      ],
       "SE": [
        "Disney+"
       ],
@@ -23857,6 +23916,9 @@
       ],
       "VE": [
        "Disney+"
+      ],
+      "ZA": [
+       "SuperSport"
       ]
      }
     },
@@ -23912,6 +23974,9 @@
       "HK": [
        "beIN Sports"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "IT": [
        "Sky"
       ],
@@ -23924,6 +23989,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PL": [
+       "Polsat Sport"
       ],
       "PT": [
        "DAZN"
@@ -23973,6 +24041,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -23991,8 +24062,14 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -24009,6 +24086,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PL": [
+       "Polsat Sport"
       ],
       "PT": [
        "Sport TV"
@@ -24061,6 +24141,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -24083,9 +24166,15 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports",
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -24103,6 +24192,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Polsat Sport"
       ],
       "PT": [
        "DAZN"
@@ -24218,8 +24310,14 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -24298,8 +24396,14 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -24317,11 +24421,17 @@
        "Disney+",
        "ESPN"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
       ],
       "PY": [
        "ESPN"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -24474,8 +24584,14 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -24492,6 +24608,10 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -24543,6 +24663,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -24561,9 +24684,15 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports",
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -24578,8 +24707,15 @@
        "Disney+",
        "ESPN"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -24748,6 +24884,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Polsat Sport"
       ],
       "PT": [
        "DAZN"
@@ -30685,9 +30824,15 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports",
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -30704,8 +30849,14 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Polsat Sport"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "SE": [
        "Disney+"
@@ -30743,6 +30894,9 @@
        "Ring",
        "Voyo"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "DE": [
        "RTL",
        "Sky"
@@ -30762,8 +30916,14 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -31195,6 +31355,9 @@
       "HK": [
        "beIN Sports"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "IT": [
        "Sky"
       ],
@@ -31396,6 +31559,9 @@
       "CH": [
        "Sunrise TV"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "DE": [
        "Sky"
       ],
@@ -31417,8 +31583,14 @@
       "GB": [
        "TNT Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -31434,6 +31606,9 @@
       ],
       "PT": [
        "DAZN"
+      ],
+      "RO": [
+       "Digi Sport"
       ],
       "SE": [
        "Disney+"
@@ -31561,6 +31736,9 @@
       ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
@@ -31819,6 +31997,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "DE": [
        "Sky"
       ],
@@ -31836,6 +32017,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
       ],
       "HK": [
        "beIN Sports"
