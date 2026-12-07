@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612062329,
- "generated": "2026-12-06T23:29:12Z",
+ "version": 202612070006,
+ "generated": "2026-12-07T00:06:07Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -81406,7 +81406,7 @@
      }
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-07",
      "title": {
       "it": "Cleveland Cavaliers – Orlando Magic",
       "en": "Cleveland Cavaliers – Orlando Magic"
@@ -81426,7 +81426,7 @@
      }
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-07",
      "title": {
       "it": "New York Knicks – Washington Wizards",
       "en": "New York Knicks – Washington Wizards"
@@ -81446,7 +81446,7 @@
      }
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-07",
      "title": {
       "it": "Minnesota Timberwolves – LA Clippers",
       "en": "Minnesota Timberwolves – LA Clippers"
@@ -81467,7 +81467,7 @@
      }
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-07",
      "title": {
       "it": "Oklahoma City Thunder – Los Angeles Lakers",
       "en": "Oklahoma City Thunder – Los Angeles Lakers"
@@ -81491,7 +81491,7 @@
      }
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-07",
      "title": {
       "it": "Denver Nuggets – Sacramento Kings",
       "en": "Denver Nuggets – Sacramento Kings"
