@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612071359,
- "generated": "2026-12-07T13:59:21Z",
+ "version": 202612071501,
+ "generated": "2026-12-07T15:01:05Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18502,7 +18502,8 @@
       ],
       "US": [
        "Paramount+",
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -18905,6 +18906,9 @@
       "AT": [
        "DAZN"
       ],
+      "AU": [
+       "beIN Sports"
+      ],
       "BG": [
        "HBO Max"
       ],
@@ -19071,7 +19075,8 @@
       ],
       "US": [
        "Paramount+",
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -19192,6 +19197,9 @@
       ],
       "AT": [
        "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
       ],
       "BG": [
        "HBO Max"
@@ -19424,7 +19432,8 @@
       ],
       "US": [
        "Paramount+",
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -29021,6 +29030,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CH": [
        "Play RTS",
        "RSI La",
@@ -29304,6 +29316,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CO": [
        "Disney+"
@@ -36692,6 +36707,9 @@
        "Canal+",
        "Oneplay"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -36918,6 +36936,9 @@
        "Canal+",
        "Oneplay"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -37037,6 +37058,9 @@
       "CZ": [
        "Canal+",
        "Oneplay"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -37163,6 +37187,9 @@
       "CZ": [
        "Canal+",
        "Oneplay"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -37373,6 +37400,9 @@
        "Canal+",
        "Oneplay"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -37480,6 +37510,12 @@
        "Canal+",
        "Oneplay"
       ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "Prime Video"
+      ],
       "EE": [
        "Go3"
       ],
@@ -37523,6 +37559,9 @@
       ],
       "RO": [
        "Voyo"
+      ],
+      "SE": [
+       "Prime Video"
       ],
       "SK": [
        "Voyo"
@@ -37570,6 +37609,9 @@
       ],
       "CZ": [
        "Canal+"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -38653,6 +38695,9 @@
       "CZ": [
        "Canal+",
        "Oneplay"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -48934,6 +48979,9 @@
       "FR": [
        "beIN Sports"
       ],
+      "GR": [
+       "Nova Sports"
+      ],
       "HK": [
        "beIN Sports",
        "M Plus Live"
@@ -49012,6 +49060,9 @@
       ],
       "FR": [
        "beIN Sports"
+      ],
+      "GR": [
+       "Nova Sports"
       ],
       "HK": [
        "M Plus Live"
@@ -49925,7 +49976,8 @@
        "S Sport"
       ],
       "US": [
-       "Peacock"
+       "Peacock",
+       "NBC"
       ],
       "UY": [
        "Disney+"
@@ -60593,6 +60645,9 @@
        "Paramount+",
        "DAZN"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "MX": [
        "Claro Sports"
       ],
@@ -68793,6 +68848,9 @@
      ],
      "time": "21:00",
      "broadcasters": {
+      "AE": [
+       "Sharjah Sports"
+      ],
       "AU": [
        "beIN Sports"
       ],
