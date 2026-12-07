@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612070209,
- "generated": "2026-12-07T02:09:33Z",
+ "version": 202612070214,
+ "generated": "2026-12-07T02:14:41Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -115189,6 +115189,17 @@
      "teams": [
       "Chicago White Sox",
       "Chicago Cubs"
+     ]
+    },
+    {
+     "date": "2027-08-09",
+     "title": {
+      "it": "Chicago White Sox – Boston Red Sox",
+      "en": "Chicago White Sox – Boston Red Sox"
+     },
+     "teams": [
+      "Chicago White Sox",
+      "Boston Red Sox"
      ]
     }
    ],
