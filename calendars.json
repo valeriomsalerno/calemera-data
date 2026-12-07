@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612070952,
- "generated": "2026-12-07T09:52:59Z",
+ "version": 202612071054,
+ "generated": "2026-12-07T10:54:48Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -76268,11 +76268,23 @@
      ],
      "time": "02:15",
      "broadcasters": {
+      "AR": [
+       "ESPN"
+      ],
       "AT": [
        "DAZN"
       ],
+      "AU": [
+       "ESPN"
+      ],
       "BG": [
        "DAZN"
+      ],
+      "BR": [
+       "ESPN"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CY": [
        "DAZN"
@@ -76281,6 +76293,9 @@
        "Nova Sport",
        "Oneplay",
        "DAZN"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "DAZN"
@@ -76297,13 +76312,18 @@
        "beIN Sports"
       ],
       "GB": [
-       "DAZN"
+       "DAZN",
+       "Sky Sports"
       ],
       "GR": [
        "DAZN",
        "Magenta Sport"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "HU": [
+       "Arena Sport",
        "DAZN"
       ],
       "IT": [
@@ -76315,8 +76335,17 @@
       "LV": [
        "DAZN"
       ],
+      "MX": [
+       "ESPN"
+      ],
+      "NL": [
+       "ESPN"
+      ],
       "NO": [
        "DAZN"
+      ],
+      "PE": [
+       "ESPN"
       ],
       "PL": [
        "DAZN"
@@ -76328,11 +76357,15 @@
        "DAZN"
       ],
       "SI": [
+       "Arena Sport",
        "DAZN"
       ],
       "SK": [
        "Nova Sport",
        "Voyo"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN",
@@ -82838,13 +82871,61 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "AR": [
+       "TNT Sports"
+      ],
+      "AU": [
+       "ESPN"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "BR": [
+       "ESPN"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
       ],
+      "DE": [
+       "Sky"
+      ],
+      "DK": [
+       "HBO Max"
+      ],
+      "FI": [
+       "HBO Max"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
+      "HU": [
+       "Sport 1"
+      ],
+      "MX": [
+       "ESPN"
+      ],
+      "NL": [
+       "ESPN"
+      ],
+      "SE": [
+       "HBO Max"
+      ],
+      "SI": [
+       "SportKlub"
+      ],
       "SK": [
        "Nova Sport",
        "Voyo"
+      ],
+      "TR": [
+       "Prime Video"
       ],
       "US": [
        "NBCSN",
@@ -82863,7 +82944,15 @@
       "Toronto Raptors",
       "Charlotte Hornets"
      ],
-     "time": "01:30"
+     "time": "01:30",
+     "broadcasters": {
+      "PT": [
+       "Sport TV"
+      ],
+      "TR": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-08",
@@ -82877,6 +82966,9 @@
      ],
      "time": "02:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "DAZN (YES) (Brooklyn)"
       ]
@@ -82894,6 +82986,9 @@
      ],
      "time": "02:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "GCSEN (New Orleans)"
       ]
@@ -120417,6 +120512,9 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "BG": [
+       "HBO Max"
+      ],
       "CZ": [
        "Prima Sport"
       ],
@@ -120424,10 +120522,14 @@
        "NHL.tv"
       ],
       "DK": [
+       "TV3",
        "Viaplay"
       ],
       "FI": [
        "Viaplay"
+      ],
+      "GB": [
+       "Premier Sports"
       ],
       "NO": [
        "Viaplay"
@@ -120437,6 +120539,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "US": [
        "NHL Network",
@@ -120474,6 +120579,9 @@
       ],
       "FI": [
        "Viaplay"
+      ],
+      "GB": [
+       "Premier Sports"
       ],
       "NO": [
        "Viaplay"
