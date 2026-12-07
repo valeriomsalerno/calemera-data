@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612071908,
- "generated": "2026-12-07T19:08:57Z",
+ "version": 202612072010,
+ "generated": "2026-12-07T20:10:50Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -19514,7 +19514,55 @@
       "Sassuolo",
       "Parma"
      ],
-     "time": "15:00"
+     "time": "15:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -19528,9 +19576,56 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
       "IT": [
        "DAZN",
        "Sky"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock",
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
       ]
      }
     },
@@ -19598,7 +19693,56 @@
       "Milan",
       "Como"
      ],
-     "time": "18:00"
+     "time": "18:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AT": [
+       "DAZN"
+      ],
+      "DK": [
+       "TV 2",
+       "DAZN"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "FR": [
+       "DAZN"
+      ],
+      "GB": [
+       "DAZN"
+      ],
+      "MX": [
+       "Disney+",
+       "ESPN"
+      ],
+      "NO": [
+       "VG+"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "SE": [
+       "TV4",
+       "DAZN"
+      ],
+      "TR": [
+       "S Sport"
+      ],
+      "US": [
+       "Paramount+",
+       "Peacock",
+       "NBC"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -44538,7 +44682,37 @@
       "Alavés",
       "Elche"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-21",
@@ -44589,7 +44763,22 @@
       "Celta",
       "Atlético Madrid"
      ],
-     "time": "16:15"
+     "time": "16:15",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -44601,7 +44790,22 @@
       "Deportivo La Coruña",
       "Real Madrid"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-20",
@@ -44613,7 +44817,37 @@
       "Getafe",
       "Levante"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -44667,7 +44901,37 @@
       "Rayo Vallecano",
       "Málaga"
      ],
-     "time": "14:00"
+     "time": "14:00",
+     "broadcasters": {
+      "AT": [
+       "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
+      ],
+      "DK": [
+       "Disney+"
+      ],
+      "FI": [
+       "Disney+"
+      ],
+      "FR": [
+       "DAZN",
+       "Disney+"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "US": [
+       "ESPN"
+      ]
+     }
     },
     {
      "date": "2026-12-19",
@@ -69411,7 +69675,12 @@
       "Hearts",
       "Hibernian"
      ],
-     "time": "13:00"
+     "time": "13:00",
+     "broadcasters": {
+      "GB": [
+       "Sky Sports"
+      ]
+     }
     },
     {
      "date": "2027-01-02",
