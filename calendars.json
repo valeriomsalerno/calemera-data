@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612070006,
- "generated": "2026-12-07T00:06:07Z",
+ "version": 202612070209,
+ "generated": "2026-12-07T02:09:33Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -70936,6 +70936,18 @@
       "New England Revolution"
      ],
      "time": "00:30"
+    },
+    {
+     "date": "2026-12-13",
+     "title": {
+      "it": "Vancouver Whitecaps – St. Louis CITY SC",
+      "en": "Vancouver Whitecaps – St. Louis CITY SC"
+     },
+     "teams": [
+      "Vancouver Whitecaps",
+      "St. Louis CITY SC"
+     ],
+     "time": "03:00"
     }
    ],
    "sport": {
