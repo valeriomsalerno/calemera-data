@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612071705,
- "generated": "2026-12-07T17:05:22Z",
+ "version": 202612071908,
+ "generated": "2026-12-07T19:08:57Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -37416,6 +37416,9 @@
       "LT": [
        "Go3"
       ],
+      "MX": [
+       "TNT Sports"
+      ],
       "NL": [
        "Viaplay"
       ],
@@ -37525,6 +37528,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MX": [
+       "TNT Sports"
       ],
       "NL": [
        "Viaplay"
@@ -57663,7 +57669,8 @@
        "DAZN"
       ],
       "MX": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "NL": [
        "ESPN"
@@ -65939,7 +65946,27 @@
       "Royale Union SG",
       "Club Brugge"
      ],
-     "time": "18:30"
+     "time": "18:30",
+     "broadcasters": {
+      "AR": [
+       "DAZN"
+      ],
+      "BO": [
+       "DAZN"
+      ],
+      "EC": [
+       "DAZN"
+      ],
+      "PY": [
+       "DAZN"
+      ],
+      "UY": [
+       "DAZN"
+      ],
+      "VE": [
+       "DAZN"
+      ]
+     }
     },
     {
      "date": "2026-12-26",
@@ -66210,7 +66237,27 @@
       "Charleroi",
       "Genk"
      ],
-     "time": "20:45"
+     "time": "20:45",
+     "broadcasters": {
+      "AR": [
+       "DAZN"
+      ],
+      "BO": [
+       "DAZN"
+      ],
+      "EC": [
+       "DAZN"
+      ],
+      "PY": [
+       "DAZN"
+      ],
+      "UY": [
+       "DAZN"
+      ],
+      "VE": [
+       "DAZN"
+      ]
+     }
     },
     {
      "date": "2026-12-26",
@@ -66393,7 +66440,27 @@
       "Standard Liège",
       "Anderlecht"
      ],
-     "time": "13:30"
+     "time": "13:30",
+     "broadcasters": {
+      "AR": [
+       "DAZN"
+      ],
+      "BO": [
+       "DAZN"
+      ],
+      "EC": [
+       "DAZN"
+      ],
+      "PY": [
+       "DAZN"
+      ],
+      "UY": [
+       "DAZN"
+      ],
+      "VE": [
+       "DAZN"
+      ]
+     }
     },
     {
      "date": "2027-01-23",
