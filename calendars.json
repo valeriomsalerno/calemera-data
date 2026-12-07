@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612071257,
- "generated": "2026-12-07T12:57:39Z",
+ "version": 202612071359,
+ "generated": "2026-12-07T13:59:21Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -27758,7 +27758,8 @@
        "Sport TV"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -120629,6 +120630,9 @@
       "DK": [
        "Viaplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -120655,6 +120659,9 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "BG": [
+       "HBO Max"
+      ],
       "CA": [
        "TSN5 (Ottawa)",
        "RDS2 (Ottawa)"
@@ -120676,6 +120683,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "US": [
        "Prime Video (Anaheim)"
@@ -120811,6 +120821,9 @@
      ],
      "time": "01:30",
      "broadcasters": {
+      "AU": [
+       "ESPN"
+      ],
       "CA": [
        "SN+",
        "TVA Sports"
@@ -120823,6 +120836,9 @@
       ],
       "FI": [
        "Viaplay"
+      ],
+      "MX": [
+       "Sky"
       ],
       "NO": [
        "Viaplay"
