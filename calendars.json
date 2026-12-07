@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612070748,
- "generated": "2026-12-07T07:48:15Z",
+ "version": 202612070849,
+ "generated": "2026-12-07T08:49:51Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18644,6 +18644,10 @@
       "BR": [
        "Disney+"
       ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
       "DK": [
        "TV 2",
        "DAZN"
@@ -18705,6 +18709,7 @@
        "Arena Sport"
       ],
       "SK": [
+       "Sport 1",
        "Voyo"
       ],
       "TR": [
@@ -18755,6 +18760,10 @@
        "TLN",
        "VIVA"
       ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
       "DK": [
        "TV 2",
        "DAZN"
@@ -18796,6 +18805,7 @@
        "DAZN"
       ],
       "SK": [
+       "Sport 1",
        "Voyo"
       ],
       "TR": [
@@ -18905,6 +18915,10 @@
        "TLN",
        "VIVA"
       ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
       "DK": [
        "TV 2",
        "DAZN"
@@ -18946,6 +18960,7 @@
        "DAZN"
       ],
       "SK": [
+       "Sport 1",
        "Voyo"
       ],
       "TR": [
@@ -19094,6 +19109,10 @@
        "TLN",
        "VIVA"
       ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
       "DE": [
        "DAZN"
       ],
@@ -19138,6 +19157,7 @@
        "DAZN"
       ],
       "SK": [
+       "Sport 1",
        "Voyo"
       ],
       "TR": [
@@ -19178,6 +19198,10 @@
       ],
       "BR": [
        "Disney+"
+      ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
       ],
       "DK": [
        "TV 2",
@@ -19222,6 +19246,7 @@
        "DAZN"
       ],
       "SK": [
+       "Sport 1",
        "Voyo"
       ],
       "TR": [
@@ -37185,6 +37210,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "beIN Sports"
       ],
@@ -37283,6 +37311,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "beIN Sports"
@@ -37388,6 +37419,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "beIN Sports"
       ],
@@ -37481,6 +37515,9 @@
        "DAZN"
       ],
       "RO": [
+       "Voyo"
+      ],
+      "SK": [
        "Voyo"
       ],
       "TR": [
@@ -38665,6 +38702,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "beIN Sports"
@@ -43381,6 +43421,9 @@
       "HK": [
        "M Plus Live"
       ],
+      "HR": [
+       "SportKlub"
+      ],
       "IN": [
        "FanCode"
       ],
@@ -43422,6 +43465,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -43950,6 +43996,10 @@
       "CA": [
        "TSN"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DE": [
        "DAZN"
       ],
@@ -44000,6 +44050,7 @@
        "Disney+"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -44039,6 +44090,10 @@
       ],
       "CA": [
        "TSN"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Disney+"
@@ -44086,6 +44141,7 @@
        "Disney+"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -44126,6 +44182,10 @@
       "CA": [
        "TSN"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -44172,6 +44232,7 @@
        "Disney+"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -44209,6 +44270,10 @@
       "CA": [
        "TSN"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -44255,6 +44320,7 @@
        "Disney+"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -49124,6 +49190,10 @@
       "CA": [
        "OneSoccer"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -49165,6 +49235,7 @@
        "Sport TV"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -49206,6 +49277,10 @@
       "CA": [
        "OneSoccer"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -49235,6 +49310,7 @@
        "Viaplay"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -49279,6 +49355,10 @@
       "CA": [
        "OneSoccer"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -49323,6 +49403,7 @@
        "Sport TV"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -53859,6 +53940,10 @@
       "CA": [
        "beIN Sports"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -53899,6 +53984,7 @@
        "Viaplay"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -53938,6 +54024,10 @@
       ],
       "CA": [
        "beIN Sports"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
@@ -53979,6 +54069,7 @@
        "Viaplay"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -54018,6 +54109,10 @@
       ],
       "CA": [
        "beIN Sports"
+      ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
       ],
       "DK": [
        "Viaplay"
@@ -54059,6 +54154,7 @@
        "Viaplay"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "TR": [
@@ -57276,6 +57372,9 @@
       "CH": [
        "Sunrise TV"
       ],
+      "CZ": [
+       "Oneplay"
+      ],
       "DE": [
        "Sportdigital"
       ],
@@ -57329,6 +57428,9 @@
      "broadcasters": {
       "AR": [
        "Disney+"
+      ],
+      "CZ": [
+       "Oneplay"
       ],
       "DE": [
        "Sportdigital"
@@ -57401,6 +57503,9 @@
       "AR": [
        "Disney+"
       ],
+      "CZ": [
+       "Oneplay"
+      ],
       "DE": [
        "Sportdigital"
       ],
@@ -57453,6 +57558,9 @@
       ],
       "CH": [
        "Sunrise TV"
+      ],
+      "CZ": [
+       "Oneplay"
       ],
       "DE": [
        "Sportdigital"
@@ -60413,6 +60521,9 @@
       "AR": [
        "Prime Video",
        "Paramount+"
+      ],
+      "CZ": [
+       "Oneplay"
       ],
       "DE": [
        "Sportdigital"
@@ -68693,6 +68804,9 @@
       ],
       "GR": [
        "Magenta Sport"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "HU": [
        "Match 4"
@@ -76996,6 +77110,8 @@
        "DAZN"
       ],
       "CZ": [
+       "Nova Sport",
+       "Oneplay",
        "DAZN"
       ],
       "DK": [
@@ -77045,6 +77161,7 @@
        "DAZN"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "US": [
@@ -77074,6 +77191,8 @@
        "DAZN"
       ],
       "CZ": [
+       "Nova Sport",
+       "Oneplay",
        "DAZN"
       ],
       "DK": [
@@ -77123,6 +77242,7 @@
        "DAZN"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "US": [
@@ -80026,10 +80146,15 @@
      ],
      "time": "02:30",
      "broadcasters": {
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "FR": [
        "beIN Sports"
       ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "US": [
@@ -80120,7 +80245,12 @@
      ],
      "time": "21:30",
      "broadcasters": {
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "SK": [
+       "Nova Sport",
        "Voyo"
       ],
       "US": [
