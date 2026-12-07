@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612070554,
- "generated": "2026-12-07T05:54:56Z",
+ "version": 202612070646,
+ "generated": "2026-12-07T06:46:41Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -43505,7 +43505,8 @@
       ],
       "MX": [
        "Izzi TV",
-       "Sky"
+       "Sky",
+       "ViX Premium"
       ],
       "NO": [
        "Viaplay",
@@ -63301,6 +63302,9 @@
       ],
       "FR": [
        "DAZN"
+      ],
+      "MX": [
+       "FOX"
       ],
       "US": [
        "FOX"
