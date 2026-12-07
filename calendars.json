@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612070347,
- "generated": "2026-12-07T03:47:16Z",
+ "version": 202612070438,
+ "generated": "2026-12-07T04:38:16Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -19250,6 +19250,9 @@
       "AU": [
        "beIN Sports"
       ],
+      "BG": [
+       "HBO Max"
+      ],
       "BR": [
        "Disney+",
        "ESPN"
@@ -19277,9 +19280,16 @@
       "GB": [
        "DAZN"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports",
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IN": [
        "ZEE5"
@@ -19295,6 +19305,12 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PL": [
+       "Eleven Sports"
+      ],
+      "RO": [
+       "Digi Sport"
       ],
       "SE": [
        "TV4",
@@ -43439,6 +43455,9 @@
       "AU": [
        "beIN Sports"
       ],
+      "BG": [
+       "HBO Max"
+      ],
       "BO": [
        "ESPN"
       ],
@@ -43503,6 +43522,9 @@
       ],
       "PY": [
        "ESPN"
+      ],
+      "RO": [
+       "Digi Sport"
       ],
       "SE": [
        "Disney+"
@@ -48478,6 +48500,9 @@
       "AU": [
        "beIN Sports"
       ],
+      "BG": [
+       "Diema Sport"
+      ],
       "BO": [
        "ESPN"
       ],
@@ -48512,9 +48537,13 @@
       "GB": [
        "BBC"
       ],
+      "GR": [
+       "Nova Sports"
+      ],
       "HK": [
        "beIN Sports",
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
       ],
       "IN": [
        "ZEE5"
@@ -48539,11 +48568,20 @@
        "Disney+",
        "ESPN"
       ],
+      "PL": [
+       "Eleven Sports"
+      ],
       "PY": [
        "ESPN"
       ],
+      "RO": [
+       "Digi Sport"
+      ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "Sport TV"
       ],
       "SK": [
        "Nova Sport",
@@ -53205,6 +53243,9 @@
       "AT": [
        "DAZN"
       ],
+      "BG": [
+       "Diema Sport"
+      ],
       "BR": [
        "CazeTV"
       ],
@@ -53233,6 +53274,9 @@
       "HK": [
        "beIN Sports"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "IT": [
        "Ligue 1+"
       ],
@@ -53251,11 +53295,17 @@
       "PE": [
        "Disney+"
       ],
+      "PL": [
+       "Eleven Sports"
+      ],
       "RO": [
        "Voyo"
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "SK": [
        "Nova Sport",
