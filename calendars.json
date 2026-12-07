@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612072010,
- "generated": "2026-12-07T20:10:50Z",
+ "version": 202612072113,
+ "generated": "2026-12-07T21:13:19Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23629,6 +23629,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -23723,6 +23726,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DE": [
        "RTL"
       ],
@@ -23810,6 +23816,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -23890,6 +23899,9 @@
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CY": [
        "Cytavision"
@@ -24003,6 +24015,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CY": [
        "Cytavision"
       ],
@@ -24115,6 +24130,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CH": [
        "Sunrise TV"
       ],
@@ -24225,6 +24243,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -24308,6 +24329,9 @@
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CH": [
        "Canal+",
@@ -24403,6 +24427,9 @@
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CY": [
        "Cytavision"
@@ -24503,6 +24530,9 @@
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CY": [
        "Cytavision"
@@ -24644,6 +24674,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -24733,6 +24766,9 @@
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CH": [
        "RTL",
@@ -24848,6 +24884,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -24926,6 +24965,9 @@
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CH": [
        "Sunrise TV"
@@ -25029,6 +25071,9 @@
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CY": [
        "Cytavision"
@@ -25142,6 +25187,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -25230,6 +25278,9 @@
       ],
       "BR": [
        "CazeTV"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CZ": [
        "Nova Sport",
@@ -28757,6 +28808,9 @@
       "BR": [
        "HBO Max"
       ],
+      "CA": [
+       "OneSoccer"
+      ],
       "CH": [
        "Sunrise TV"
       ],
@@ -29975,6 +30029,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CH": [
        "Sunrise TV"
@@ -44109,7 +44166,8 @@
        "Premier Sports"
       ],
       "HK": [
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
       ],
       "IN": [
        "FanCode"
