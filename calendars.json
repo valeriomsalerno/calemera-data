@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612071501,
- "generated": "2026-12-07T15:01:05Z",
+ "version": 202612071602,
+ "generated": "2026-12-07T16:02:50Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -29181,6 +29181,9 @@
       ],
       "BR": [
        "HBO Max"
+      ],
+      "CA": [
+       "OneSoccer"
       ],
       "CL": [
        "Disney+"
@@ -68878,6 +68881,9 @@
       ],
       "IE": [
        "Sky Sports"
+      ],
+      "IT": [
+       "Como TV"
       ],
       "KR": [
        "SPOTV Now",
