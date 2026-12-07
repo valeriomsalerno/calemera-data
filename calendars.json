@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612071054,
- "generated": "2026-12-07T10:54:48Z",
+ "version": 202612071257,
+ "generated": "2026-12-07T12:57:39Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -27554,7 +27554,8 @@
        "OneSoccer"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -27628,7 +27629,8 @@
        "ESPN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -27821,7 +27823,8 @@
        "Sunrise TV"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -28060,7 +28063,8 @@
        "Prima Sport"
       ],
       "SE": [
-       "Viaplay"
+       "Viaplay",
+       "V Ultra"
       ],
       "SK": [
        "Nova Sport",
@@ -28275,7 +28279,8 @@
        "OneSoccer"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -28345,7 +28350,8 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
