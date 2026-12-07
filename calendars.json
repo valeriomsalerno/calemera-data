@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612070849,
- "generated": "2026-12-07T08:49:51Z",
+ "version": 202612070952,
+ "generated": "2026-12-07T09:52:59Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -120331,6 +120331,9 @@
       ],
       "GB": [
        "ITV"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "HU": [
        "Spiler 1"
