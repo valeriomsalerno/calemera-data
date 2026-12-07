@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612070234,
- "generated": "2026-12-07T02:34:59Z",
+ "version": 202612070245,
+ "generated": "2026-12-07T02:45:21Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -71788,7 +71788,195 @@
       "Vancouver Whitecaps",
       "St. Louis CITY SC"
      ],
-     "time": "03:00"
+     "time": "03:00",
+     "broadcasters": {
+      "AE": [
+       "Apple TV"
+      ],
+      "AR": [
+       "Apple TV"
+      ],
+      "AT": [
+       "Apple TV"
+      ],
+      "AU": [
+       "Apple TV"
+      ],
+      "BE": [
+       "Apple TV"
+      ],
+      "BG": [
+       "Apple TV"
+      ],
+      "BO": [
+       "Apple TV"
+      ],
+      "BR": [
+       "Apple TV"
+      ],
+      "CA": [
+       "Apple TV"
+      ],
+      "CH": [
+       "Apple TV"
+      ],
+      "CL": [
+       "Apple TV"
+      ],
+      "CO": [
+       "Apple TV"
+      ],
+      "CR": [
+       "Apple TV"
+      ],
+      "CY": [
+       "Apple TV"
+      ],
+      "CZ": [
+       "Apple TV"
+      ],
+      "DE": [
+       "Apple TV"
+      ],
+      "DK": [
+       "Apple TV"
+      ],
+      "DO": [
+       "Apple TV"
+      ],
+      "EC": [
+       "Apple TV"
+      ],
+      "EE": [
+       "Apple TV"
+      ],
+      "ES": [
+       "Apple TV"
+      ],
+      "FI": [
+       "Apple TV"
+      ],
+      "FR": [
+       "Apple TV"
+      ],
+      "GB": [
+       "Apple TV"
+      ],
+      "GR": [
+       "Apple TV"
+      ],
+      "GT": [
+       "Apple TV"
+      ],
+      "HK": [
+       "Apple TV"
+      ],
+      "HR": [
+       "Apple TV"
+      ],
+      "HU": [
+       "Apple TV"
+      ],
+      "ID": [
+       "Apple TV"
+      ],
+      "IE": [
+       "Apple TV"
+      ],
+      "IL": [
+       "Apple TV"
+      ],
+      "IN": [
+       "Apple TV"
+      ],
+      "IT": [
+       "Apple TV"
+      ],
+      "JP": [
+       "Apple TV"
+      ],
+      "KR": [
+       "Apple TV"
+      ],
+      "LT": [
+       "Apple TV"
+      ],
+      "LU": [
+       "Apple TV"
+      ],
+      "LV": [
+       "Apple TV"
+      ],
+      "MT": [
+       "Apple TV"
+      ],
+      "MX": [
+       "Apple TV"
+      ],
+      "NL": [
+       "Apple TV"
+      ],
+      "NO": [
+       "Apple TV"
+      ],
+      "NZ": [
+       "Apple TV"
+      ],
+      "PA": [
+       "Apple TV"
+      ],
+      "PE": [
+       "Apple TV"
+      ],
+      "PH": [
+       "Apple TV"
+      ],
+      "PL": [
+       "Apple TV"
+      ],
+      "PT": [
+       "Apple TV"
+      ],
+      "PY": [
+       "Apple TV"
+      ],
+      "RO": [
+       "Apple TV"
+      ],
+      "SA": [
+       "Apple TV"
+      ],
+      "SE": [
+       "Apple TV"
+      ],
+      "SG": [
+       "Apple TV"
+      ],
+      "SI": [
+       "Apple TV"
+      ],
+      "SK": [
+       "Apple TV"
+      ],
+      "TR": [
+       "Apple TV"
+      ],
+      "TW": [
+       "Apple TV"
+      ],
+      "US": [
+       "Apple TV"
+      ],
+      "UY": [
+       "Apple TV"
+      ],
+      "VE": [
+       "Apple TV"
+      ],
+      "ZA": [
+       "Apple TV"
+      ]
+     }
     }
    ],
    "sport": {
