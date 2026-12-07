@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612071602,
- "generated": "2026-12-07T16:02:50Z",
+ "version": 202612071705,
+ "generated": "2026-12-07T17:05:22Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23780,8 +23780,15 @@
       "IL": [
        "Sport 1"
       ],
+      "IN": [
+       "Sony Sports TEN"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now",
+       "SPOTV Prime"
       ],
       "LT": [
        "Go3"
@@ -23843,7 +23850,8 @@
        "Stan Sport"
       ],
       "BG": [
-       "BTV"
+       "BTV",
+       "Voyo"
       ],
       "BO": [
        "ESPN"
@@ -23882,8 +23890,15 @@
       "HR": [
        "Arena Sport"
       ],
+      "IN": [
+       "Sony Sports TEN"
+      ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now",
+       "SPOTV Prime+"
       ],
       "LT": [
        "Go3"
@@ -23909,6 +23924,9 @@
       ],
       "TR": [
        "Tabii"
+      ],
+      "TW": [
+       "ELTA Sports"
       ],
       "US": [
        "Paramount+"
@@ -24083,6 +24101,10 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now",
+       "SPOTV Prime"
       ],
       "LT": [
        "Go3"
@@ -24375,6 +24397,10 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now",
+       "SPOTV Prime+"
       ],
       "LT": [
        "Go3"
@@ -24894,6 +24920,10 @@
       "IT": [
        "Sky"
       ],
+      "KR": [
+       "SPOTV Now",
+       "SPOTV Prime"
+      ],
       "LT": [
        "Go3"
       ],
@@ -24923,6 +24953,9 @@
       ],
       "TR": [
        "Tabii"
+      ],
+      "TW": [
+       "ELTA Sports"
       ],
       "US": [
        "Paramount+",
@@ -24988,6 +25021,9 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
       ],
       "LT": [
        "Go3"
@@ -25072,6 +25108,9 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "KR": [
+       "SPOTV Now"
       ],
       "LT": [
        "Go3"
@@ -28588,6 +28627,7 @@
        "Oneplay"
       ],
       "DK": [
+       "TV3",
        "Viaplay"
       ],
       "EC": [
@@ -28627,13 +28667,18 @@
       ],
       "IN": [
        "JioTV app",
-       "Sony LIV"
+       "Sony LIV",
+       "Sony Sports TEN"
       ],
       "IT": [
        "Sky"
       ],
+      "JP": [
+       "WOWOW"
+      ],
       "KR": [
-       "SPOTV Now"
+       "SPOTV Now",
+       "SPOTV Prime"
       ],
       "LT": [
        "Go3"
@@ -28671,6 +28716,9 @@
       ],
       "TR": [
        "Tabii"
+      ],
+      "TW": [
+       "ELTA Sports"
       ],
       "US": [
        "Paramount+",
@@ -28745,7 +28793,8 @@
        "DAZN"
       ],
       "DK": [
-       "Viaplay"
+       "Viaplay",
+       "TV3"
       ],
       "EC": [
        "ESPN"
@@ -28779,13 +28828,15 @@
       ],
       "IN": [
        "JioTV app",
-       "Sony LIV"
+       "Sony LIV",
+       "Sony Sports TEN"
       ],
       "IT": [
        "Sky"
       ],
       "KR": [
-       "SPOTV Now"
+       "SPOTV Now",
+       "SPOTV Prime+"
       ],
       "LT": [
        "Go3"
@@ -28825,6 +28876,9 @@
       ],
       "TR": [
        "Tabii"
+      ],
+      "TW": [
+       "ELTA Sports"
       ],
       "US": [
        "Paramount+"
@@ -28899,6 +28953,7 @@
        "DAZN"
       ],
       "DK": [
+       "TV3",
        "Viaplay"
       ],
       "EC": [
@@ -28933,15 +28988,24 @@
       "HU": [
        "RTL"
       ],
+      "IE": [
+       "RTE 2",
+       "RTE Player"
+      ],
       "IN": [
        "JioTV app",
-       "Sony LIV"
+       "Sony LIV",
+       "Sony Sports TEN"
       ],
       "IT": [
        "Sky"
       ],
+      "JP": [
+       "WOWOW"
+      ],
       "KR": [
-       "SPOTV Now"
+       "SPOTV Now",
+       "SPOTV Prime"
       ],
       "LT": [
        "Go3"
@@ -28980,6 +29044,9 @@
       ],
       "TR": [
        "Tabii"
+      ],
+      "TW": [
+       "ELTA Sports"
       ],
       "US": [
        "Paramount+"
@@ -29087,7 +29154,8 @@
       ],
       "IN": [
        "JioTV app",
-       "Sony LIV"
+       "Sony LIV",
+       "Sony Sports TEN"
       ],
       "IT": [
        "Amazon Prime"
@@ -29130,6 +29198,9 @@
       ],
       "TR": [
        "Tabii"
+      ],
+      "TW": [
+       "ELTA Sports"
       ],
       "US": [
        "Paramount+"
@@ -29337,6 +29408,7 @@
        "DAZN"
       ],
       "DK": [
+       "TV3",
        "Viaplay"
       ],
       "EC": [
@@ -29375,13 +29447,18 @@
       ],
       "IN": [
        "JioTV app",
-       "Sony LIV"
+       "Sony LIV",
+       "Sony Sports TEN"
       ],
       "IT": [
        "Sky"
       ],
+      "JP": [
+       "WOWOW"
+      ],
       "KR": [
-       "SPOTV Now"
+       "SPOTV Now",
+       "SPOTV Prime+"
       ],
       "LT": [
        "Go3"
@@ -29660,13 +29737,15 @@
       ],
       "IN": [
        "JioTV app",
-       "Sony LIV"
+       "Sony LIV",
+       "Sony Sports TEN"
       ],
       "IT": [
        "Sky"
       ],
       "KR": [
-       "SPOTV Now"
+       "SPOTV Now",
+       "SPOTV Prime"
       ],
       "LT": [
        "Go3"
@@ -31158,6 +31237,9 @@
       "HR": [
        "Arena Sport"
       ],
+      "IN": [
+       "Sony Sports TEN"
+      ],
       "IT": [
        "Sky"
       ],
@@ -32040,6 +32122,9 @@
       ],
       "HK": [
        "beIN Sports"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IT": [
        "Sky"
