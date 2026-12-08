@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612082218,
- "generated": "2026-12-08T22:18:11Z",
+ "version": 202612082234,
+ "generated": "2026-12-08T22:34:00Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -91343,7 +91343,9 @@
      "time": "21:00",
      "broadcasters": {
       "US": [
-       "Prime Video"
+       "Prime Video",
+       "KFAA-TV (Dallas)",
+       "MavsTV (Dallas)"
       ]
      }
     },
