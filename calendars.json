@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612081953,
- "generated": "2026-12-08T19:53:33Z",
+ "version": 202612082014,
+ "generated": "2026-12-08T20:14:51Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -24410,6 +24410,9 @@
       "SE": [
        "Disney+"
       ],
+      "SK": [
+       "Voyo"
+      ],
       "TR": [
        "Tabii"
       ],
@@ -25101,6 +25104,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "Digi Sport",
@@ -31158,7 +31164,42 @@
       "Fenerbahçe",
       "Villarreal"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -31170,7 +31211,42 @@
       "Sabah",
       "Napoli"
      ],
-     "time": "18:45"
+     "time": "18:45",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -31182,7 +31258,42 @@
       "Como",
       "Paris Saint-Germain"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -31194,7 +31305,42 @@
       "Manchester United",
       "Bayern München"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -31206,7 +31352,42 @@
       "Leipzig",
       "Shakhtar Donetsk"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -31218,7 +31399,42 @@
       "Lens",
       "Manchester City"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -31230,7 +31446,42 @@
       "Real Betis",
       "Arsenal"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -31242,7 +31493,42 @@
       "Sporting CP",
       "Barcelona"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-20",
@@ -31254,7 +31540,42 @@
       "Viking",
       "PSV Eindhoven"
      ],
-     "time": "21:00"
+     "time": "21:00",
+     "broadcasters": {
+      "AR": [
+       "Disney+"
+      ],
+      "AU": [
+       "Stan Sport"
+      ],
+      "CL": [
+       "Disney+"
+      ],
+      "CO": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "MTV"
+      ],
+      "HU": [
+       "RTL"
+      ],
+      "PE": [
+       "Disney+"
+      ],
+      "US": [
+       "Paramount+"
+      ],
+      "UY": [
+       "Disney+"
+      ],
+      "VE": [
+       "Disney+"
+      ]
+     }
     },
     {
      "date": "2027-01-27",
@@ -31956,6 +32277,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "Paramount+"
@@ -71007,6 +71331,10 @@
      ],
      "time": "15:30",
      "broadcasters": {
+      "CZ": [
+       "Oneplay",
+       "Premier Sport"
+      ],
       "GB": [
        "Sky Sports"
       ],
@@ -133725,6 +134053,7 @@
      "time": "02:00",
      "broadcasters": {
       "CA": [
+       "Sportsnet",
        "Sportsnet One"
       ],
       "US": [
@@ -133785,7 +134114,7 @@
      "time": "04:00",
      "broadcasters": {
       "CA": [
-       "Sportsnet 360"
+       "SN+"
       ],
       "US": [
        "ESPN+",
