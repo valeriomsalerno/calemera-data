@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612080324,
- "generated": "2026-12-08T03:24:36Z",
+ "version": 202612080426,
+ "generated": "2026-12-08T04:26:49Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -19415,6 +19415,10 @@
       "IN": [
        "ZEE5"
       ],
+      "KR": [
+       "SPOTV Now",
+       "SPOTV Prime"
+      ],
       "MX": [
        "Disney+"
       ],
@@ -37212,7 +37216,8 @@
        "Nova Sports"
       ],
       "HK": [
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
       ],
       "HR": [
        "Arena Sport"
@@ -37240,6 +37245,9 @@
       "NO": [
        "Viaplay"
       ],
+      "NZ": [
+       "Sky"
+      ],
       "PE": [
        "Disney+"
       ],
@@ -37260,6 +37268,9 @@
       ],
       "TR": [
        "beIN Sports"
+      ],
+      "TW": [
+       "ELTA Sports"
       ],
       "US": [
        "NBC"
@@ -49610,6 +49621,7 @@
        "Disney+"
       ],
       "AT": [
+       "RTL",
        "Sky"
       ],
       "AU": [
@@ -49628,6 +49640,7 @@
        "OneSoccer"
       ],
       "CH": [
+       "RTL",
        "Sky"
       ],
       "CZ": [
@@ -49635,6 +49648,7 @@
        "Oneplay"
       ],
       "DE": [
+       "RTL",
        "Sky"
       ],
       "DK": [
@@ -49704,6 +49718,9 @@
       ],
       "TR": [
        "S Sport"
+      ],
+      "TW": [
+       "ELTA Sports"
       ],
       "US": [
        "Peacock",
@@ -49852,12 +49869,16 @@
       "FI": [
        "Viaplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "GR": [
        "Nova Sports"
       ],
       "HK": [
        "beIN Sports",
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
       ],
       "IN": [
        "ZEE5"
@@ -64469,6 +64490,9 @@
      ],
      "time": "12:40",
      "broadcasters": {
+      "IN": [
+       "FanCode"
+      ],
       "MX": [
        "FOX"
       ],
@@ -64511,6 +64535,12 @@
       "FR": [
        "DAZN"
       ],
+      "IN": [
+       "FanCode"
+      ],
+      "IT": [
+       "Sportitalia Solo Calcio"
+      ],
       "MX": [
        "FOX"
       ],
@@ -64548,6 +64578,13 @@
       ],
       "FR": [
        "DAZN"
+      ],
+      "IN": [
+       "FanCode"
+      ],
+      "IT": [
+       "Como TV",
+       "Sportitalia"
       ],
       "US": [
        "FOX"
