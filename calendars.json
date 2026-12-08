@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612082119,
- "generated": "2026-12-08T21:19:19Z",
+ "version": 202612082218,
+ "generated": "2026-12-08T22:18:11Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -134368,6 +134368,9 @@
      ],
      "time": "01:30",
      "broadcasters": {
+      "CA": [
+       "SN+"
+      ],
       "US": [
        "ESPN+",
        "HULU",
