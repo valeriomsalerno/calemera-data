@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612081146,
- "generated": "2026-12-08T11:46:29Z",
+ "version": 202612081250,
+ "generated": "2026-12-08T12:50:44Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -29171,6 +29171,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "TW": [
