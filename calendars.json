@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612080642,
- "generated": "2026-12-08T06:42:03Z",
+ "version": 202612080733,
+ "generated": "2026-12-08T07:33:28Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18471,6 +18471,10 @@
        "Disney+",
        "SportyNet"
       ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
       "DK": [
        "TV 2",
        "DAZN"
@@ -18513,6 +18517,10 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -18880,6 +18888,10 @@
       "BR": [
        "Disney+"
       ],
+      "CZ": [
+       "Oneplay",
+       "Sport 1"
+      ],
       "DK": [
        "TV 2",
        "DAZN"
@@ -18925,6 +18937,10 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SK": [
+       "Sport 1",
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -38236,6 +38252,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "US": [
        "NBC"
@@ -61719,6 +61738,9 @@
       "CH": [
        "Sunrise TV"
       ],
+      "CZ": [
+       "Oneplay"
+      ],
       "DE": [
        "Sportdigital"
       ],
@@ -61746,6 +61768,9 @@
       ],
       "SE": [
        "TV4"
+      ],
+      "SK": [
+       "Kanal1"
       ],
       "TR": [
        "beIN Sports"
