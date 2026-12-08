@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612081806,
- "generated": "2026-12-08T18:06:44Z",
+ "version": 202612081910,
+ "generated": "2026-12-08T19:10:41Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -39075,6 +39075,9 @@
       "KR": [
        "Coupang Play"
       ],
+      "MX": [
+       "FOX"
+      ],
       "NL": [
        "Viaplay"
       ],
@@ -39155,6 +39158,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "MX": [
+       "FOX"
       ],
       "NL": [
        "Viaplay"
@@ -39317,6 +39323,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "MX": [
+       "FOX"
       ],
       "NL": [
        "Viaplay"
@@ -44674,9 +44683,9 @@
        "TSN"
       ],
       "MX": [
+       "Canal 5",
        "Izzi TV",
-       "Sky",
-       "ViX Premium"
+       "Sky"
       ],
       "NO": [
        "Viaplay",
