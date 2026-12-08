@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612072317,
- "generated": "2026-12-07T23:17:36Z",
+ "version": 202612080017,
+ "generated": "2026-12-08T00:17:38Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -44837,6 +44837,9 @@
       "DK": [
        "Disney+"
       ],
+      "ES": [
+       "Movistar"
+      ],
       "FI": [
        "Disney+"
       ],
@@ -44847,11 +44850,24 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
       ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -44885,12 +44901,37 @@
       "AT": [
        "DAZN"
       ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar"
+      ],
+      "FI": [
+       "Disney+"
+      ],
       "FR": [
        "DAZN",
        "Disney+"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
+      ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -44912,12 +44953,38 @@
       "AT": [
        "DAZN"
       ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "Movistar",
+       "Orange Futbol"
+      ],
+      "FI": [
+       "Disney+"
+      ],
       "FR": [
        "DAZN",
        "Disney+"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
+      ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -44939,12 +45006,37 @@
       "AT": [
        "DAZN"
       ],
+      "DK": [
+       "Disney+"
+      ],
+      "ES": [
+       "DAZN"
+      ],
+      "FI": [
+       "Disney+"
+      ],
       "FR": [
        "DAZN",
        "Disney+"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
+      ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
+      "PT": [
+       "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -44972,6 +45064,9 @@
       "DK": [
        "Disney+"
       ],
+      "ES": [
+       "DAZN"
+      ],
       "FI": [
        "Disney+"
       ],
@@ -44982,11 +45077,24 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
       ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -45014,6 +45122,9 @@
       "DK": [
        "Disney+"
       ],
+      "ES": [
+       "Movistar"
+      ],
       "FI": [
        "Disney+"
       ],
@@ -45024,11 +45135,24 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
       ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -45056,6 +45180,9 @@
       "DK": [
        "Disney+"
       ],
+      "ES": [
+       "DAZN"
+      ],
       "FI": [
        "Disney+"
       ],
@@ -45066,11 +45193,24 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
       ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -45098,6 +45238,9 @@
       "DK": [
        "Disney+"
       ],
+      "ES": [
+       "DAZN"
+      ],
       "FI": [
        "Disney+"
       ],
@@ -45108,11 +45251,24 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
       ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
@@ -45137,6 +45293,9 @@
       "DK": [
        "Disney+"
       ],
+      "ES": [
+       "Movistar"
+      ],
       "FI": [
        "Disney+"
       ],
@@ -45147,11 +45306,24 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "MX": [
        "Sky"
       ],
+      "NO": [
+       "Viaplay",
+       "TV 2"
+      ],
       "PT": [
        "DAZN"
+      ],
+      "SE": [
+       "Disney+"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "ESPN"
