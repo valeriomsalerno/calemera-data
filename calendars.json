@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612081353,
- "generated": "2026-12-08T13:53:32Z",
+ "version": 202612081457,
+ "generated": "2026-12-08T14:57:36Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -27865,7 +27865,8 @@
        "Arena Sport"
       ],
       "HU": [
-       "RTL"
+       "RTL",
+       "Sport 1"
       ],
       "IE": [
        "Virgin Media Player",
@@ -29115,7 +29116,8 @@
        "Arena Sport"
       ],
       "HU": [
-       "RTL"
+       "RTL",
+       "Sport 1"
       ],
       "IE": [
        "Virgin Media Player",
@@ -29285,7 +29287,8 @@
        "Arena Sport"
       ],
       "HU": [
-       "RTL"
+       "RTL",
+       "Sport 2"
       ],
       "IN": [
        "JioTV app",
@@ -29616,7 +29619,8 @@
        "Arena Sport"
       ],
       "HU": [
-       "RTL"
+       "RTL",
+       "Sport 2"
       ],
       "IL": [
        "Sport 5 Max"
@@ -29913,7 +29917,8 @@
        "Arena Sport"
       ],
       "HU": [
-       "RTL"
+       "RTL",
+       "Sport 1"
       ],
       "IE": [
        "Virgin Media Player",
@@ -30209,6 +30214,9 @@
       ],
       "GB": [
        "TNT Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
       ],
       "HK": [
        "beIN Sports"
@@ -38374,6 +38382,9 @@
       "DE": [
        "Sky"
       ],
+      "DK": [
+       "Viaplay"
+      ],
       "ES": [
        "DAZN"
       ],
@@ -38410,6 +38421,9 @@
       ],
       "RO": [
        "Voyo"
+      ],
+      "SE": [
+       "Viaplay"
       ],
       "TR": [
        "beIN Sports"
@@ -54901,6 +54915,9 @@
       "BR": [
        "CazeTV"
       ],
+      "CA": [
+       "beIN Sports"
+      ],
       "DK": [
        "Viaplay"
       ],
@@ -54947,6 +54964,9 @@
        "Viaplay"
       ],
       "TR": [
+       "beIN Sports"
+      ],
+      "US": [
        "beIN Sports"
       ],
       "UY": [
@@ -77879,6 +77899,9 @@
       "PL": [
        "DAZN"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "RO": [
        "DAZN"
       ],
@@ -78681,7 +78704,8 @@
        "Ruutu+"
       ],
       "FR": [
-       "DAZN"
+       "DAZN",
+       "beIN Sports"
       ],
       "GB": [
        "DAZN"
@@ -78834,7 +78858,8 @@
        "Ruutu+"
       ],
       "FR": [
-       "DAZN"
+       "DAZN",
+       "beIN Sports"
       ],
       "GB": [
        "DAZN"
@@ -78909,7 +78934,8 @@
        "Ruutu+"
       ],
       "FR": [
-       "DAZN"
+       "DAZN",
+       "beIN Sports"
       ],
       "GB": [
        "DAZN"
@@ -81628,6 +81654,9 @@
       "FR": [
        "beIN Sports"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "SK": [
        "Nova Sport",
        "Voyo"
@@ -81723,6 +81752,9 @@
       "CZ": [
        "Nova Sport",
        "Oneplay"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "SK": [
        "Nova Sport",
@@ -84510,6 +84542,9 @@
      "broadcasters": {
       "FR": [
        "beIN Sports"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "US": [
        "DAZN CLE (Cleveland)"
@@ -96975,6 +97010,15 @@
       "DE": [
        "Magenta Sport"
       ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "IT": [
+       "Sky"
+      ],
+      "TR": [
+       "S Sport"
+      ],
       "US": [
        "Yahoo Sports"
       ]
@@ -96994,6 +97038,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97011,6 +97061,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97028,6 +97084,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97045,6 +97107,15 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97067,7 +97138,11 @@
        "Magenta Sport"
       ],
       "FI": [
-       "Ruutu+"
+       "Ruutu+",
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97088,6 +97163,12 @@
       ],
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97109,6 +97190,12 @@
       "DE": [
        "Magenta Sport"
       ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
+      ],
       "US": [
        "Yahoo Sports"
       ]
@@ -97128,6 +97215,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97147,7 +97240,11 @@
        "Magenta Sport"
       ],
       "FI": [
-       "Ruutu+"
+       "Ruutu+",
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97165,6 +97262,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Yahoo Sports"
@@ -97185,6 +97288,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97202,6 +97311,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97219,6 +97334,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "Yahoo Sports"
@@ -97239,6 +97360,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97256,6 +97383,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97275,7 +97408,11 @@
        "Magenta Sport"
       ],
       "FI": [
-       "Ruutu+"
+       "Ruutu+",
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97293,6 +97430,12 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97310,6 +97453,15 @@
      "broadcasters": {
       "DE": [
        "Magenta Sport"
+      ],
+      "FI": [
+       "Veikkaus TV"
+      ],
+      "PT": [
+       "Sport TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -97329,7 +97481,11 @@
        "Magenta Sport"
       ],
       "FI": [
-       "Ruutu+"
+       "Ruutu+",
+       "Veikkaus TV"
+      ],
+      "TR": [
+       "S Sport"
       ]
      }
     },
@@ -125580,12 +125736,25 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "AR": [
+       "ESPN"
+      ],
+      "AU": [
+       "ESPN"
+      ],
+      "BR": [
+       "ESPN"
+      ],
+      "CO": [
+       "ESPN"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
       ],
       "DE": [
-       "NHL.tv"
+       "NHL.tv",
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -125593,8 +125762,20 @@
       "FI": [
        "Viaplay"
       ],
+      "GB": [
+       "Premier Sports"
+      ],
+      "MX": [
+       "Sky"
+      ],
+      "NL": [
+       "ESPN"
+      ],
       "NO": [
        "Viaplay"
+      ],
+      "PE": [
+       "ESPN"
       ],
       "PL": [
        "DAZN"
@@ -125664,6 +125845,9 @@
      ],
      "time": "03:30",
      "broadcasters": {
+      "AU": [
+       "ESPN"
+      ],
       "CZ": [
        "Prima Sport"
       ],
@@ -125676,6 +125860,9 @@
       "FI": [
        "Viaplay"
       ],
+      "GB": [
+       "Premier Sports"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -125684,6 +125871,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "SK": [
        "Voyo"
