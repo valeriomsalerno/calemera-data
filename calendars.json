@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612080232,
- "generated": "2026-12-08T02:32:27Z",
+ "version": 202612080324,
+ "generated": "2026-12-08T03:24:36Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23698,6 +23698,9 @@
        "Disney+",
        "ESPN"
       ],
+      "AT": [
+       "Canal+"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -24133,6 +24136,9 @@
       "IT": [
        "Sky"
       ],
+      "JP": [
+       "WOWOW"
+      ],
       "KR": [
        "SPOTV Now",
        "SPOTV Prime+"
@@ -24323,6 +24329,9 @@
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CY": [
+       "Omonia TV"
       ],
       "DK": [
        "Disney+"
@@ -24889,6 +24898,10 @@
       "IT": [
        "Sky"
       ],
+      "KR": [
+       "SPOTV Now",
+       "SPOTV Prime"
+      ],
       "LT": [
        "Go3"
       ],
@@ -25350,6 +25363,9 @@
      "broadcasters": {
       "AR": [
        "Disney+"
+      ],
+      "AT": [
+       "Servus TV"
       ],
       "AU": [
        "Stan Sport"
@@ -28944,6 +28960,9 @@
        "Disney+",
        "ESPN"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Paramount+",
        "Stan Sport"
@@ -29107,7 +29126,8 @@
        "FOX"
       ],
       "AT": [
-       "DAZN"
+       "DAZN",
+       "Sky"
       ],
       "AU": [
        "Paramount+",
@@ -29268,7 +29288,8 @@
        "FOX"
       ],
       "AT": [
-       "DAZN"
+       "DAZN",
+       "Sky"
       ],
       "AU": [
        "Paramount+",
@@ -29435,6 +29456,9 @@
        "Disney+",
        "ESPN"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Paramount+",
        "Stan Sport"
@@ -29590,7 +29614,8 @@
        "ESPN"
       ],
       "AT": [
-       "DAZN"
+       "DAZN",
+       "Canal+"
       ],
       "AU": [
        "Stan Sport"
@@ -29726,7 +29751,8 @@
        "FOX"
       ],
       "AT": [
-       "DAZN"
+       "DAZN",
+       "Sky"
       ],
       "AU": [
        "Paramount+",
@@ -29883,7 +29909,8 @@
        "ESPN"
       ],
       "AT": [
-       "DAZN"
+       "DAZN",
+       "Sky"
       ],
       "AU": [
        "Stan Sport"
@@ -30025,7 +30052,8 @@
        "ESPN"
       ],
       "AT": [
-       "DAZN"
+       "DAZN",
+       "Sky"
       ],
       "AU": [
        "Paramount+",
@@ -30062,7 +30090,8 @@
        "DAZN"
       ],
       "DK": [
-       "Viaplay"
+       "Viaplay",
+       "TV3"
       ],
       "EC": [
        "ESPN"
@@ -30098,6 +30127,9 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "JP": [
+       "WOWOW"
       ],
       "KR": [
        "SPOTV Now",
@@ -30169,7 +30201,8 @@
        "Disney+"
       ],
       "AT": [
-       "DAZN"
+       "DAZN",
+       "Sky"
       ],
       "AU": [
        "Stan Sport"
@@ -32268,6 +32301,9 @@
       ],
       "IT": [
        "Sky"
+      ],
+      "JP": [
+       "WOWOW"
       ],
       "LT": [
        "Go3"
