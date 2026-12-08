@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612081250,
- "generated": "2026-12-08T12:50:44Z",
+ "version": 202612081353,
+ "generated": "2026-12-08T13:53:32Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -29498,7 +29498,8 @@
        "Prima Sport"
       ],
       "SE": [
-       "Viaplay"
+       "Viaplay",
+       "V Ultra"
       ],
       "SI": [
        "Kanal A"
@@ -29665,6 +29666,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "TW": [
@@ -29729,7 +29731,8 @@
        "Disney+"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "DE": [
        "DAZN"
@@ -29787,7 +29790,8 @@
        "TV 2"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Canal+"
@@ -29943,6 +29947,9 @@
        "Disney+",
        "ESPN"
       ],
+      "PL": [
+       "Canal+"
+      ],
       "PT": [
        "Sport TV"
       ],
@@ -29961,6 +29968,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -30028,7 +30036,8 @@
        "Disney+"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "DE": [
        "DAZN"
@@ -30109,6 +30118,7 @@
        "Viaplay"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -30165,7 +30175,8 @@
        "OneSoccer"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -30249,7 +30260,8 @@
        "ESPN"
       ],
       "RO": [
-       "Digi Sport"
+       "Digi Sport",
+       "Prima Sport"
       ],
       "SE": [
        "Viaplay"
@@ -30259,6 +30271,7 @@
        "Voyo"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
@@ -30319,7 +30332,8 @@
        "Disney+"
       ],
       "CO": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "CY": [
        "Cytavision"
@@ -30403,6 +30417,7 @@
        "Viaplay"
       ],
       "TR": [
+       "Tabii Spor",
        "Tabii"
       ],
       "US": [
