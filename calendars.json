@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612080630,
- "generated": "2026-12-08T06:30:17Z",
+ "version": 202612080642,
+ "generated": "2026-12-08T06:42:03Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -31398,7 +31398,6 @@
     "Atlético Madrid": "Atlético de Madrid",
     "Barcelona": "FC Barcelona",
     "Bayern München": "FC Bayern München",
-    "Bodø/Glimt": "FK Bodø/Glimt",
     "Club Brugge": "Club Brugge KV",
     "Como": "Como 1907",
     "Fenerbahçe": "Fenerbahçe SK",
@@ -96755,6 +96754,2954 @@
     "Utah Jazz",
     "Washington Wizards"
    ]
+  },
+  {
+   "id": "sports.euroleague",
+   "block": "sports",
+   "title": {
+    "it": "Eurolega 2026/27",
+    "en": "EuroLeague 2026/27"
+   },
+   "events": [
+    {
+     "date": "2026-12-10",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Anadolu Efes",
+      "en": "Fenerbahçe Basketbol – Anadolu Efes"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Anadolu Efes"
+     ],
+     "time": "18:45",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Magenta Sport"
+      ],
+      "US": [
+       "Yahoo Sports"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "title": {
+      "it": "Žalgiris Kaunas – Baskonia",
+      "en": "Žalgiris Kaunas – Baskonia"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Baskonia"
+     ],
+     "time": "19:00",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – ASVEL",
+      "en": "Hapoel Tel Aviv BC – ASVEL"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "ASVEL"
+     ],
+     "time": "19:45",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "title": {
+      "it": "Olimpia Milano – Bayern München Basketball",
+      "en": "Olimpia Milano – Bayern München Basketball"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Bayern München Basketball"
+     ],
+     "time": "20:30",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "title": {
+      "it": "Valencia Basket – KK Crvena zvezda",
+      "en": "Valencia Basket – KK Crvena zvezda"
+     },
+     "teams": [
+      "Valencia Basket",
+      "KK Crvena zvezda"
+     ],
+     "time": "20:30",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "title": {
+      "it": "Paris Basketball – Real Madrid Baloncesto",
+      "en": "Paris Basketball – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Real Madrid Baloncesto"
+     ],
+     "time": "20:45",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Magenta Sport"
+      ],
+      "FI": [
+       "Ruutu+"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Dubai Basketball – Beşiktaş Basketbol",
+      "en": "Dubai Basketball – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Beşiktaş Basketbol"
+     ],
+     "time": "17:00",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Panathinaikos BC – Olympiacos BC",
+      "en": "Panathinaikos BC – Olympiacos BC"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Olympiacos BC"
+     ],
+     "time": "20:15",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
+      "DE": [
+       "Magenta Sport"
+      ],
+      "US": [
+       "Yahoo Sports"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "Virtus Bologna – Maccabi Tel Aviv BC",
+      "en": "Virtus Bologna – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Maccabi Tel Aviv BC"
+     ],
+     "time": "20:30",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "title": {
+      "it": "KK Partizan – Barcelona Bàsquet",
+      "en": "KK Partizan – Barcelona Bàsquet"
+     },
+     "teams": [
+      "KK Partizan",
+      "Barcelona Bàsquet"
+     ],
+     "time": "20:45",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ],
+      "FI": [
+       "Ruutu+"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Žalgiris Kaunas",
+      "en": "Maccabi Tel Aviv BC – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Žalgiris Kaunas"
+     ],
+     "time": "18:00",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ],
+      "US": [
+       "Yahoo Sports"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": {
+      "it": "Anadolu Efes – KK Partizan",
+      "en": "Anadolu Efes – KK Partizan"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "KK Partizan"
+     ],
+     "time": "18:15",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Hapoel Tel Aviv BC",
+      "en": "Fenerbahçe Basketbol – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Hapoel Tel Aviv BC"
+     ],
+     "time": "20:15",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": {
+      "it": "Valencia Basket – Dubai Basketball",
+      "en": "Valencia Basket – Dubai Basketball"
+     },
+     "teams": [
+      "Valencia Basket",
+      "Dubai Basketball"
+     ],
+     "time": "20:30",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ],
+      "US": [
+       "Yahoo Sports"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": {
+      "it": "Virtus Bologna – ASVEL",
+      "en": "Virtus Bologna – ASVEL"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "ASVEL"
+     ],
+     "time": "20:30",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": {
+      "it": "Paris Basketball – Olympiacos BC",
+      "en": "Paris Basketball – Olympiacos BC"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Olympiacos BC"
+     ],
+     "time": "20:45",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": {
+      "it": "Real Madrid Baloncesto – Bayern München Basketball",
+      "en": "Real Madrid Baloncesto – Bayern München Basketball"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Bayern München Basketball"
+     ],
+     "time": "20:45",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ],
+      "FI": [
+       "Ruutu+"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "title": {
+      "it": "Beşiktaş Basketbol – Olimpia Milano",
+      "en": "Beşiktaş Basketbol – Olimpia Milano"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "Olimpia Milano"
+     ],
+     "time": "18:00",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "title": {
+      "it": "Panathinaikos BC – KK Crvena zvezda",
+      "en": "Panathinaikos BC – KK Crvena zvezda"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "KK Crvena zvezda"
+     ],
+     "time": "20:15",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "title": {
+      "it": "Baskonia – Barcelona Bàsquet",
+      "en": "Baskonia – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Baskonia",
+      "Barcelona Bàsquet"
+     ],
+     "time": "20:30",
+     "broadcasters": {
+      "DE": [
+       "Magenta Sport"
+      ],
+      "FI": [
+       "Ruutu+"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Žalgiris Kaunas",
+      "en": "Hapoel Tel Aviv BC – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Žalgiris Kaunas"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-17",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Maccabi Tel Aviv BC",
+      "en": "Fenerbahçe Basketbol – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Maccabi Tel Aviv BC"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-17",
+     "title": {
+      "it": "ASVEL – Dubai Basketball",
+      "en": "ASVEL – Dubai Basketball"
+     },
+     "teams": [
+      "ASVEL",
+      "Dubai Basketball"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-17",
+     "title": {
+      "it": "Real Madrid Baloncesto – Valencia Basket",
+      "en": "Real Madrid Baloncesto – Valencia Basket"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Valencia Basket"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-18",
+     "title": {
+      "it": "Anadolu Efes – Olimpia Milano",
+      "en": "Anadolu Efes – Olimpia Milano"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Olimpia Milano"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2026-12-18",
+     "title": {
+      "it": "Olympiacos BC – KK Partizan",
+      "en": "Olympiacos BC – KK Partizan"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "KK Partizan"
+     ],
+     "time": "19:30"
+    },
+    {
+     "date": "2026-12-18",
+     "title": {
+      "it": "Bayern München Basketball – Panathinaikos BC",
+      "en": "Bayern München Basketball – Panathinaikos BC"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Panathinaikos BC"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-18",
+     "title": {
+      "it": "KK Crvena zvezda – Beşiktaş Basketbol",
+      "en": "KK Crvena zvezda – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Beşiktaş Basketbol"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-18",
+     "title": {
+      "it": "Baskonia – Paris Basketball",
+      "en": "Baskonia – Paris Basketball"
+     },
+     "teams": [
+      "Baskonia",
+      "Paris Basketball"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-18",
+     "title": {
+      "it": "Barcelona Bàsquet – Virtus Bologna",
+      "en": "Barcelona Bàsquet – Virtus Bologna"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Virtus Bologna"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-22",
+     "title": {
+      "it": "Beşiktaş Basketbol – Fenerbahçe Basketbol",
+      "en": "Beşiktaş Basketbol – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "Fenerbahçe Basketbol"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-22",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – KK Partizan",
+      "en": "Hapoel Tel Aviv BC – KK Partizan"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "KK Partizan"
+     ],
+     "time": "19:45"
+    },
+    {
+     "date": "2026-12-22",
+     "title": {
+      "it": "Bayern München Basketball – Olympiacos BC",
+      "en": "Bayern München Basketball – Olympiacos BC"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Olympiacos BC"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-22",
+     "title": {
+      "it": "ASVEL – Barcelona Bàsquet",
+      "en": "ASVEL – Barcelona Bàsquet"
+     },
+     "teams": [
+      "ASVEL",
+      "Barcelona Bàsquet"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-22",
+     "title": {
+      "it": "Virtus Bologna – Real Madrid Baloncesto",
+      "en": "Virtus Bologna – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Real Madrid Baloncesto"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-23",
+     "title": {
+      "it": "Dubai Basketball – Panathinaikos BC",
+      "en": "Dubai Basketball – Panathinaikos BC"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Panathinaikos BC"
+     ],
+     "time": "17:00"
+    },
+    {
+     "date": "2026-12-23",
+     "title": {
+      "it": "Žalgiris Kaunas – Valencia Basket",
+      "en": "Žalgiris Kaunas – Valencia Basket"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Valencia Basket"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2026-12-23",
+     "title": {
+      "it": "KK Crvena zvezda – Baskonia",
+      "en": "KK Crvena zvezda – Baskonia"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Baskonia"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-23",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Anadolu Efes",
+      "en": "Maccabi Tel Aviv BC – Anadolu Efes"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Anadolu Efes"
+     ],
+     "time": "20:05"
+    },
+    {
+     "date": "2026-12-23",
+     "title": {
+      "it": "Olimpia Milano – Paris Basketball",
+      "en": "Olimpia Milano – Paris Basketball"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Paris Basketball"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-29",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Panathinaikos BC",
+      "en": "Fenerbahçe Basketbol – Panathinaikos BC"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Panathinaikos BC"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2026-12-29",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Maccabi Tel Aviv BC",
+      "en": "Hapoel Tel Aviv BC – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Maccabi Tel Aviv BC"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-29",
+     "title": {
+      "it": "Baskonia – Valencia Basket",
+      "en": "Baskonia – Valencia Basket"
+     },
+     "teams": [
+      "Baskonia",
+      "Valencia Basket"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-29",
+     "title": {
+      "it": "KK Partizan – Žalgiris Kaunas",
+      "en": "KK Partizan – Žalgiris Kaunas"
+     },
+     "teams": [
+      "KK Partizan",
+      "Žalgiris Kaunas"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2026-12-29",
+     "title": {
+      "it": "Real Madrid Baloncesto – Dubai Basketball",
+      "en": "Real Madrid Baloncesto – Dubai Basketball"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Dubai Basketball"
+     ],
+     "time": "21:00"
+    },
+    {
+     "date": "2026-12-30",
+     "title": {
+      "it": "Anadolu Efes – Barcelona Bàsquet",
+      "en": "Anadolu Efes – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Barcelona Bàsquet"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2026-12-30",
+     "title": {
+      "it": "Bayern München Basketball – Beşiktaş Basketbol",
+      "en": "Bayern München Basketball – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Beşiktaş Basketbol"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-30",
+     "title": {
+      "it": "ASVEL – Olympiacos BC",
+      "en": "ASVEL – Olympiacos BC"
+     },
+     "teams": [
+      "ASVEL",
+      "Olympiacos BC"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2026-12-30",
+     "title": {
+      "it": "Virtus Bologna – Olimpia Milano",
+      "en": "Virtus Bologna – Olimpia Milano"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Olimpia Milano"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2026-12-30",
+     "title": {
+      "it": "Paris Basketball – KK Crvena zvezda",
+      "en": "Paris Basketball – KK Crvena zvezda"
+     },
+     "teams": [
+      "Paris Basketball",
+      "KK Crvena zvezda"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-06",
+     "title": {
+      "it": "Barcelona Bàsquet – Beşiktaş Basketbol",
+      "en": "Barcelona Bàsquet – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Beşiktaş Basketbol"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-07",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Panathinaikos BC",
+      "en": "Maccabi Tel Aviv BC – Panathinaikos BC"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Panathinaikos BC"
+     ],
+     "time": "18:20"
+    },
+    {
+     "date": "2027-01-07",
+     "title": {
+      "it": "Anadolu Efes – Fenerbahçe Basketbol",
+      "en": "Anadolu Efes – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Fenerbahçe Basketbol"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2027-01-07",
+     "title": {
+      "it": "Žalgiris Kaunas – Paris Basketball",
+      "en": "Žalgiris Kaunas – Paris Basketball"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Paris Basketball"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2027-01-07",
+     "title": {
+      "it": "Olimpia Milano – Hapoel Tel Aviv BC",
+      "en": "Olimpia Milano – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Hapoel Tel Aviv BC"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-07",
+     "title": {
+      "it": "Valencia Basket – KK Partizan",
+      "en": "Valencia Basket – KK Partizan"
+     },
+     "teams": [
+      "Valencia Basket",
+      "KK Partizan"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-07",
+     "title": {
+      "it": "Real Madrid Baloncesto – Olympiacos BC",
+      "en": "Real Madrid Baloncesto – Olympiacos BC"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Olympiacos BC"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-08",
+     "title": {
+      "it": "Dubai Basketball – Bayern München Basketball",
+      "en": "Dubai Basketball – Bayern München Basketball"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Bayern München Basketball"
+     ],
+     "time": "17:00"
+    },
+    {
+     "date": "2027-01-08",
+     "title": {
+      "it": "KK Crvena zvezda – ASVEL",
+      "en": "KK Crvena zvezda – ASVEL"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "ASVEL"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-08",
+     "title": {
+      "it": "Baskonia – Virtus Bologna",
+      "en": "Baskonia – Virtus Bologna"
+     },
+     "teams": [
+      "Baskonia",
+      "Virtus Bologna"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "Dubai Basketball – Fenerbahçe Basketbol",
+      "en": "Dubai Basketball – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Fenerbahçe Basketbol"
+     ],
+     "time": "17:00"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Paris Basketball",
+      "en": "Hapoel Tel Aviv BC – Paris Basketball"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Paris Basketball"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "KK Crvena zvezda – Real Madrid Baloncesto",
+      "en": "KK Crvena zvezda – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Real Madrid Baloncesto"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "ASVEL – Žalgiris Kaunas",
+      "en": "ASVEL – Žalgiris Kaunas"
+     },
+     "teams": [
+      "ASVEL",
+      "Žalgiris Kaunas"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Bayern München Basketball",
+      "en": "Maccabi Tel Aviv BC – Bayern München Basketball"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Bayern München Basketball"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "Panathinaikos BC – Valencia Basket",
+      "en": "Panathinaikos BC – Valencia Basket"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Valencia Basket"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "Barcelona Bàsquet – Olimpia Milano",
+      "en": "Barcelona Bàsquet – Olimpia Milano"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Olimpia Milano"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-12",
+     "title": {
+      "it": "Virtus Bologna – Anadolu Efes",
+      "en": "Virtus Bologna – Anadolu Efes"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Anadolu Efes"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-13",
+     "title": {
+      "it": "Beşiktaş Basketbol – KK Partizan",
+      "en": "Beşiktaş Basketbol – KK Partizan"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "KK Partizan"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-13",
+     "title": {
+      "it": "Olympiacos BC – Baskonia",
+      "en": "Olympiacos BC – Baskonia"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Baskonia"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-01-14",
+     "title": {
+      "it": "Žalgiris Kaunas – KK Crvena zvezda",
+      "en": "Žalgiris Kaunas – KK Crvena zvezda"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "KK Crvena zvezda"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2027-01-14",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Valencia Basket",
+      "en": "Hapoel Tel Aviv BC – Valencia Basket"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Valencia Basket"
+     ],
+     "time": "19:45"
+    },
+    {
+     "date": "2027-01-14",
+     "title": {
+      "it": "Panathinaikos BC – Bayern München Basketball",
+      "en": "Panathinaikos BC – Bayern München Basketball"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Bayern München Basketball"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-01-14",
+     "title": {
+      "it": "Olimpia Milano – ASVEL",
+      "en": "Olimpia Milano – ASVEL"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "ASVEL"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-14",
+     "title": {
+      "it": "Real Madrid Baloncesto – Anadolu Efes",
+      "en": "Real Madrid Baloncesto – Anadolu Efes"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Anadolu Efes"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-15",
+     "title": {
+      "it": "Dubai Basketball – Maccabi Tel Aviv BC",
+      "en": "Dubai Basketball – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Maccabi Tel Aviv BC"
+     ],
+     "time": "17:00"
+    },
+    {
+     "date": "2027-01-15",
+     "title": {
+      "it": "Beşiktaş Basketbol – Baskonia",
+      "en": "Beşiktaş Basketbol – Baskonia"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "Baskonia"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-15",
+     "title": {
+      "it": "Virtus Bologna – Barcelona Bàsquet",
+      "en": "Virtus Bologna – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Barcelona Bàsquet"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-15",
+     "title": {
+      "it": "KK Partizan – Fenerbahçe Basketbol",
+      "en": "KK Partizan – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "KK Partizan",
+      "Fenerbahçe Basketbol"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-26",
+     "title": {
+      "it": "Olympiacos BC – Paris Basketball",
+      "en": "Olympiacos BC – Paris Basketball"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Paris Basketball"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-01-21",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Panathinaikos BC",
+      "en": "Hapoel Tel Aviv BC – Panathinaikos BC"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Panathinaikos BC"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-21",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Beşiktaş Basketbol",
+      "en": "Fenerbahçe Basketbol – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Beşiktaş Basketbol"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-01-21",
+     "title": {
+      "it": "Bayern München Basketball – Olimpia Milano",
+      "en": "Bayern München Basketball – Olimpia Milano"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Olimpia Milano"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-21",
+     "title": {
+      "it": "Valencia Basket – ASVEL",
+      "en": "Valencia Basket – ASVEL"
+     },
+     "teams": [
+      "Valencia Basket",
+      "ASVEL"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-21",
+     "title": {
+      "it": "Paris Basketball – Baskonia",
+      "en": "Paris Basketball – Baskonia"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Baskonia"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-21",
+     "title": {
+      "it": "KK Partizan – Olympiacos BC",
+      "en": "KK Partizan – Olympiacos BC"
+     },
+     "teams": [
+      "KK Partizan",
+      "Olympiacos BC"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-21",
+     "title": {
+      "it": "Real Madrid Baloncesto – Maccabi Tel Aviv BC",
+      "en": "Real Madrid Baloncesto – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Maccabi Tel Aviv BC"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-01-22",
+     "title": {
+      "it": "Anadolu Efes – Dubai Basketball",
+      "en": "Anadolu Efes – Dubai Basketball"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Dubai Basketball"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2027-01-22",
+     "title": {
+      "it": "Žalgiris Kaunas – Virtus Bologna",
+      "en": "Žalgiris Kaunas – Virtus Bologna"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Virtus Bologna"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2027-01-22",
+     "title": {
+      "it": "KK Crvena zvezda – Barcelona Bàsquet",
+      "en": "KK Crvena zvezda – Barcelona Bàsquet"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Barcelona Bàsquet"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-28",
+     "title": {
+      "it": "Beşiktaş Basketbol – KK Crvena zvezda",
+      "en": "Beşiktaş Basketbol – KK Crvena zvezda"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "KK Crvena zvezda"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-01-28",
+     "title": {
+      "it": "Bayern München Basketball – Valencia Basket",
+      "en": "Bayern München Basketball – Valencia Basket"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Valencia Basket"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-28",
+     "title": {
+      "it": "Olympiacos BC – Maccabi Tel Aviv BC",
+      "en": "Olympiacos BC – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Maccabi Tel Aviv BC"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-01-28",
+     "title": {
+      "it": "Baskonia – Žalgiris Kaunas",
+      "en": "Baskonia – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Baskonia",
+      "Žalgiris Kaunas"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-28",
+     "title": {
+      "it": "Virtus Bologna – Paris Basketball",
+      "en": "Virtus Bologna – Paris Basketball"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Paris Basketball"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-29",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Real Madrid Baloncesto",
+      "en": "Fenerbahçe Basketbol – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Real Madrid Baloncesto"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-01-29",
+     "title": {
+      "it": "ASVEL – Hapoel Tel Aviv BC",
+      "en": "ASVEL – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "ASVEL",
+      "Hapoel Tel Aviv BC"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-01-29",
+     "title": {
+      "it": "Panathinaikos BC – Anadolu Efes",
+      "en": "Panathinaikos BC – Anadolu Efes"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Anadolu Efes"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-01-29",
+     "title": {
+      "it": "Barcelona Bàsquet – Dubai Basketball",
+      "en": "Barcelona Bàsquet – Dubai Basketball"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Dubai Basketball"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-01-29",
+     "title": {
+      "it": "Olimpia Milano – KK Partizan",
+      "en": "Olimpia Milano – KK Partizan"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "KK Partizan"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-02-02",
+     "title": {
+      "it": "Anadolu Efes – Žalgiris Kaunas",
+      "en": "Anadolu Efes – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Žalgiris Kaunas"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2027-02-02",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Virtus Bologna",
+      "en": "Maccabi Tel Aviv BC – Virtus Bologna"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Virtus Bologna"
+     ],
+     "time": "20:05"
+    },
+    {
+     "date": "2027-02-02",
+     "title": {
+      "it": "Panathinaikos BC – Dubai Basketball",
+      "en": "Panathinaikos BC – Dubai Basketball"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Dubai Basketball"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-02-02",
+     "title": {
+      "it": "Baskonia – Fenerbahçe Basketbol",
+      "en": "Baskonia – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Baskonia",
+      "Fenerbahçe Basketbol"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-02-02",
+     "title": {
+      "it": "Paris Basketball – Beşiktaş Basketbol",
+      "en": "Paris Basketball – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Beşiktaş Basketbol"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-02-02",
+     "title": {
+      "it": "KK Partizan – Real Madrid Baloncesto",
+      "en": "KK Partizan – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "KK Partizan",
+      "Real Madrid Baloncesto"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-02-03",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Olympiacos BC",
+      "en": "Hapoel Tel Aviv BC – Olympiacos BC"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Olympiacos BC"
+     ],
+     "time": "19:45"
+    },
+    {
+     "date": "2027-02-03",
+     "title": {
+      "it": "Bayern München Basketball – KK Crvena zvezda",
+      "en": "Bayern München Basketball – KK Crvena zvezda"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "KK Crvena zvezda"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-02-03",
+     "title": {
+      "it": "Barcelona Bàsquet – ASVEL",
+      "en": "Barcelona Bàsquet – ASVEL"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "ASVEL"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-02-03",
+     "title": {
+      "it": "Valencia Basket – Olimpia Milano",
+      "en": "Valencia Basket – Olimpia Milano"
+     },
+     "teams": [
+      "Valencia Basket",
+      "Olimpia Milano"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-02-04",
+     "title": {
+      "it": "Dubai Basketball – Virtus Bologna",
+      "en": "Dubai Basketball – Virtus Bologna"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Virtus Bologna"
+     ],
+     "time": "17:00"
+    },
+    {
+     "date": "2027-02-04",
+     "title": {
+      "it": "Anadolu Efes – Maccabi Tel Aviv BC",
+      "en": "Anadolu Efes – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Maccabi Tel Aviv BC"
+     ],
+     "time": "18:30"
+    },
+    {
+     "date": "2027-02-04",
+     "title": {
+      "it": "Žalgiris Kaunas – Beşiktaş Basketbol",
+      "en": "Žalgiris Kaunas – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Beşiktaş Basketbol"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2027-02-04",
+     "title": {
+      "it": "Real Madrid Baloncesto – Paris Basketball",
+      "en": "Real Madrid Baloncesto – Paris Basketball"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Paris Basketball"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-02-05",
+     "title": {
+      "it": "Olympiacos BC – Bayern München Basketball",
+      "en": "Olympiacos BC – Bayern München Basketball"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Bayern München Basketball"
+     ],
+     "time": "19:30"
+    },
+    {
+     "date": "2027-02-05",
+     "title": {
+      "it": "ASVEL – Fenerbahçe Basketbol",
+      "en": "ASVEL – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "ASVEL",
+      "Fenerbahçe Basketbol"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-02-05",
+     "title": {
+      "it": "Olimpia Milano – Panathinaikos BC",
+      "en": "Olimpia Milano – Panathinaikos BC"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Panathinaikos BC"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-02-05",
+     "title": {
+      "it": "Baskonia – KK Crvena zvezda",
+      "en": "Baskonia – KK Crvena zvezda"
+     },
+     "teams": [
+      "Baskonia",
+      "KK Crvena zvezda"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-02-05",
+     "title": {
+      "it": "KK Partizan – Hapoel Tel Aviv BC",
+      "en": "KK Partizan – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "KK Partizan",
+      "Hapoel Tel Aviv BC"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-02-05",
+     "title": {
+      "it": "Valencia Basket – Barcelona Bàsquet",
+      "en": "Valencia Basket – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Valencia Basket",
+      "Barcelona Bàsquet"
+     ],
+     "time": "20:45"
+    },
+    {
+     "date": "2027-02-10",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Baskonia",
+      "en": "Hapoel Tel Aviv BC – Baskonia"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Baskonia"
+     ],
+     "time": "19:45"
+    },
+    {
+     "date": "2027-02-10",
+     "title": {
+      "it": "ASVEL – Anadolu Efes",
+      "en": "ASVEL – Anadolu Efes"
+     },
+     "teams": [
+      "ASVEL",
+      "Anadolu Efes"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-02-11",
+     "title": {
+      "it": "Beşiktaş Basketbol – Dubai Basketball",
+      "en": "Beşiktaş Basketbol – Dubai Basketball"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "Dubai Basketball"
+     ],
+     "time": "18:00"
+    },
+    {
+     "date": "2027-02-11",
+     "title": {
+      "it": "KK Crvena zvezda – KK Partizan",
+      "en": "KK Crvena zvezda – KK Partizan"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "KK Partizan"
+     ],
+     "time": "20:00"
+    },
+    {
+     "date": "2027-02-11",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Barcelona Bàsquet",
+      "en": "Maccabi Tel Aviv BC – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Barcelona Bàsquet"
+     ],
+     "time": "20:05"
+    },
+    {
+     "date": "2027-02-11",
+     "title": {
+      "it": "Valencia Basket – Paris Basketball",
+      "en": "Valencia Basket – Paris Basketball"
+     },
+     "teams": [
+      "Valencia Basket",
+      "Paris Basketball"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-02-11",
+     "title": {
+      "it": "Virtus Bologna – Bayern München Basketball",
+      "en": "Virtus Bologna – Bayern München Basketball"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Bayern München Basketball"
+     ],
+     "time": "20:30"
+    },
+    {
+     "date": "2027-02-12",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Olimpia Milano",
+      "en": "Fenerbahçe Basketbol – Olimpia Milano"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Olimpia Milano"
+     ],
+     "time": "18:45"
+    },
+    {
+     "date": "2027-02-12",
+     "title": {
+      "it": "Žalgiris Kaunas – Real Madrid Baloncesto",
+      "en": "Žalgiris Kaunas – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Real Madrid Baloncesto"
+     ],
+     "time": "19:00"
+    },
+    {
+     "date": "2027-02-12",
+     "title": {
+      "it": "Olympiacos BC – Panathinaikos BC",
+      "en": "Olympiacos BC – Panathinaikos BC"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Panathinaikos BC"
+     ],
+     "time": "20:15"
+    },
+    {
+     "date": "2027-03-04",
+     "title": {
+      "it": "Panathinaikos BC – Beşiktaş Basketbol",
+      "en": "Panathinaikos BC – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Beşiktaş Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-04",
+     "title": {
+      "it": "Valencia Basket – Žalgiris Kaunas",
+      "en": "Valencia Basket – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Valencia Basket",
+      "Žalgiris Kaunas"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-04",
+     "title": {
+      "it": "Virtus Bologna – Hapoel Tel Aviv BC",
+      "en": "Virtus Bologna – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Hapoel Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-04",
+     "title": {
+      "it": "Paris Basketball – Maccabi Tel Aviv BC",
+      "en": "Paris Basketball – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Maccabi Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-04",
+     "title": {
+      "it": "Baskonia – KK Partizan",
+      "en": "Baskonia – KK Partizan"
+     },
+     "teams": [
+      "Baskonia",
+      "KK Partizan"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-05",
+     "title": {
+      "it": "Dubai Basketball – Olympiacos BC",
+      "en": "Dubai Basketball – Olympiacos BC"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Olympiacos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-05",
+     "title": {
+      "it": "Bayern München Basketball – ASVEL",
+      "en": "Bayern München Basketball – ASVEL"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "ASVEL"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-05",
+     "title": {
+      "it": "KK Crvena zvezda – Fenerbahçe Basketbol",
+      "en": "KK Crvena zvezda – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Fenerbahçe Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-05",
+     "title": {
+      "it": "Barcelona Bàsquet – Real Madrid Baloncesto",
+      "en": "Barcelona Bàsquet – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Real Madrid Baloncesto"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-05",
+     "title": {
+      "it": "Olimpia Milano – Anadolu Efes",
+      "en": "Olimpia Milano – Anadolu Efes"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Anadolu Efes"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Beşiktaş Basketbol – ASVEL",
+      "en": "Beşiktaş Basketbol – ASVEL"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "ASVEL"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Žalgiris Kaunas – Barcelona Bàsquet",
+      "en": "Žalgiris Kaunas – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Barcelona Bàsquet"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Bayern München Basketball – Anadolu Efes",
+      "en": "Bayern München Basketball – Anadolu Efes"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Anadolu Efes"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – KK Crvena zvezda",
+      "en": "Maccabi Tel Aviv BC – KK Crvena zvezda"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "KK Crvena zvezda"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Baskonia – Panathinaikos BC",
+      "en": "Baskonia – Panathinaikos BC"
+     },
+     "teams": [
+      "Baskonia",
+      "Panathinaikos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Virtus Bologna – Fenerbahçe Basketbol",
+      "en": "Virtus Bologna – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Fenerbahçe Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "KK Partizan – Paris Basketball",
+      "en": "KK Partizan – Paris Basketball"
+     },
+     "teams": [
+      "KK Partizan",
+      "Paris Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-09",
+     "title": {
+      "it": "Real Madrid Baloncesto – Hapoel Tel Aviv BC",
+      "en": "Real Madrid Baloncesto – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Hapoel Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-10",
+     "title": {
+      "it": "Dubai Basketball – Valencia Basket",
+      "en": "Dubai Basketball – Valencia Basket"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Valencia Basket"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-10",
+     "title": {
+      "it": "Olimpia Milano – Olympiacos BC",
+      "en": "Olimpia Milano – Olympiacos BC"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Olympiacos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "Bayern München Basketball – Hapoel Tel Aviv BC",
+      "en": "Bayern München Basketball – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Hapoel Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – ASVEL",
+      "en": "Maccabi Tel Aviv BC – ASVEL"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "ASVEL"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "Paris Basketball – Panathinaikos BC",
+      "en": "Paris Basketball – Panathinaikos BC"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Panathinaikos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "KK Partizan – Anadolu Efes",
+      "en": "KK Partizan – Anadolu Efes"
+     },
+     "teams": [
+      "KK Partizan",
+      "Anadolu Efes"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-11",
+     "title": {
+      "it": "Real Madrid Baloncesto – Virtus Bologna",
+      "en": "Real Madrid Baloncesto – Virtus Bologna"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Virtus Bologna"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-12",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Valencia Basket",
+      "en": "Fenerbahçe Basketbol – Valencia Basket"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Valencia Basket"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-12",
+     "title": {
+      "it": "Žalgiris Kaunas – Olimpia Milano",
+      "en": "Žalgiris Kaunas – Olimpia Milano"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Olimpia Milano"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-12",
+     "title": {
+      "it": "KK Crvena zvezda – Dubai Basketball",
+      "en": "KK Crvena zvezda – Dubai Basketball"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Dubai Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-12",
+     "title": {
+      "it": "Olympiacos BC – Beşiktaş Basketbol",
+      "en": "Olympiacos BC – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Beşiktaş Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-12",
+     "title": {
+      "it": "Barcelona Bàsquet – Baskonia",
+      "en": "Barcelona Bàsquet – Baskonia"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Baskonia"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-18",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Paris Basketball",
+      "en": "Fenerbahçe Basketbol – Paris Basketball"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Paris Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-18",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Valencia Basket",
+      "en": "Maccabi Tel Aviv BC – Valencia Basket"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Valencia Basket"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-18",
+     "title": {
+      "it": "Panathinaikos BC – Žalgiris Kaunas",
+      "en": "Panathinaikos BC – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Žalgiris Kaunas"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-18",
+     "title": {
+      "it": "KK Partizan – Bayern München Basketball",
+      "en": "KK Partizan – Bayern München Basketball"
+     },
+     "teams": [
+      "KK Partizan",
+      "Bayern München Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-18",
+     "title": {
+      "it": "Real Madrid Baloncesto – Baskonia",
+      "en": "Real Madrid Baloncesto – Baskonia"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Baskonia"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-19",
+     "title": {
+      "it": "Dubai Basketball – Olimpia Milano",
+      "en": "Dubai Basketball – Olimpia Milano"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Olimpia Milano"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-19",
+     "title": {
+      "it": "Beşiktaş Basketbol – Anadolu Efes",
+      "en": "Beşiktaş Basketbol – Anadolu Efes"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "Anadolu Efes"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-19",
+     "title": {
+      "it": "KK Crvena zvezda – Olympiacos BC",
+      "en": "KK Crvena zvezda – Olympiacos BC"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Olympiacos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-19",
+     "title": {
+      "it": "ASVEL – Virtus Bologna",
+      "en": "ASVEL – Virtus Bologna"
+     },
+     "teams": [
+      "ASVEL",
+      "Virtus Bologna"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-19",
+     "title": {
+      "it": "Barcelona Bàsquet – Hapoel Tel Aviv BC",
+      "en": "Barcelona Bàsquet – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Hapoel Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-23",
+     "title": {
+      "it": "Dubai Basketball – Baskonia",
+      "en": "Dubai Basketball – Baskonia"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Baskonia"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-23",
+     "title": {
+      "it": "Anadolu Efes – KK Crvena zvezda",
+      "en": "Anadolu Efes – KK Crvena zvezda"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "KK Crvena zvezda"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-23",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Fenerbahçe Basketbol",
+      "en": "Hapoel Tel Aviv BC – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Fenerbahçe Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-23",
+     "title": {
+      "it": "ASVEL – Panathinaikos BC",
+      "en": "ASVEL – Panathinaikos BC"
+     },
+     "teams": [
+      "ASVEL",
+      "Panathinaikos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-23",
+     "title": {
+      "it": "Paris Basketball – Olimpia Milano",
+      "en": "Paris Basketball – Olimpia Milano"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Olimpia Milano"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-23",
+     "title": {
+      "it": "KK Partizan – Virtus Bologna",
+      "en": "KK Partizan – Virtus Bologna"
+     },
+     "teams": [
+      "KK Partizan",
+      "Virtus Bologna"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-24",
+     "title": {
+      "it": "Žalgiris Kaunas – Maccabi Tel Aviv BC",
+      "en": "Žalgiris Kaunas – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Maccabi Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-24",
+     "title": {
+      "it": "Bayern München Basketball – Real Madrid Baloncesto",
+      "en": "Bayern München Basketball – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Real Madrid Baloncesto"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-24",
+     "title": {
+      "it": "Olympiacos BC – Barcelona Bàsquet",
+      "en": "Olympiacos BC – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Barcelona Bàsquet"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-24",
+     "title": {
+      "it": "Valencia Basket – Beşiktaş Basketbol",
+      "en": "Valencia Basket – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Valencia Basket",
+      "Beşiktaş Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Anadolu Efes – Baskonia",
+      "en": "Anadolu Efes – Baskonia"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Baskonia"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – Dubai Basketball",
+      "en": "Hapoel Tel Aviv BC – Dubai Basketball"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "Dubai Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "ASVEL – Paris Basketball",
+      "en": "ASVEL – Paris Basketball"
+     },
+     "teams": [
+      "ASVEL",
+      "Paris Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-25",
+     "title": {
+      "it": "Panathinaikos BC – KK Partizan",
+      "en": "Panathinaikos BC – KK Partizan"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "KK Partizan"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Barcelona Bàsquet",
+      "en": "Fenerbahçe Basketbol – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Barcelona Bàsquet"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Bayern München Basketball – Žalgiris Kaunas",
+      "en": "Bayern München Basketball – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Žalgiris Kaunas"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "KK Crvena zvezda – Valencia Basket",
+      "en": "KK Crvena zvezda – Valencia Basket"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Valencia Basket"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Olympiacos BC – Virtus Bologna",
+      "en": "Olympiacos BC – Virtus Bologna"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Virtus Bologna"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Olimpia Milano – Maccabi Tel Aviv BC",
+      "en": "Olimpia Milano – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Maccabi Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-26",
+     "title": {
+      "it": "Real Madrid Baloncesto – Beşiktaş Basketbol",
+      "en": "Real Madrid Baloncesto – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Beşiktaş Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-31",
+     "title": {
+      "it": "Anadolu Efes – Olympiacos BC",
+      "en": "Anadolu Efes – Olympiacos BC"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Olympiacos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-31",
+     "title": {
+      "it": "Žalgiris Kaunas – Hapoel Tel Aviv BC",
+      "en": "Žalgiris Kaunas – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Hapoel Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-03-31",
+     "title": {
+      "it": "Virtus Bologna – KK Crvena zvezda",
+      "en": "Virtus Bologna – KK Crvena zvezda"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "KK Crvena zvezda"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-01",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Fenerbahçe Basketbol",
+      "en": "Maccabi Tel Aviv BC – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Fenerbahçe Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-01",
+     "title": {
+      "it": "Olimpia Milano – Beşiktaş Basketbol",
+      "en": "Olimpia Milano – Beşiktaş Basketbol"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Beşiktaş Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-01",
+     "title": {
+      "it": "Valencia Basket – Real Madrid Baloncesto",
+      "en": "Valencia Basket – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "Valencia Basket",
+      "Real Madrid Baloncesto"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-01",
+     "title": {
+      "it": "Paris Basketball – Dubai Basketball",
+      "en": "Paris Basketball – Dubai Basketball"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Dubai Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-02",
+     "title": {
+      "it": "Barcelona Bàsquet – Panathinaikos BC",
+      "en": "Barcelona Bàsquet – Panathinaikos BC"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Panathinaikos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-02",
+     "title": {
+      "it": "Baskonia – Bayern München Basketball",
+      "en": "Baskonia – Bayern München Basketball"
+     },
+     "teams": [
+      "Baskonia",
+      "Bayern München Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-02",
+     "title": {
+      "it": "KK Partizan – ASVEL",
+      "en": "KK Partizan – ASVEL"
+     },
+     "teams": [
+      "KK Partizan",
+      "ASVEL"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "Beşiktaş Basketbol – Hapoel Tel Aviv BC",
+      "en": "Beşiktaş Basketbol – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "Hapoel Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "Fenerbahçe Basketbol – Olympiacos BC",
+      "en": "Fenerbahçe Basketbol – Olympiacos BC"
+     },
+     "teams": [
+      "Fenerbahçe Basketbol",
+      "Olympiacos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "KK Crvena zvezda – Panathinaikos BC",
+      "en": "KK Crvena zvezda – Panathinaikos BC"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Panathinaikos BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "Baskonia – ASVEL",
+      "en": "Baskonia – ASVEL"
+     },
+     "teams": [
+      "Baskonia",
+      "ASVEL"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "Virtus Bologna – Valencia Basket",
+      "en": "Virtus Bologna – Valencia Basket"
+     },
+     "teams": [
+      "Virtus Bologna",
+      "Valencia Basket"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "Barcelona Bàsquet – Bayern München Basketball",
+      "en": "Barcelona Bàsquet – Bayern München Basketball"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "Bayern München Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "Real Madrid Baloncesto – Olimpia Milano",
+      "en": "Real Madrid Baloncesto – Olimpia Milano"
+     },
+     "teams": [
+      "Real Madrid Baloncesto",
+      "Olimpia Milano"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-06",
+     "title": {
+      "it": "Paris Basketball – Anadolu Efes",
+      "en": "Paris Basketball – Anadolu Efes"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Anadolu Efes"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-07",
+     "title": {
+      "it": "Dubai Basketball – Žalgiris Kaunas",
+      "en": "Dubai Basketball – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "Žalgiris Kaunas"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-07",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – KK Partizan",
+      "en": "Maccabi Tel Aviv BC – KK Partizan"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "KK Partizan"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-08",
+     "title": {
+      "it": "Hapoel Tel Aviv BC – KK Crvena zvezda",
+      "en": "Hapoel Tel Aviv BC – KK Crvena zvezda"
+     },
+     "teams": [
+      "Hapoel Tel Aviv BC",
+      "KK Crvena zvezda"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-08",
+     "title": {
+      "it": "Bayern München Basketball – Fenerbahçe Basketbol",
+      "en": "Bayern München Basketball – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Bayern München Basketball",
+      "Fenerbahçe Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-08",
+     "title": {
+      "it": "ASVEL – Real Madrid Baloncesto",
+      "en": "ASVEL – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "ASVEL",
+      "Real Madrid Baloncesto"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-08",
+     "title": {
+      "it": "Panathinaikos BC – Virtus Bologna",
+      "en": "Panathinaikos BC – Virtus Bologna"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Virtus Bologna"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-08",
+     "title": {
+      "it": "Olimpia Milano – Baskonia",
+      "en": "Olimpia Milano – Baskonia"
+     },
+     "teams": [
+      "Olimpia Milano",
+      "Baskonia"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-08",
+     "title": {
+      "it": "Valencia Basket – Anadolu Efes",
+      "en": "Valencia Basket – Anadolu Efes"
+     },
+     "teams": [
+      "Valencia Basket",
+      "Anadolu Efes"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-08",
+     "title": {
+      "it": "Paris Basketball – Barcelona Bàsquet",
+      "en": "Paris Basketball – Barcelona Bàsquet"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Barcelona Bàsquet"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-09",
+     "title": {
+      "it": "Beşiktaş Basketbol – Maccabi Tel Aviv BC",
+      "en": "Beşiktaş Basketbol – Maccabi Tel Aviv BC"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "Maccabi Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-09",
+     "title": {
+      "it": "Olympiacos BC – Žalgiris Kaunas",
+      "en": "Olympiacos BC – Žalgiris Kaunas"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Žalgiris Kaunas"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-09",
+     "title": {
+      "it": "KK Partizan – Dubai Basketball",
+      "en": "KK Partizan – Dubai Basketball"
+     },
+     "teams": [
+      "KK Partizan",
+      "Dubai Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "Žalgiris Kaunas – Fenerbahçe Basketbol",
+      "en": "Žalgiris Kaunas – Fenerbahçe Basketbol"
+     },
+     "teams": [
+      "Žalgiris Kaunas",
+      "Fenerbahçe Basketbol"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "Anadolu Efes – Hapoel Tel Aviv BC",
+      "en": "Anadolu Efes – Hapoel Tel Aviv BC"
+     },
+     "teams": [
+      "Anadolu Efes",
+      "Hapoel Tel Aviv BC"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "KK Crvena zvezda – Olimpia Milano",
+      "en": "KK Crvena zvezda – Olimpia Milano"
+     },
+     "teams": [
+      "KK Crvena zvezda",
+      "Olimpia Milano"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "Maccabi Tel Aviv BC – Baskonia",
+      "en": "Maccabi Tel Aviv BC – Baskonia"
+     },
+     "teams": [
+      "Maccabi Tel Aviv BC",
+      "Baskonia"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "Panathinaikos BC – Real Madrid Baloncesto",
+      "en": "Panathinaikos BC – Real Madrid Baloncesto"
+     },
+     "teams": [
+      "Panathinaikos BC",
+      "Real Madrid Baloncesto"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-15",
+     "title": {
+      "it": "Paris Basketball – Bayern München Basketball",
+      "en": "Paris Basketball – Bayern München Basketball"
+     },
+     "teams": [
+      "Paris Basketball",
+      "Bayern München Basketball"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-16",
+     "title": {
+      "it": "Dubai Basketball – ASVEL",
+      "en": "Dubai Basketball – ASVEL"
+     },
+     "teams": [
+      "Dubai Basketball",
+      "ASVEL"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-16",
+     "title": {
+      "it": "Beşiktaş Basketbol – Virtus Bologna",
+      "en": "Beşiktaş Basketbol – Virtus Bologna"
+     },
+     "teams": [
+      "Beşiktaş Basketbol",
+      "Virtus Bologna"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-16",
+     "title": {
+      "it": "Olympiacos BC – Valencia Basket",
+      "en": "Olympiacos BC – Valencia Basket"
+     },
+     "teams": [
+      "Olympiacos BC",
+      "Valencia Basket"
+     ],
+     "provisional": true
+    },
+    {
+     "date": "2027-04-16",
+     "title": {
+      "it": "Barcelona Bàsquet – KK Partizan",
+      "en": "Barcelona Bàsquet – KK Partizan"
+     },
+     "teams": [
+      "Barcelona Bàsquet",
+      "KK Partizan"
+     ],
+     "provisional": true
+    }
+   ],
+   "sport": {
+    "id": "basketball",
+    "title": {
+     "it": "Basket",
+     "en": "Basketball"
+    },
+    "emoji": "🏀"
+   },
+   "flag": "🇪🇺",
+   "teams": [
+    "Anadolu Efes",
+    "ASVEL",
+    "Barcelona Bàsquet",
+    "Baskonia",
+    "Bayern München Basketball",
+    "Beşiktaş Basketbol",
+    "Dubai Basketball",
+    "Fenerbahçe Basketbol",
+    "Hapoel Tel Aviv BC",
+    "KK Crvena zvezda",
+    "KK Partizan",
+    "Maccabi Tel Aviv BC",
+    "Olimpia Milano",
+    "Olympiacos BC",
+    "Panathinaikos BC",
+    "Paris Basketball",
+    "Real Madrid Baloncesto",
+    "Valencia Basket",
+    "Virtus Bologna",
+    "Žalgiris Kaunas"
+   ],
+   "teamNamesFull": {
+    "Anadolu Efes": "Anadolu Efes SK",
+    "ASVEL": "ASVEL Basket",
+    "Barcelona Bàsquet": "FC Barcelona",
+    "Baskonia": "Saski Baskonia",
+    "Bayern München Basketball": "FC Bayern München",
+    "Beşiktaş Basketbol": "Beşiktaş JK",
+    "Fenerbahçe Basketbol": "Fenerbahçe SK",
+    "Olimpia Milano": "Pallacanestro Olimpia Milano",
+    "Virtus Bologna": "Virtus Pallacanestro Bologna"
+   }
   },
   {
    "id": "sports.mlb",
