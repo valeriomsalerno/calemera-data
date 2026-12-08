@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612080426,
- "generated": "2026-12-08T04:26:49Z",
+ "version": 202612080630,
+ "generated": "2026-12-08T06:30:17Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23991,6 +23991,9 @@
       "CY": [
        "Cytavision"
       ],
+      "CZ": [
+       "Sport 3"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -24105,6 +24108,9 @@
       ],
       "CY": [
        "Cytavision"
+      ],
+      "CZ": [
+       "Sport 3"
       ],
       "DK": [
        "Disney+"
@@ -24524,6 +24530,9 @@
       ],
       "CY": [
        "Cytavision"
+      ],
+      "CZ": [
+       "Sport 3"
       ],
       "DK": [
        "Disney+"
@@ -25066,6 +25075,9 @@
       ],
       "CH": [
        "Sunrise TV"
+      ],
+      "CZ": [
+       "Sport 3"
       ],
       "DK": [
        "Disney+"
