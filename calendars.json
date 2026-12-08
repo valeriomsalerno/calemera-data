@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612081601,
- "generated": "2026-12-08T16:01:26Z",
+ "version": 202612081704,
+ "generated": "2026-12-08T17:04:29Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -65109,6 +65109,9 @@
       "BR": [
        "Canal GOAT"
       ],
+      "CH": [
+       "Sunrise TV"
+      ],
       "DE": [
        "Sportdigital"
       ],
@@ -65127,6 +65130,9 @@
       ],
       "PT": [
        "Sport TV"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "US": [
        "FOX"
