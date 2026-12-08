@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612080733,
- "generated": "2026-12-08T07:33:28Z",
+ "version": 202612080836,
+ "generated": "2026-12-08T08:36:16Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -27672,7 +27672,8 @@
        "Arena Sport"
       ],
       "HU": [
-       "RTL"
+       "RTL",
+       "Sport 2"
       ],
       "IN": [
        "JioTV app",
@@ -27722,6 +27723,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -28163,6 +28167,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SI": [
+       "SportKlub"
+      ],
       "TR": [
        "Tabii Spor",
        "Tabii"
@@ -28269,7 +28276,8 @@
        "Arena Sport"
       ],
       "HU": [
-       "RTL"
+       "RTL",
+       "Sport 1"
       ],
       "IN": [
        "JioTV app",
@@ -28316,6 +28324,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -28409,7 +28420,8 @@
        "Go3"
       ],
       "ES": [
-       "Movistar"
+       "Movistar",
+       "Orange Futbol"
       ],
       "FI": [
        "MTV"
@@ -28484,6 +28496,9 @@
       "SE": [
        "Viaplay",
        "V Ultra"
+      ],
+      "SI": [
+       "Kanal A"
       ],
       "SK": [
        "Nova Sport",
@@ -28647,6 +28662,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SI": [
+       "SportKlub"
+      ],
       "SK": [
        "Nova Sport",
        "Voyo"
@@ -28754,7 +28772,8 @@
        "Arena Sport"
       ],
       "HU": [
-       "RTL"
+       "RTL",
+       "Sport 2"
       ],
       "IL": [
        "Sport 5 Max"
@@ -28805,6 +28824,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
@@ -125311,7 +125333,8 @@
        "Sportsnet One"
       ],
       "DE": [
-       "NHL.tv"
+       "NHL.tv",
+       "Sky"
       ],
       "DK": [
        "Viaplay"
@@ -125319,11 +125342,17 @@
       "FI": [
        "Viaplay"
       ],
+      "GB": [
+       "Premier Sports"
+      ],
       "NO": [
        "Viaplay"
       ],
       "PL": [
        "DAZN"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "SE": [
        "Viaplay"
