@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612080836,
- "generated": "2026-12-08T08:36:16Z",
+ "version": 202612081146,
+ "generated": "2026-12-08T11:46:29Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18467,6 +18467,9 @@
       "AT": [
        "DAZN"
       ],
+      "AU": [
+       "beIN Sports"
+      ],
       "BR": [
        "Disney+",
        "SportyNet"
@@ -18513,6 +18516,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "SE": [
        "TV4",
@@ -18617,6 +18623,9 @@
       ],
       "PL": [
        "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "SE": [
        "TV4",
@@ -18733,6 +18742,9 @@
       "PL": [
        "Eleven Sports"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "RO": [
        "Digi Sport"
       ],
@@ -18843,6 +18855,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "SE": [
        "TV4",
        "DAZN"
@@ -18884,6 +18899,9 @@
       ],
       "AT": [
        "DAZN"
+      ],
+      "AU": [
+       "beIN Sports"
       ],
       "BR": [
        "Disney+"
@@ -18933,6 +18951,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "SE": [
        "TV4",
@@ -19032,6 +19053,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "SE": [
        "TV4",
@@ -19243,6 +19267,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "SE": [
        "TV4",
        "DAZN"
@@ -19449,6 +19476,9 @@
       ],
       "PL": [
        "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "RO": [
        "Digi Sport"
@@ -29469,6 +29499,9 @@
       "SE": [
        "Viaplay"
       ],
+      "SI": [
+       "Kanal A"
+      ],
       "SK": [
        "Nova Sport",
        "Voyo"
@@ -37396,6 +37429,9 @@
        "JioStar",
        "JioTV app"
       ],
+      "IT": [
+       "Sky"
+      ],
       "JP": [
        "U-NEXT"
       ],
@@ -44253,6 +44289,9 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "JP": [
        "U-NEXT"
       ],
@@ -44360,6 +44399,9 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "JP": [
        "U-NEXT"
       ],
@@ -44459,6 +44501,9 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "JP": [
        "U-NEXT"
       ],
@@ -44557,6 +44602,9 @@
       ],
       "IN": [
        "FanCode"
+      ],
+      "IT": [
+       "DAZN"
       ],
       "JP": [
        "U-NEXT"
@@ -44765,6 +44813,9 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "JP": [
        "U-NEXT"
       ],
@@ -44838,7 +44889,8 @@
        "Disney+"
       ],
       "ES": [
-       "Movistar"
+       "Movistar",
+       "Orange Futbol"
       ],
       "FI": [
        "Disney+"
@@ -44856,6 +44908,9 @@
       ],
       "IN": [
        "FanCode"
+      ],
+      "IT": [
+       "DAZN"
       ],
       "JP": [
        "U-NEXT"
@@ -44949,6 +45004,9 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "JP": [
        "U-NEXT"
       ],
@@ -45038,6 +45096,9 @@
       "IN": [
        "FanCode"
       ],
+      "IT": [
+       "DAZN"
+      ],
       "JP": [
        "U-NEXT"
       ],
@@ -45121,6 +45182,9 @@
       ],
       "IN": [
        "FanCode"
+      ],
+      "IT": [
+       "DAZN"
       ],
       "JP": [
        "U-NEXT"
@@ -49863,6 +49927,9 @@
       "PL": [
        "Eleven Sports"
       ],
+      "PT": [
+       "DAZN"
+      ],
       "RO": [
        "Digi Sport"
       ],
@@ -50223,6 +50290,9 @@
       ],
       "PL": [
        "Eleven Sports"
+      ],
+      "PT": [
+       "DAZN"
       ],
       "RO": [
        "Digi Sport"
@@ -54560,6 +54630,9 @@
       "PL": [
        "Eleven Sports"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "RO": [
        "Voyo"
       ],
@@ -54656,6 +54729,9 @@
       ],
       "PL": [
        "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "RO": [
        "Voyo"
@@ -54759,6 +54835,9 @@
       ],
       "PL": [
        "Eleven Sports"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "RO": [
        "Voyo"
@@ -55022,6 +55101,9 @@
       "PL": [
        "Eleven Sports"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "RO": [
        "Voyo"
       ],
@@ -55116,6 +55198,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "RO": [
        "Voyo"
       ],
@@ -55201,6 +55286,9 @@
       "PE": [
        "Disney+"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "RO": [
        "Voyo"
       ],
@@ -55285,6 +55373,9 @@
       ],
       "PE": [
        "Disney+"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "RO": [
        "Voyo"
@@ -61522,7 +61613,12 @@
       "Académico de Viseu",
       "Arouca"
      ],
-     "time": "21:15"
+     "time": "21:15",
+     "broadcasters": {
+      "PT": [
+       "Sport TV"
+      ]
+     }
     },
     {
      "date": "2026-12-12",
@@ -61536,6 +61632,9 @@
      ],
      "time": "16:30",
      "broadcasters": {
+      "PT": [
+       "Sport TV"
+      ],
       "US": [
        "beIN Sports"
       ]
@@ -61555,6 +61654,9 @@
      "broadcasters": {
       "GR": [
        "Magenta Sport"
+      ],
+      "PT": [
+       "Sport TV"
       ]
      }
     },
@@ -61602,6 +61704,9 @@
       "PL": [
        "Eleven Sports"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "RO": [
        "Digi Sport"
       ],
@@ -61636,7 +61741,12 @@
       "Casa Pia",
       "Nacional"
      ],
-     "time": "16:30"
+     "time": "16:30",
+     "broadcasters": {
+      "PT": [
+       "Sport TV"
+      ]
+     }
     },
     {
      "date": "2026-12-13",
@@ -61667,6 +61777,9 @@
      ],
      "time": "19:00",
      "broadcasters": {
+      "PT": [
+       "Sport TV"
+      ],
       "US": [
        "beIN Sports"
       ]
@@ -61712,6 +61825,9 @@
       ],
       "PE": [
        "Paramount+"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "SE": [
        "TV4"
@@ -64602,6 +64718,9 @@
       "MX": [
        "FOX"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "US": [
        "FOX"
       ],
@@ -64643,6 +64762,9 @@
       "IT": [
        "Como TV",
        "Sportitalia"
+      ],
+      "PT": [
+       "Sport TV"
       ],
       "US": [
        "FOX"
@@ -64715,6 +64837,9 @@
       "MX": [
        "FOX"
       ],
+      "PT": [
+       "Sport TV"
+      ],
       "US": [
        "FOX"
       ],
@@ -64747,6 +64872,9 @@
      ],
      "time": "18:30",
      "broadcasters": {
+      "PT": [
+       "Sport TV"
+      ],
       "US": [
        "FOX"
       ]
@@ -64788,6 +64916,9 @@
      ],
      "time": "18:30",
      "broadcasters": {
+      "PT": [
+       "Sport TV"
+      ],
       "US": [
        "FOX"
       ]
