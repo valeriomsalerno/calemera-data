@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612081704,
- "generated": "2026-12-08T17:04:29Z",
+ "version": 202612081806,
+ "generated": "2026-12-08T18:06:44Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -24172,6 +24172,9 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -24441,6 +24444,9 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -24635,6 +24641,9 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
@@ -24688,6 +24697,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MT": [
+       "TSN"
       ],
       "NL": [
        "Ziggo Sport"
@@ -25205,6 +25217,9 @@
      "broadcasters": {
       "AR": [
        "Disney+"
+      ],
+      "AT": [
+       "Sky"
       ],
       "AU": [
        "Stan Sport"
@@ -28120,6 +28135,9 @@
       "CA": [
        "OneSoccer"
       ],
+      "CH": [
+       "Blue Sport"
+      ],
       "CO": [
        "Disney+",
        "ESPN"
@@ -28260,8 +28278,14 @@
       "CA": [
        "OneSoccer"
       ],
+      "CH": [
+       "Blue Sport"
+      ],
       "CO": [
        "Disney+"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "DE": [
        "DAZN"
@@ -28399,6 +28423,8 @@
        "OneSoccer"
       ],
       "CH": [
+       "Blue Sport",
+       "Blue Sport D2",
        "Sunrise TV"
       ],
       "CO": [
@@ -28564,8 +28590,9 @@
        "OneSoccer"
       ],
       "CH": [
-       "Canal+",
-       "Sunrise TV"
+       "Blue Sport 1",
+       "Blue Sport",
+       "Blue Sport D1"
       ],
       "CO": [
        "Disney+"
@@ -28741,6 +28768,9 @@
       "CA": [
        "OneSoccer"
       ],
+      "CH": [
+       "Blue Sport"
+      ],
       "CO": [
        "Disney+"
       ],
@@ -28898,6 +28928,9 @@
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CH": [
+       "Blue Sport"
       ],
       "CO": [
        "Disney+",
@@ -29059,6 +29092,9 @@
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CH": [
+       "Blue Sport"
       ],
       "CO": [
        "Disney+"
