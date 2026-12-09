@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090729,
- "generated": "2026-12-09T07:29:03Z",
+ "version": 202612090930,
+ "generated": "2026-12-09T09:30:03Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -32370,6 +32370,7 @@
        "DAZN"
       ],
       "RO": [
+       "Digi Sport",
        "Prima Sport"
       ],
       "SE": [
