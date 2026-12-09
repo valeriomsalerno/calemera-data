@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090324,
- "generated": "2026-12-09T03:24:32Z",
+ "version": 202612090347,
+ "generated": "2026-12-09T03:47:24Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -52913,7 +52913,7 @@
      "time": "15:30"
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Elversberg – Schalke 04",
       "en": "Elversberg – Schalke 04"
@@ -52925,7 +52925,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Schalke 04 – Freiburg",
       "en": "Schalke 04 – Freiburg"
@@ -52937,7 +52937,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Mainz – Schalke 04",
       "en": "Mainz – Schalke 04"
@@ -52961,7 +52961,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Leipzig – Schalke 04",
       "en": "Leipzig – Schalke 04"
@@ -52973,7 +52973,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Schalke 04 – Hoffenheim",
       "en": "Schalke 04 – Hoffenheim"
@@ -52985,7 +52985,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Stuttgart – Schalke 04",
       "en": "Stuttgart – Schalke 04"
@@ -52997,7 +52997,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Schalke 04 – Paderborn",
       "en": "Schalke 04 – Paderborn"
@@ -53009,7 +53009,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Borussia Dortmund – Schalke 04",
       "en": "Borussia Dortmund – Schalke 04"
@@ -53021,7 +53021,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Schalke 04 – Hamburger SV",
       "en": "Schalke 04 – Hamburger SV"
@@ -53033,7 +53033,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Borussia Mönchengladbach – Schalke 04",
       "en": "Borussia Mönchengladbach – Schalke 04"
@@ -53045,7 +53045,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Schalke 04 – Eintracht Frankfurt",
       "en": "Schalke 04 – Eintracht Frankfurt"
@@ -53057,7 +53057,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Werder Bremen – Schalke 04",
       "en": "Werder Bremen – Schalke 04"
@@ -53081,7 +53081,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Leipzig – Leverkusen",
       "en": "Leipzig – Leverkusen"
@@ -53093,7 +53093,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Leverkusen – Mainz",
       "en": "Leverkusen – Mainz"
@@ -53105,7 +53105,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Freiburg – Leverkusen",
       "en": "Freiburg – Leverkusen"
@@ -53129,7 +53129,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Stuttgart – Leverkusen",
       "en": "Stuttgart – Leverkusen"
@@ -53141,7 +53141,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Leverkusen – Köln",
       "en": "Leverkusen – Köln"
@@ -53153,7 +53153,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Paderborn – Leverkusen",
       "en": "Paderborn – Leverkusen"
@@ -53165,7 +53165,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Leverkusen – Borussia Dortmund",
       "en": "Leverkusen – Borussia Dortmund"
@@ -53177,7 +53177,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Borussia Mönchengladbach – Leverkusen",
       "en": "Borussia Mönchengladbach – Leverkusen"
@@ -53189,7 +53189,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Leverkusen – Werder Bremen",
       "en": "Leverkusen – Werder Bremen"
@@ -53201,7 +53201,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Eintracht Frankfurt – Leverkusen",
       "en": "Eintracht Frankfurt – Leverkusen"
@@ -53213,7 +53213,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Leverkusen – Hamburger SV",
       "en": "Leverkusen – Hamburger SV"
@@ -53225,7 +53225,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Leverkusen – Bayern München",
       "en": "Leverkusen – Bayern München"
@@ -53237,7 +53237,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Elversberg – Union Berlin",
       "en": "Elversberg – Union Berlin"
@@ -53249,7 +53249,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Augsburg – Elversberg",
       "en": "Augsburg – Elversberg"
@@ -53273,7 +53273,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Mainz – Elversberg",
       "en": "Mainz – Elversberg"
@@ -53285,7 +53285,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Elversberg – Borussia Dortmund",
       "en": "Elversberg – Borussia Dortmund"
@@ -53297,7 +53297,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Freiburg – Elversberg",
       "en": "Freiburg – Elversberg"
@@ -53309,7 +53309,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Elversberg – Köln",
       "en": "Elversberg – Köln"
@@ -53321,7 +53321,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Stuttgart – Elversberg",
       "en": "Stuttgart – Elversberg"
@@ -53333,7 +53333,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Elversberg – Paderborn",
       "en": "Elversberg – Paderborn"
@@ -53345,7 +53345,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Hamburger SV – Elversberg",
       "en": "Hamburger SV – Elversberg"
@@ -53357,7 +53357,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Elversberg – Hoffenheim",
       "en": "Elversberg – Hoffenheim"
@@ -53369,7 +53369,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Eintracht Frankfurt – Elversberg",
       "en": "Eintracht Frankfurt – Elversberg"
@@ -53393,7 +53393,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Mainz – Borussia Mönchengladbach",
       "en": "Mainz – Borussia Mönchengladbach"
@@ -53405,7 +53405,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Borussia Mönchengladbach – Köln",
       "en": "Borussia Mönchengladbach – Köln"
@@ -53417,7 +53417,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Hoffenheim – Borussia Mönchengladbach",
       "en": "Hoffenheim – Borussia Mönchengladbach"
@@ -53441,7 +53441,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Paderborn – Borussia Mönchengladbach",
       "en": "Paderborn – Borussia Mönchengladbach"
@@ -53453,7 +53453,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Borussia Mönchengladbach – Hamburger SV",
       "en": "Borussia Mönchengladbach – Hamburger SV"
@@ -53465,7 +53465,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Borussia Dortmund – Borussia Mönchengladbach",
       "en": "Borussia Dortmund – Borussia Mönchengladbach"
@@ -53477,7 +53477,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Borussia Mönchengladbach – Werder Bremen",
       "en": "Borussia Mönchengladbach – Werder Bremen"
@@ -53489,7 +53489,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Eintracht Frankfurt – Borussia Mönchengladbach",
       "en": "Eintracht Frankfurt – Borussia Mönchengladbach"
@@ -53501,7 +53501,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Bayern München – Borussia Mönchengladbach",
       "en": "Bayern München – Borussia Mönchengladbach"
@@ -53513,7 +53513,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Borussia Mönchengladbach – Augsburg",
       "en": "Borussia Mönchengladbach – Augsburg"
@@ -53537,7 +53537,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Freiburg – Eintracht Frankfurt",
       "en": "Freiburg – Eintracht Frankfurt"
@@ -53549,7 +53549,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Eintracht Frankfurt – Leipzig",
       "en": "Eintracht Frankfurt – Leipzig"
@@ -53561,7 +53561,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Köln – Eintracht Frankfurt",
       "en": "Köln – Eintracht Frankfurt"
@@ -53585,7 +53585,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Hamburger SV – Eintracht Frankfurt",
       "en": "Hamburger SV – Eintracht Frankfurt"
@@ -53597,7 +53597,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Eintracht Frankfurt – Paderborn",
       "en": "Eintracht Frankfurt – Paderborn"
@@ -53609,7 +53609,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Hoffenheim – Eintracht Frankfurt",
       "en": "Hoffenheim – Eintracht Frankfurt"
@@ -53621,7 +53621,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Eintracht Frankfurt – Stuttgart",
       "en": "Eintracht Frankfurt – Stuttgart"
@@ -53633,7 +53633,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Werder Bremen – Eintracht Frankfurt",
       "en": "Werder Bremen – Eintracht Frankfurt"
@@ -53669,7 +53669,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Bayern München – Mainz",
       "en": "Bayern München – Mainz"
@@ -53681,7 +53681,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Mainz – Augsburg",
       "en": "Mainz – Augsburg"
@@ -53693,7 +53693,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Union Berlin – Mainz",
       "en": "Union Berlin – Mainz"
@@ -53705,7 +53705,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Mainz – Leipzig",
       "en": "Mainz – Leipzig"
@@ -53717,7 +53717,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Freiburg – Mainz",
       "en": "Freiburg – Mainz"
@@ -53729,7 +53729,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Köln – Mainz",
       "en": "Köln – Mainz"
@@ -53741,7 +53741,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Mainz – Borussia Dortmund",
       "en": "Mainz – Borussia Dortmund"
@@ -53753,7 +53753,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Hoffenheim – Mainz",
       "en": "Hoffenheim – Mainz"
@@ -53777,7 +53777,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Hoffenheim – Paderborn",
       "en": "Hoffenheim – Paderborn"
@@ -53789,7 +53789,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Stuttgart – Paderborn",
       "en": "Stuttgart – Paderborn"
@@ -53801,7 +53801,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Paderborn – Werder Bremen",
       "en": "Paderborn – Werder Bremen"
@@ -53825,7 +53825,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Paderborn – Bayern München",
       "en": "Paderborn – Bayern München"
@@ -53837,7 +53837,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Paderborn – Augsburg",
       "en": "Paderborn – Augsburg"
@@ -53849,7 +53849,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Leipzig – Paderborn",
       "en": "Leipzig – Paderborn"
@@ -53861,7 +53861,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Paderborn – Union Berlin",
       "en": "Paderborn – Union Berlin"
@@ -53885,7 +53885,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Augsburg – Werder Bremen",
       "en": "Augsburg – Werder Bremen"
@@ -53897,7 +53897,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Werder Bremen – Borussia Dortmund",
       "en": "Werder Bremen – Borussia Dortmund"
@@ -53909,7 +53909,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Hoffenheim – Werder Bremen",
       "en": "Hoffenheim – Werder Bremen"
@@ -53921,7 +53921,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Werder Bremen – Stuttgart",
       "en": "Werder Bremen – Stuttgart"
@@ -53933,7 +53933,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Hamburger SV – Werder Bremen",
       "en": "Hamburger SV – Werder Bremen"
@@ -53945,7 +53945,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Werder Bremen – Bayern München",
       "en": "Werder Bremen – Bayern München"
@@ -53957,7 +53957,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Union Berlin – Werder Bremen",
       "en": "Union Berlin – Werder Bremen"
@@ -53969,7 +53969,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Leipzig – Bayern München",
       "en": "Leipzig – Bayern München"
@@ -53981,7 +53981,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Augsburg – Leipzig",
       "en": "Augsburg – Leipzig"
@@ -53993,7 +53993,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Leipzig – Union Berlin",
       "en": "Leipzig – Union Berlin"
@@ -54005,7 +54005,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Leipzig – Freiburg",
       "en": "Leipzig – Freiburg"
@@ -54017,7 +54017,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Leipzig – Köln",
       "en": "Leipzig – Köln"
@@ -54029,7 +54029,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Borussia Dortmund – Leipzig",
       "en": "Borussia Dortmund – Leipzig"
@@ -54041,7 +54041,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Stuttgart – Leipzig",
       "en": "Stuttgart – Leipzig"
@@ -54065,7 +54065,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Köln – Hamburger SV",
       "en": "Köln – Hamburger SV"
@@ -54077,7 +54077,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Köln – Union Berlin",
       "en": "Köln – Union Berlin"
@@ -54089,7 +54089,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-19",
+     "date": "2027-03-20",
      "title": {
       "it": "Köln – Bayern München",
       "en": "Köln – Bayern München"
@@ -54101,7 +54101,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Köln – Augsburg",
       "en": "Köln – Augsburg"
@@ -54113,7 +54113,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Freiburg – Köln",
       "en": "Freiburg – Köln"
@@ -54125,7 +54125,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Borussia Dortmund – Köln",
       "en": "Borussia Dortmund – Köln"
@@ -54137,7 +54137,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Bayern München – Augsburg",
       "en": "Bayern München – Augsburg"
@@ -54161,7 +54161,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Freiburg – Augsburg",
       "en": "Freiburg – Augsburg"
@@ -54173,7 +54173,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Augsburg – Hoffenheim",
       "en": "Augsburg – Hoffenheim"
@@ -54185,7 +54185,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Augsburg – Borussia Dortmund",
       "en": "Augsburg – Borussia Dortmund"
@@ -54197,7 +54197,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-07",
+     "date": "2027-05-08",
      "title": {
       "it": "Augsburg – Stuttgart",
       "en": "Augsburg – Stuttgart"
@@ -54233,7 +54233,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-12",
+     "date": "2027-03-13",
      "title": {
       "it": "Union Berlin – Freiburg",
       "en": "Union Berlin – Freiburg"
@@ -54245,7 +54245,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Hoffenheim – Freiburg",
       "en": "Hoffenheim – Freiburg"
@@ -54257,7 +54257,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Stuttgart – Freiburg",
       "en": "Stuttgart – Freiburg"
@@ -54269,7 +54269,7 @@
      "provisional": true
     },
     {
-     "date": "2027-05-14",
+     "date": "2027-05-15",
      "title": {
       "it": "Hamburger SV – Freiburg",
       "en": "Hamburger SV – Freiburg"
@@ -54293,7 +54293,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-19",
+     "date": "2027-02-20",
      "title": {
       "it": "Hamburger SV – Hoffenheim",
       "en": "Hamburger SV – Hoffenheim"
@@ -54305,7 +54305,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Bayern München – Hoffenheim",
       "en": "Bayern München – Hoffenheim"
@@ -54317,7 +54317,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-23",
+     "date": "2027-04-24",
      "title": {
       "it": "Hoffenheim – Union Berlin",
       "en": "Hoffenheim – Union Berlin"
@@ -54329,7 +54329,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Borussia Dortmund – Stuttgart",
       "en": "Borussia Dortmund – Stuttgart"
@@ -54341,7 +54341,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Stuttgart – Hamburger SV",
       "en": "Stuttgart – Hamburger SV"
@@ -54353,7 +54353,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-16",
+     "date": "2027-04-17",
      "title": {
       "it": "Union Berlin – Stuttgart",
       "en": "Union Berlin – Stuttgart"
@@ -54365,7 +54365,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-26",
+     "date": "2027-02-27",
      "title": {
       "it": "Borussia Dortmund – Union Berlin",
       "en": "Borussia Dortmund – Union Berlin"
@@ -54377,7 +54377,7 @@
      "provisional": true
     },
     {
-     "date": "2027-03-05",
+     "date": "2027-03-06",
      "title": {
       "it": "Borussia Dortmund – Bayern München",
       "en": "Borussia Dortmund – Bayern München"
@@ -54389,7 +54389,7 @@
      "provisional": true
     },
     {
-     "date": "2027-02-12",
+     "date": "2027-02-13",
      "title": {
       "it": "Union Berlin – Bayern München",
       "en": "Union Berlin – Bayern München"
@@ -54401,7 +54401,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-02",
+     "date": "2027-04-03",
      "title": {
       "it": "Bayern München – Hamburger SV",
       "en": "Bayern München – Hamburger SV"
@@ -54413,7 +54413,7 @@
      "provisional": true
     },
     {
-     "date": "2027-04-09",
+     "date": "2027-04-10",
      "title": {
       "it": "Hamburger SV – Union Berlin",
       "en": "Hamburger SV – Union Berlin"
