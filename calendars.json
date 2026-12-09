@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612091130,
- "generated": "2026-12-09T11:30:15Z",
+ "version": 202612091146,
+ "generated": "2026-12-09T11:46:59Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -30875,6 +30875,9 @@
       "HU": [
        "RTL"
       ],
+      "IT": [
+       "Sky"
+      ],
       "PE": [
        "Disney+"
       ],
@@ -30921,6 +30924,9 @@
       ],
       "HU": [
        "RTL"
+      ],
+      "IT": [
+       "Sky"
       ],
       "PE": [
        "Disney+"
@@ -30969,6 +30975,9 @@
       "HU": [
        "RTL"
       ],
+      "IT": [
+       "Sky"
+      ],
       "PE": [
        "Disney+"
       ],
@@ -31015,6 +31024,9 @@
       ],
       "HU": [
        "RTL"
+      ],
+      "IT": [
+       "Sky"
       ],
       "PE": [
        "Disney+"
@@ -31063,6 +31075,9 @@
       "HU": [
        "RTL"
       ],
+      "IT": [
+       "Sky"
+      ],
       "PE": [
        "Disney+"
       ],
@@ -31109,6 +31124,9 @@
       ],
       "HU": [
        "RTL"
+      ],
+      "IT": [
+       "Sky"
       ],
       "PE": [
        "Disney+"
@@ -31157,6 +31175,9 @@
       "HU": [
        "RTL"
       ],
+      "IT": [
+       "Sky"
+      ],
       "PE": [
        "Disney+"
       ],
@@ -31204,6 +31225,9 @@
       "HU": [
        "RTL"
       ],
+      "IT": [
+       "Sky"
+      ],
       "PE": [
        "Disney+"
       ],
@@ -31250,6 +31274,9 @@
       ],
       "HU": [
        "RTL"
+      ],
+      "IT": [
+       "Sky"
       ],
       "PE": [
        "Disney+"
