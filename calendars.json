@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090930,
- "generated": "2026-12-09T09:30:03Z",
+ "version": 202612091030,
+ "generated": "2026-12-09T10:30:09Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23846,6 +23846,9 @@
       "CA": [
        "OneSoccer"
       ],
+      "CO": [
+       "ESPN"
+      ],
       "DE": [
        "Sky"
       ],
@@ -23889,6 +23892,9 @@
       "PE": [
        "Disney+",
        "ESPN"
+      ],
+      "PL": [
+       "Polsat Sport"
       ],
       "PT": [
        "DAZN"
@@ -23952,6 +23958,9 @@
       "CH": [
        "Sky"
       ],
+      "CO": [
+       "ESPN"
+      ],
       "DE": [
        "RTL",
        "Sky"
@@ -23996,7 +24005,8 @@
        "Viaplay"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Polsat Sport"
@@ -24270,6 +24280,9 @@
       "CA": [
        "OneSoccer"
       ],
+      "CO": [
+       "ESPN"
+      ],
       "CY": [
        "Cytavision"
       ],
@@ -24339,7 +24352,8 @@
        "ESPN"
       ],
       "PL": [
-       "Polsat Sport"
+       "Polsat Sport",
+       "Super Polsat"
       ],
       "PT": [
        "DAZN"
@@ -32952,6 +32966,9 @@
       ],
       "BE": [
        "Play Sports"
+      ],
+      "BR": [
+       "CazeTV"
       ],
       "DE": [
        "Sky"
@@ -98222,6 +98239,9 @@
      ],
      "time": "18:45",
      "broadcasters": {
+      "BG": [
+       "HBO Max"
+      ],
       "CZ": [
        "Oneplay"
       ],
@@ -98231,8 +98251,17 @@
       "FI": [
        "Veikkaus TV"
       ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
       "IT": [
        "Sky"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "TR": [
        "S Sport"
@@ -98259,6 +98288,15 @@
       ],
       "FI": [
        "Veikkaus TV"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "TR": [
        "S Sport"
