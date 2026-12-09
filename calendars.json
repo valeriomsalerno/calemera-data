@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090123,
- "generated": "2026-12-09T01:23:13Z",
+ "version": 202612090223,
+ "generated": "2026-12-09T02:23:43Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -23926,9 +23926,9 @@
        "Stan Sport"
       ],
       "BE": [
+       "Ketnet",
        "Proximus",
-       "RTBF Auvio Direct",
-       "RTBF Tipik"
+       "RTBF Auvio Direct"
       ],
       "BO": [
        "ESPN"
@@ -24244,6 +24244,9 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "VOOsport World"
+      ],
       "BG": [
        "BTV",
        "Voyo"
@@ -24378,6 +24381,9 @@
       ],
       "AU": [
        "Stan Sport"
+      ],
+      "BE": [
+       "VOOsport World"
       ],
       "BG": [
        "BTV",
@@ -24526,7 +24532,8 @@
        "OneSoccer"
       ],
       "CY": [
-       "Omonia TV"
+       "Omonia TV",
+       "RIK 2"
       ],
       "DE": [
        "Sky"
@@ -24631,6 +24638,9 @@
        "Canal+",
        "Sunrise TV"
       ],
+      "DE": [
+       "Sky"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -24667,6 +24677,9 @@
       "NO": [
        "Viaplay"
       ],
+      "NZ": [
+       "TVWan Sports"
+      ],
       "PE": [
        "Disney+",
        "ESPN"
@@ -24679,6 +24692,9 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "TR": [
        "Tabii"
@@ -24733,6 +24749,9 @@
       ],
       "CZ": [
        "Sport 3"
+      ],
+      "DE": [
+       "Sky"
       ],
       "DK": [
        "Disney+"
@@ -25413,7 +25432,8 @@
        "Stan Sport"
       ],
       "BE": [
-       "Play Sports"
+       "Play Sports",
+       "VOOsport World"
       ],
       "BG": [
        "Ring",
@@ -33173,7 +33193,8 @@
        "Stan Sport"
       ],
       "BE": [
-       "Play Sports"
+       "Play Sports",
+       "Sporza"
       ],
       "DE": [
        "Sky"
@@ -33472,7 +33493,8 @@
        "Stan Sport"
       ],
       "BE": [
-       "Play Sports"
+       "Play Sports",
+       "Sporza"
       ],
       "DE": [
        "Sky"
