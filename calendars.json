@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612091030,
- "generated": "2026-12-09T10:30:09Z",
+ "version": 202612091130,
+ "generated": "2026-12-09T11:30:15Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -98321,6 +98321,15 @@
       "FI": [
        "Veikkaus TV"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
       "TR": [
        "S Sport"
       ]
@@ -98343,6 +98352,12 @@
       ],
       "FI": [
        "Veikkaus TV"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "TR": [
        "S Sport"
@@ -98367,8 +98382,17 @@
       "FI": [
        "Veikkaus TV"
       ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
       "PT": [
        "Sport TV"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "TR": [
        "S Sport"
@@ -98387,6 +98411,9 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "BR": [
+       "Xsports"
+      ],
       "CZ": [
        "Oneplay"
       ],
@@ -98396,6 +98423,15 @@
       "FI": [
        "Ruutu+",
        "Veikkaus TV"
+      ],
+      "FR": [
+       "beIN Sports"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "SportKlub"
       ],
       "TR": [
        "S Sport"
