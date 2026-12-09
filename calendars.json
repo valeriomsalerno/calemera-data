@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612091331,
- "generated": "2026-12-09T13:31:58Z",
+ "version": 202612091432,
+ "generated": "2026-12-09T14:32:02Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -85736,7 +85736,12 @@
       "Charlotte Hornets",
       "New York Knicks"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
@@ -85748,7 +85753,12 @@
       "Orlando Magic",
       "Chicago Bulls"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-11",
@@ -85762,6 +85772,9 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "Monumental Sports Network (Washington)",
        "DAZN IND (Indiana)"
@@ -85780,6 +85793,9 @@
      ],
      "time": "01:30",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "DAZN (YES) (Brooklyn)",
        "GCSEN (New Orleans)"
@@ -85801,8 +85817,21 @@
       "FR": [
        "beIN Sports"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
       "PT": [
        "Sport TV"
+      ],
+      "SI": [
+       "SportKlub"
+      ],
+      "TR": [
+       "Prime Video",
+       "S Sport"
       ],
       "US": [
        "DAZN CLE (Cleveland)"
@@ -98162,7 +98191,12 @@
       "Philadelphia 76ers",
       "Detroit Pistons"
      ],
-     "time": "01:00"
+     "time": "01:00",
+     "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ]
+     }
     },
     {
      "date": "2026-12-09",
@@ -98193,6 +98227,9 @@
      ],
      "time": "02:00",
      "broadcasters": {
+      "TR": [
+       "Prime Video"
+      ],
       "US": [
        "KFAA-TV (Dallas)",
        "MavsTV (Dallas)",
@@ -127569,6 +127606,9 @@
       "FI": [
        "Viaplay"
       ],
+      "FR": [
+       "beIN Sports"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -127601,13 +127641,17 @@
        "RDS2 (Ottawa)"
       ],
       "DE": [
-       "NHL.tv"
+       "NHL.tv",
+       "Sky"
       ],
       "DK": [
        "Viaplay"
       ],
       "FI": [
        "Viaplay"
+      ],
+      "GB": [
+       "Premier Sports"
       ],
       "NO": [
        "Viaplay"
@@ -127617,6 +127661,9 @@
       ],
       "SE": [
        "Viaplay"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "US": [
        "SCRIPPS (Vegas)"
@@ -127682,8 +127729,17 @@
      ],
      "time": "01:00",
      "broadcasters": {
+      "AU": [
+       "ESPN"
+      ],
+      "BR": [
+       "ESPN"
+      ],
       "CA": [
        "SN+"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "DE": [
        "NHL.tv"
@@ -127694,8 +127750,14 @@
       "FI": [
        "Viaplay"
       ],
+      "MX": [
+       "ESPN"
+      ],
       "NO": [
        "Viaplay"
+      ],
+      "PE": [
+       "ESPN"
       ],
       "PL": [
        "DAZN"
