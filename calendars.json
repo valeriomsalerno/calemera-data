@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612091801,
- "generated": "2026-12-09T18:01:25Z",
+ "version": 202612091840,
+ "generated": "2026-12-09T18:40:16Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -24211,6 +24211,9 @@
       "MT": [
        "TSN"
       ],
+      "MX": [
+       "Disney+"
+      ],
       "NL": [
        "Ziggo Sport"
       ],
@@ -24356,6 +24359,9 @@
       ],
       "MT": [
        "TSN"
+      ],
+      "MX": [
+       "Disney+"
       ],
       "NO": [
        "Viaplay"
@@ -24617,6 +24623,9 @@
       "MT": [
        "TSN"
       ],
+      "MX": [
+       "Disney+"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -24721,6 +24730,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MX": [
+       "Disney+"
       ],
       "NO": [
        "Viaplay"
@@ -24843,6 +24855,9 @@
       ],
       "MT": [
        "TSN"
+      ],
+      "MX": [
+       "Disney+"
       ],
       "NL": [
        "Ziggo Sport"
@@ -25340,6 +25355,9 @@
       "LT": [
        "Go3"
       ],
+      "MX": [
+       "Disney+"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -25583,6 +25601,9 @@
       ],
       "MT": [
        "TSN"
+      ],
+      "MX": [
+       "Claro Sports"
       ],
       "NO": [
        "Viaplay"
@@ -32740,6 +32761,9 @@
       "LT": [
        "Go3"
       ],
+      "MX": [
+       "Disney+"
+      ],
       "NL": [
        "Ziggo Sport"
       ],
@@ -32882,6 +32906,9 @@
       "LT": [
        "Go3"
       ],
+      "MX": [
+       "Disney+"
+      ],
       "NO": [
        "Viaplay"
       ],
@@ -32949,6 +32976,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MX": [
+       "Disney+"
       ],
       "NO": [
        "Viaplay"
@@ -33025,6 +33055,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MX": [
+       "Disney+"
       ],
       "NO": [
        "Viaplay"
@@ -33371,6 +33404,9 @@
       "LT": [
        "Go3"
       ],
+      "MX": [
+       "Disney+"
+      ],
       "NL": [
        "Ziggo Sport"
       ],
@@ -33447,6 +33483,9 @@
       ],
       "MT": [
        "TSN"
+      ],
+      "MX": [
+       "Disney+"
       ],
       "NO": [
        "Viaplay"
@@ -33592,6 +33631,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MX": [
+       "Disney+"
       ],
       "NL": [
        "Ziggo Sport"
@@ -33806,6 +33848,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MX": [
+       "Disney+"
       ],
       "NO": [
        "Viaplay"
