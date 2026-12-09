@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090347,
- "generated": "2026-12-09T03:47:24Z",
+ "version": 202612090542,
+ "generated": "2026-12-09T05:42:40Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -98106,6 +98106,23 @@
        "MavsTV (Dallas)",
        "KUNP 16 (Portland)",
        "BlazerVision (Portland)"
+      ]
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "title": {
+      "it": "Boston Celtics – San Antonio Spurs",
+      "en": "Boston Celtics – San Antonio Spurs"
+     },
+     "teams": [
+      "Boston Celtics",
+      "San Antonio Spurs"
+     ],
+     "time": "02:00",
+     "broadcasters": {
+      "US": [
+       "Prime Video"
       ]
      }
     }
