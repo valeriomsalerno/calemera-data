@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090022,
- "generated": "2026-12-09T00:22:45Z",
+ "version": 202612090123,
+ "generated": "2026-12-09T01:23:13Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18495,7 +18495,11 @@
        "DAZN"
       ],
       "HK": [
+       "beIN Sports",
        "M Plus Live"
+      ],
+      "IL": [
+       "Sport 3"
       ],
       "IN": [
        "ZEE5"
@@ -18503,6 +18507,9 @@
       "KR": [
        "SPOTV Now",
        "SPOTV Prime"
+      ],
+      "MT": [
+       "TSN"
       ],
       "MX": [
        "Disney+",
@@ -18956,6 +18963,7 @@
        "DAZN"
       ],
       "HK": [
+       "beIN Sports",
        "M Plus Live"
       ],
       "IN": [
@@ -18968,6 +18976,9 @@
       "KR": [
        "SPOTV Now",
        "SPOTV Prime"
+      ],
+      "MT": [
+       "TSN"
       ],
       "MX": [
        "Disney+"
@@ -39077,11 +39088,17 @@
       "AR": [
        "Disney+"
       ],
+      "AT": [
+       "Sky"
+      ],
       "AU": [
        "Stan Sport"
       ],
       "BR": [
        "Disney+"
+      ],
+      "CH": [
+       "Sky"
       ],
       "CL": [
        "Disney+"
@@ -39120,6 +39137,9 @@
       "IE": [
        "Sky Sports"
       ],
+      "IL": [
+       "Sport 1"
+      ],
       "IN": [
        "Disney+",
        "JioStar",
@@ -39133,6 +39153,9 @@
       ],
       "LT": [
        "Go3"
+      ],
+      "MT": [
+       "TSN"
       ],
       "NL": [
        "Viaplay"
@@ -39156,7 +39179,8 @@
        "Voyo"
       ],
       "US": [
-       "NBC"
+       "NBC",
+       "USA Network"
       ],
       "UY": [
        "Disney+"
@@ -46155,6 +46179,9 @@
       ],
       "KR": [
        "Coupang Play"
+      ],
+      "MT": [
+       "TSN"
       ],
       "MX": [
        "Izzi TV",
@@ -63017,6 +63044,9 @@
       ],
       "FR": [
        "beIN Sports"
+      ],
+      "IL": [
+       "Sport 2"
       ],
       "MX": [
        "Claro Sports"
