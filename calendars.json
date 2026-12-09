@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090542,
- "generated": "2026-12-09T05:42:40Z",
+ "version": 202612090627,
+ "generated": "2026-12-09T06:27:40Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -39061,6 +39061,9 @@
       "MT": [
        "TSN"
       ],
+      "MX": [
+       "FOX"
+      ],
       "NL": [
        "Viaplay"
       ],
@@ -39189,6 +39192,9 @@
       ],
       "MT": [
        "TSN"
+      ],
+      "MX": [
+       "FOX"
       ],
       "NL": [
        "Viaplay"
