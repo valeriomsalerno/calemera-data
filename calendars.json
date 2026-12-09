@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612091146,
- "generated": "2026-12-09T11:46:59Z",
+ "version": 202612091231,
+ "generated": "2026-12-09T12:31:31Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -24886,6 +24886,9 @@
       "CH": [
        "Sky"
       ],
+      "CO": [
+       "ESPN"
+      ],
       "CY": [
        "Cytavision"
       ],
@@ -24950,7 +24953,8 @@
        "TVWan Sports"
       ],
       "PE": [
-       "Disney+"
+       "Disney+",
+       "ESPN"
       ],
       "PL": [
        "Polsat Sport"
@@ -25140,6 +25144,9 @@
        "RTL",
        "Sky",
        "Sunrise TV"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "CZ": [
        "Oneplay",
@@ -25599,6 +25606,9 @@
       ],
       "CA": [
        "OneSoccer"
+      ],
+      "CO": [
+       "ESPN"
       ],
       "DE": [
        "Sky"
