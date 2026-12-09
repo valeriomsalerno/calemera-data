@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090246,
- "generated": "2026-12-09T02:46:40Z",
+ "version": 202612090324,
+ "generated": "2026-12-09T03:24:32Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -19301,7 +19301,11 @@
       ],
       "HK": [
        "beIN Sports",
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
+      ],
+      "HU": [
+       "Match 4"
       ],
       "IN": [
        "ZEE5"
@@ -19309,6 +19313,9 @@
       "KR": [
        "SPOTV Now",
        "SPOTV Prime"
+      ],
+      "MT": [
+       "TSN"
       ],
       "MX": [
        "Disney+",
@@ -19325,6 +19332,9 @@
       ],
       "PT": [
        "Sport TV"
+      ],
+      "RO": [
+       "Prima Sport"
       ],
       "SE": [
        "TV4",
@@ -29695,6 +29705,7 @@
        "OneSoccer"
       ],
       "CH": [
+       "Blue Sport",
        "Blue Sport D1",
        "Sunrise TV"
       ],
@@ -29881,9 +29892,9 @@
        "OneSoccer"
       ],
       "CH": [
+       "Blue Sport 1",
        "Blue Sport",
-       "Blue Sport D2",
-       "Play RTS"
+       "Blue Sport D2"
       ],
       "CL": [
        "ESPN"
