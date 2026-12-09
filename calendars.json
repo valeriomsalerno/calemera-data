@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612090627,
- "generated": "2026-12-09T06:27:40Z",
+ "version": 202612090729,
+ "generated": "2026-12-09T07:29:03Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -46188,6 +46188,10 @@
       "CA": [
        "TSN"
       ],
+      "CZ": [
+       "Nova Sport",
+       "Oneplay"
+      ],
       "DK": [
        "Disney+"
       ],
@@ -46238,6 +46242,10 @@
       ],
       "SE": [
        "Disney+"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "TR": [
        "S Sport"
@@ -66059,7 +66067,13 @@
       "Al Hazem",
       "Al Qadsiah"
      ],
-     "time": "15:50"
+     "time": "15:50",
+     "broadcasters": {
+      "CZ": [
+       "Oneplay",
+       "Strike"
+      ]
+     }
     },
     {
      "date": "2026-12-15",
@@ -80017,6 +80031,8 @@
        "DAZN"
       ],
       "CZ": [
+       "Nova Sport",
+       "Oneplay",
        "DAZN"
       ],
       "DK": [
@@ -80065,6 +80081,10 @@
       ],
       "SI": [
        "DAZN"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "NBC"
@@ -80093,6 +80113,8 @@
        "DAZN"
       ],
       "CZ": [
+       "Nova Sport",
+       "Oneplay",
        "DAZN"
       ],
       "DK": [
@@ -80141,6 +80163,10 @@
       ],
       "SI": [
        "DAZN"
+      ],
+      "SK": [
+       "Nova Sport",
+       "Voyo"
       ],
       "US": [
        "ESPN"
@@ -98477,6 +98503,9 @@
      ],
      "time": "18:15",
      "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
       "DE": [
        "Magenta Sport"
       ],
@@ -98572,11 +98601,17 @@
      ],
      "time": "20:45",
      "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
       "DE": [
        "Magenta Sport"
       ],
       "FI": [
        "Veikkaus TV"
+      ],
+      "SK": [
+       "Voyo"
       ],
       "TR": [
        "S Sport"
