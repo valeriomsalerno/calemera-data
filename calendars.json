@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612092131,
- "generated": "2026-12-09T21:31:45Z",
+ "version": 202612092148,
+ "generated": "2026-12-09T21:48:19Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -53096,6 +53096,9 @@
       ],
       "AU": [
        "beIN Sports"
+      ],
+      "BR": [
+       "SportyNet"
       ],
       "CA": [
        "OneSoccer"
