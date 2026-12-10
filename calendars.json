@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612100709,
- "generated": "2026-12-10T07:09:19Z",
+ "version": 202612100813,
+ "generated": "2026-12-10T08:13:18Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -67116,6 +67116,9 @@
       "PT": [
        "Sport TV"
       ],
+      "TR": [
+       "HT Spor"
+      ],
       "US": [
        "FOX"
       ],
@@ -67172,6 +67175,7 @@
        "Prima Sport"
       ],
       "TR": [
+       "HT Spor",
        "S Sport"
       ],
       "US": [
@@ -84113,6 +84117,15 @@
       "HR": [
        "SportKlub"
       ],
+      "HU": [
+       "Sport 1"
+      ],
+      "MX": [
+       "ESPN"
+      ],
+      "NL": [
+       "ESPN"
+      ],
       "PE": [
        "ESPN"
       ],
@@ -84130,7 +84143,8 @@
        "Voyo"
       ],
       "TR": [
-       "Prime Video"
+       "Prime Video",
+       "S Sport"
       ],
       "US": [
        "ABC"
@@ -99765,6 +99779,9 @@
      ],
      "time": "17:00",
      "broadcasters": {
+      "BG": [
+       "HBO Max"
+      ],
       "CZ": [
        "Oneplay"
       ],
@@ -99773,6 +99790,19 @@
       ],
       "FI": [
        "Veikkaus TV"
+      ],
+      "GR": [
+       "Nova Sports"
+      ],
+      "HR": [
+       "SportKlub"
+      ],
+      "SI": [
+       "SportKlub"
+      ],
+      "SK": [
+       "JOJ Play",
+       "JOJ Sport"
       ],
       "TR": [
        "S Sport"
