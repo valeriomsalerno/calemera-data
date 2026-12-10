@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612100015,
- "generated": "2026-12-10T00:15:05Z",
+ "version": 202612100054,
+ "generated": "2026-12-10T00:54:34Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -67172,6 +67172,9 @@
      ],
      "time": "18:30",
      "broadcasters": {
+      "FR": [
+       "DAZN"
+      ],
       "PT": [
        "Sport TV"
       ],
@@ -67216,6 +67219,12 @@
      ],
      "time": "18:30",
      "broadcasters": {
+      "DE": [
+       "Sportdigital"
+      ],
+      "FR": [
+       "DAZN"
+      ],
       "PT": [
        "Sport TV"
       ],
