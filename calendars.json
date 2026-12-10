@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612100259,
- "generated": "2026-12-10T02:59:13Z",
+ "version": 202612100304,
+ "generated": "2026-12-10T03:04:51Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -124155,6 +124155,126 @@
       "Chicago White Sox",
       "Boston Red Sox"
      ]
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Tampa Bay Rays – New York Yankees",
+      "en": "Tampa Bay Rays – New York Yankees"
+     },
+     "teams": [
+      "Tampa Bay Rays",
+      "New York Yankees"
+     ],
+     "time": "00:40"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Toronto Blue Jays – Washington Nationals",
+      "en": "Toronto Blue Jays – Washington Nationals"
+     },
+     "teams": [
+      "Toronto Blue Jays",
+      "Washington Nationals"
+     ],
+     "time": "01:07"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Houston Astros – Baltimore Orioles",
+      "en": "Houston Astros – Baltimore Orioles"
+     },
+     "teams": [
+      "Houston Astros",
+      "Baltimore Orioles"
+     ],
+     "time": "02:10"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Texas Rangers – Los Angeles Dodgers",
+      "en": "Texas Rangers – Los Angeles Dodgers"
+     },
+     "teams": [
+      "Texas Rangers",
+      "Los Angeles Dodgers"
+     ],
+     "time": "02:10"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Colorado Rockies – Philadelphia Phillies",
+      "en": "Colorado Rockies – Philadelphia Phillies"
+     },
+     "teams": [
+      "Colorado Rockies",
+      "Philadelphia Phillies"
+     ],
+     "time": "02:40"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Athletics – Detroit Tigers",
+      "en": "Athletics – Detroit Tigers"
+     },
+     "teams": [
+      "Athletics",
+      "Detroit Tigers"
+     ],
+     "time": "03:40"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Toronto Blue Jays – Washington Nationals",
+      "en": "Toronto Blue Jays – Washington Nationals"
+     },
+     "teams": [
+      "Toronto Blue Jays",
+      "Washington Nationals"
+     ],
+     "time": "21:07"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Colorado Rockies – Philadelphia Phillies",
+      "en": "Colorado Rockies – Philadelphia Phillies"
+     },
+     "teams": [
+      "Colorado Rockies",
+      "Philadelphia Phillies"
+     ],
+     "time": "21:10"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Athletics – Detroit Tigers",
+      "en": "Athletics – Detroit Tigers"
+     },
+     "teams": [
+      "Athletics",
+      "Detroit Tigers"
+     ],
+     "time": "21:35"
+    },
+    {
+     "date": "2027-08-12",
+     "title": {
+      "it": "Houston Astros – Baltimore Orioles",
+      "en": "Houston Astros – Baltimore Orioles"
+     },
+     "teams": [
+      "Houston Astros",
+      "Baltimore Orioles"
+     ],
+     "time": "22:10"
     }
    ],
    "sport": {
