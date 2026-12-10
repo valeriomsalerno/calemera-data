@@ -1,5 +1,7 @@
-# Calèmera: the three pages are for everyone; the calendars file is data for the app, not a page to search.
+# Calèmera: the pages are for everyone; the calendars files are data for the app, not pages to search.
 User-agent: *
+Disallow: /calendars.bin
+Disallow: /calendars.bin.sig
 Disallow: /calendars.json
 Disallow: /calendars.json.sig
 
