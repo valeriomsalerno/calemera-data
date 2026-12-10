@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612100054,
- "generated": "2026-12-10T00:54:34Z",
+ "version": 202612100156,
+ "generated": "2026-12-10T01:56:43Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18578,6 +18578,9 @@
       "BR": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -18695,6 +18698,9 @@
       ],
       "BR": [
        "Disney+"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Oneplay",
@@ -19188,6 +19194,9 @@
       "BR": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -19547,6 +19556,9 @@
       "BR": [
        "Disney+",
        "ESPN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Oneplay",
@@ -33888,6 +33900,9 @@
       "HK": [
        "beIN Sports"
       ],
+      "HR": [
+       "Arena Sport"
+      ],
       "IT": [
        "Sky"
       ],
@@ -38917,6 +38932,9 @@
       "CO": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Canal+",
        "Oneplay"
@@ -39042,6 +39060,9 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Canal+",
@@ -39180,6 +39201,9 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Canal+",
@@ -39335,6 +39359,9 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Canal+",
@@ -46129,6 +46156,9 @@
       "CA": [
        "TSN"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -46258,6 +46288,9 @@
       "CA": [
        "TSN"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -46365,6 +46398,9 @@
       ],
       "CA": [
        "TSN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
@@ -46475,6 +46511,9 @@
       ],
       "CA": [
        "TSN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
@@ -46591,6 +46630,9 @@
       ],
       "CA": [
        "TSN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
@@ -56723,6 +56765,9 @@
       "CA": [
        "beIN Sports"
       ],
+      "CY": [
+       "Cablenet Sports"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -56828,6 +56873,9 @@
       ],
       "CA": [
        "beIN Sports"
+      ],
+      "CY": [
+       "Cablenet Sports"
       ],
       "CZ": [
        "Nova Sport",
@@ -57202,6 +57250,9 @@
       ],
       "CA": [
        "beIN Sports"
+      ],
+      "CY": [
+       "Cablenet Sports"
       ],
       "CZ": [
        "Nova Sport",
@@ -63923,6 +63974,9 @@
       "BR": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay"
       ],
@@ -67056,6 +67110,9 @@
       ],
       "RO": [
        "Prima Sport"
+      ],
+      "TR": [
+       "S Sport"
       ],
       "US": [
        "FOX"
