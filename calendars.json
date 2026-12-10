@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612100242,
- "generated": "2026-12-10T02:42:42Z",
+ "version": 202612100259,
+ "generated": "2026-12-10T02:59:13Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -18470,9 +18470,15 @@
       "AU": [
        "beIN Sports"
       ],
+      "BG": [
+       "HBO Max"
+      ],
       "BR": [
        "Disney+",
        "SportyNet"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Oneplay",
@@ -18494,9 +18500,16 @@
       "GB": [
        "DAZN"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports",
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IL": [
        "Sport 3"
@@ -18960,6 +18973,9 @@
       "BR": [
        "Disney+"
       ],
+      "CY": [
+       "Cytavision"
+      ],
       "CZ": [
        "Oneplay",
        "Sport 1"
@@ -18980,9 +18996,16 @@
       "GB": [
        "DAZN"
       ],
+      "GR": [
+       "Magenta Sport"
+      ],
       "HK": [
        "beIN Sports",
-       "M Plus Live"
+       "M Plus Live",
+       "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IN": [
        "ZEE5"
@@ -19016,6 +19039,9 @@
       "SE": [
        "TV4",
        "DAZN"
+      ],
+      "SI": [
+       "Arena Sport"
       ],
       "SK": [
        "Sport 1",
@@ -40081,6 +40107,12 @@
       "AU": [
        "Stan Sport"
       ],
+      "BE": [
+       "Play Sports"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
       "BR": [
        "Disney+"
       ],
@@ -40092,6 +40124,9 @@
       ],
       "CO": [
        "Disney+"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Canal+",
@@ -40118,8 +40153,14 @@
       "GB": [
        "Sky Sports"
       ],
+      "GR": [
+       "Nova Sports"
+      ],
       "HK": [
        "Sky"
+      ],
+      "HR": [
+       "Arena Sport"
       ],
       "IE": [
        "Sky Sports"
@@ -47082,8 +47123,17 @@
       "AU": [
        "beIN Sports"
       ],
+      "BE": [
+       "DAZN"
+      ],
+      "BG": [
+       "HBO Max"
+      ],
       "CA": [
        "TSN"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Nova Sport",
@@ -47113,7 +47163,8 @@
        "Sky"
       ],
       "HU": [
-       "Spiler 2"
+       "Spiler 2",
+       "TV 2"
       ],
       "IN": [
        "FanCode"
@@ -64199,11 +64250,17 @@
       "AT": [
        "DAZN"
       ],
+      "BR": [
+       "Disney+"
+      ],
       "CA": [
        "beIN Sports"
       ],
       "CH": [
        "Sunrise TV"
+      ],
+      "CY": [
+       "Cytavision"
       ],
       "CZ": [
        "Oneplay"
@@ -64220,6 +64277,9 @@
       ],
       "FR": [
        "beIN Sports"
+      ],
+      "GR": [
+       "Magenta Sport"
       ],
       "IL": [
        "Sport 2"
