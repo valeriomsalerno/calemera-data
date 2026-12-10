@@ -1,8 +1,8 @@
 {
  "format": 1,
  "minimumAppVersion": "0.1.0",
- "version": 202612100345,
- "generated": "2026-12-10T03:45:24Z",
+ "version": 202612100709,
+ "generated": "2026-12-10T07:09:19Z",
  "calendars": [
   {
    "id": "national.AT",
@@ -67336,6 +67336,10 @@
      ],
      "time": "18:30",
      "broadcasters": {
+      "CZ": [
+       "Oneplay",
+       "Strike"
+      ],
       "DE": [
        "Sportdigital"
       ],
@@ -80256,6 +80260,9 @@
       "BG": [
        "DAZN"
       ],
+      "BR": [
+       "SporTV 2"
+      ],
       "CO": [
        "ESPN"
       ],
@@ -84081,6 +84088,21 @@
      ],
      "time": "02:30",
      "broadcasters": {
+      "AR": [
+       "ESPN"
+      ],
+      "AU": [
+       "ESPN"
+      ],
+      "BG": [
+       "Diema Sport"
+      ],
+      "BR": [
+       "ESPN"
+      ],
+      "CO": [
+       "ESPN"
+      ],
       "CZ": [
        "Nova Sport",
        "Oneplay"
@@ -84088,12 +84110,27 @@
       "FR": [
        "beIN Sports"
       ],
+      "HR": [
+       "SportKlub"
+      ],
+      "PE": [
+       "ESPN"
+      ],
       "PT": [
        "Sport TV"
+      ],
+      "SE": [
+       "HBO Max"
+      ],
+      "SI": [
+       "SportKlub"
       ],
       "SK": [
        "Nova Sport",
        "Voyo"
+      ],
+      "TR": [
+       "Prime Video"
       ],
       "US": [
        "ABC"
@@ -100007,6 +100044,9 @@
      ],
      "time": "18:00",
      "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
       "DE": [
        "Magenta Sport"
       ],
@@ -100030,6 +100070,9 @@
      ],
      "time": "20:15",
      "broadcasters": {
+      "CZ": [
+       "Oneplay"
+      ],
       "DE": [
        "Magenta Sport"
       ],
@@ -129345,6 +129388,9 @@
       "CA": [
        "TVA Sports"
       ],
+      "CZ": [
+       "Prima Sport"
+      ],
       "DE": [
        "NHL.tv"
       ],
@@ -129570,6 +129616,9 @@
        "TSN2 (Montréal)",
        "RDS (Montréal)"
       ],
+      "CZ": [
+       "Prima Sport"
+      ],
       "DE": [
        "NHL.tv"
       ],
@@ -129608,6 +129657,9 @@
      "broadcasters": {
       "CA": [
        "TVA Sports"
+      ],
+      "CZ": [
+       "Prima Sport"
       ],
       "DE": [
        "NHL.tv"
